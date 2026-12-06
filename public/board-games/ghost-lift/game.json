@@ -1,10 +1,11 @@
 {
   "slug": "ghost-lift",
   "title": "Ghost Lift",
-  "originalTitle": null,
+  "originalTitle": "The Ghost Lift",
   "description": "Карточная игра от Ridge Gear для 3–6 участников, рассчитанная на 20 минут. Подробное описание в источнике отсутствует.",
   "authors": [
-    "尾根ギア (Ridge Gear)"
+    "尾根ギア (Ridge Gear)",
+    "尾根ギア (Onegear)"
   ],
   "minPlayers": 3,
   "maxPlayers": 6,
@@ -12,20 +13,40 @@
   "playTimeMax": 20,
   "minAge": null,
   "year": 2024,
+  "complexity": 1,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Hand Management",
+    "Ladder Climbing",
+    "Score-and-Reset Game"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.4,
+      "scale": 10,
+      "votes": 15,
+      "url": "https://boardgamegeek.com/boardgame/421361"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/ghost_lift"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/421361"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_183941.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:00:29.293Z",
   "cover": null,
   "gallery": []
 }

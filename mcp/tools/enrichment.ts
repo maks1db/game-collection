@@ -24,6 +24,7 @@ function normalizeTitle(value: string): string {
     .normalize('NFKD')
     .toLocaleLowerCase()
     .replace(/[^\p{Letter}\p{Number}]/gu, '')
+    .replace(/^the/, '')
     .replace(/theboardgame$/, '')
 }
 

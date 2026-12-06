@@ -13,8 +13,17 @@
   "playTimeMax": 90,
   "minAge": 14,
   "year": 2015,
+  "complexity": 3.05,
   "categories": [
-    "Средневековые"
+    "Средневековые",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Income",
+    "Open Drafting",
+    "Ownership",
+    "Rondel",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -26,9 +35,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.7,
+      "value": 7.58,
       "scale": 10,
-      "votes": null,
+      "votes": 7088,
       "url": "https://boardgamegeek.com/boardgame/177478"
     },
     {
@@ -43,12 +52,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/iki"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/177478"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172045.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:53:20.596Z",
   "cover": "iki/cover.jpg",
   "gallery": []
 }

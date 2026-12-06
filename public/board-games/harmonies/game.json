@@ -13,10 +13,22 @@
   "playTimeMax": 45,
   "minAge": 10,
   "year": 2024,
+  "complexity": 2.01,
   "categories": [
     "Животные",
     "Экология",
-    "Абстрактные"
+    "Абстрактные",
+    "Abstract Strategy",
+    "Animals",
+    "Environmental",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Chaining",
+    "Hexagon Grid",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -32,12 +44,23 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2338701"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.04,
+      "scale": 10,
+      "votes": 35175,
+      "url": "https://boardgamegeek.com/boardgame/414317"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/harmonies"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/414317"
     }
   ],
   "confidence": "high",
@@ -47,6 +70,7 @@
     "raw-images/IMG_20261206_172030.jpg",
     "raw-images/IMG_20261206_172109.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:01:15.054Z",
   "cover": "harmonies/cover.jpg",
   "gallery": [
     "harmonies/gallery-1.jpg"

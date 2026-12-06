@@ -1,7 +1,7 @@
 {
   "slug": "flip-7",
   "title": "Flip 7",
-  "originalTitle": null,
+  "originalTitle": "Flip 7",
   "description": "Азартная карточная игра, в которой нужно открывать карты, не получая повторяющиеся числа. Можно вовремя остановиться и сохранить очки или рискнуть ради бонуса за семь разных чисел, а специальные карты меняют ход партии.",
   "authors": [
     "Eric Olsen",
@@ -13,8 +13,19 @@
   "playTimeMax": 20,
   "minAge": 8,
   "year": 2024,
+  "complexity": 1.04,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game",
+    "Novel-based",
+    "Number",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Interrupts",
+    "Push Your Luck",
+    "Score-and-Reset Game",
+    "Take That"
   ],
   "ratings": [
     {
@@ -30,18 +41,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2405190"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.19,
+      "scale": 10,
+      "votes": 28171,
+      "url": "https://boardgamegeek.com/boardgame/420087"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/flip_7"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/420087"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183938.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:59:01.093Z",
   "cover": "flip-7/cover.jpg",
   "gallery": [
     "flip-7/gallery-1.jpg",

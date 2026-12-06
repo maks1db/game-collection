@@ -6,7 +6,8 @@
   "authors": [
     "Ian O'Toole",
     "Koltin Thompson",
-    "T.K. King"
+    "T.K. King",
+    "Dennis Northcott"
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
@@ -14,12 +15,25 @@
   "playTimeMax": 150,
   "minAge": 14,
   "year": 2025,
+  "complexity": 3.99,
   "categories": [
     "Авиация",
     "Экономика",
     "Индустриальные",
     "Научная фантастика",
-    "Космос"
+    "Космос",
+    "Aviation / Flight",
+    "Economic",
+    "Industry / Manufacturing",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Connections",
+    "End Game Bonuses",
+    "Hand Management",
+    "Income"
   ],
   "ratings": [
     {
@@ -31,9 +45,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 9.1,
+      "value": 8.28,
       "scale": 10,
-      "votes": null,
+      "votes": 8645,
       "url": "https://boardgamegeek.com/boardgame/391137"
     },
     {
@@ -48,12 +62,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/galactic_cruise"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/391137"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:51:27.314Z",
   "cover": "galactic-cruise/cover.jpg",
   "gallery": []
 }

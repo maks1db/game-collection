@@ -11,24 +11,47 @@
   "minPlayers": 2,
   "maxPlayers": 5,
   "playTime": 30,
-  "playTimeMax": 60,
+  "playTimeMax": 120,
   "minAge": 14,
   "year": 2025,
+  "complexity": 3.17,
   "categories": [
     "Карточная",
-    "Цивилизации"
+    "Цивилизации",
+    "Card Game",
+    "Civilization"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Follow",
+    "Hand Management",
+    "Layering",
+    "Melding and Splaying",
+    "Tags"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 8.44,
+      "scale": 10,
+      "votes": 1614,
+      "url": "https://boardgamegeek.com/boardgame/388367"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/innovation_ultimate"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/388367"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183913.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:02:22.924Z",
   "cover": "innovation-ultimate/cover.jpg",
   "gallery": [
     "innovation-ultimate/gallery-1.jpg",

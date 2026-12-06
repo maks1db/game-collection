@@ -12,10 +12,22 @@
   "playTimeMax": 150,
   "minAge": 14,
   "year": 2025,
+  "complexity": 2.35,
   "categories": [
     "Кубики",
     "Ужас",
-    "Морские"
+    "Морские",
+    "Dice",
+    "Horror",
+    "Nautical"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Market",
+    "Push Your Luck",
+    "Re-rolling and Locking",
+    "Set Collection",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -31,18 +43,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2382163"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.34,
+      "scale": 10,
+      "votes": 5032,
+      "url": "https://boardgamegeek.com/boardgame/397931"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/deep_regrets"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/397931"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:56:33.346Z",
   "cover": "deep-regrets/cover.jpg",
   "gallery": [
     "deep-regrets/gallery-1.jpg"

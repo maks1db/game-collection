@@ -1,7 +1,7 @@
 {
   "slug": "chasing-shadows",
   "title": "Chasing Shadows",
-  "originalTitle": null,
+  "originalTitle": "Chasing Shadows",
   "description": "Игра Дэвида Спалински для 3–5 участников, рассчитанная на 30–40 минут. Подробное описание в источнике отсутствует.",
   "authors": [
     "David Spalinski"
@@ -12,18 +12,38 @@
   "playTimeMax": 40,
   "minAge": 10,
   "year": 2025,
-  "categories": [],
-  "ratings": [],
+  "complexity": 1.75,
+  "categories": [
+    "Card Game",
+    "Spies / Secret Agents"
+  ],
+  "mechanics": [
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.53,
+      "scale": 10,
+      "votes": 154,
+      "url": "https://boardgamegeek.com/boardgame/453051"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/chasing_shadows"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/453051"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_183934.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:56:08.462Z",
   "cover": null,
   "gallery": []
 }

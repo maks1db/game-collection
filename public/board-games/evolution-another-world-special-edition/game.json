@@ -5,7 +5,8 @@
   "description": "Волшебные существа собирают кристаллы энергии, развивают способности и трансмутируют. Подарочный набор включает базовую игру и несколько дополнений.",
   "authors": [
     "Юрий Ямщиков",
-    "Maria Efremova"
+    "Maria Efremova",
+    "Yury Yamshchikov"
   ],
   "minPlayers": 1,
   "maxPlayers": 6,
@@ -13,12 +14,23 @@
   "playTimeMax": 30,
   "minAge": 11,
   "year": 2024,
+  "complexity": 1.67,
   "categories": [
     "Животные",
     "Карточная",
     "Обучающие",
     "Экология",
-    "Фэнтези"
+    "Фэнтези",
+    "Animals",
+    "Card Game",
+    "Educational",
+    "Environmental",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Simulation",
+    "Take That"
   ],
   "ratings": [
     {
@@ -34,18 +46,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2233002"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.79,
+      "scale": 10,
+      "votes": 54,
+      "url": "https://boardgamegeek.com/boardgame/388690"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/evolution_another_world_special_edition"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/388690"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172051.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:57:52.427Z",
   "cover": "evolution-another-world-special-edition/cover.jpg",
   "gallery": []
 }

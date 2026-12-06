@@ -1,31 +1,52 @@
 {
   "slug": "fibonachos",
   "title": "Fibonachos",
-  "originalTitle": null,
+  "originalTitle": "Fibonachos",
   "description": "Карточная игра Джорди Адана для компании от двух до четырёх человек. Партия длится около 20–35 минут.",
   "authors": [
     "Jordy Adan"
   ],
   "minPlayers": 2,
-  "maxPlayers": 4,
+  "maxPlayers": 5,
   "playTime": 20,
   "playTimeMax": 35,
   "minAge": 7,
   "year": 2023,
+  "complexity": 1.33,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Catch the Leader",
+    "Hand Management",
+    "Score-and-Reset Game",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.19,
+      "scale": 10,
+      "votes": 190,
+      "url": "https://boardgamegeek.com/boardgame/375659"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/fibonachos"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/375659"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_175340.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:58:15.616Z",
   "cover": "fibonachos/cover.jpg",
   "gallery": []
 }

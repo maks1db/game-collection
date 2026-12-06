@@ -8,7 +8,8 @@
     "Филипп Иванов",
     "Екатерина Мамонтова",
     "Галина Кириллова",
-    "Александр Ляпустин"
+    "Александр Ляпустин",
+    "Philipp Ivanov"
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
@@ -16,9 +17,20 @@
   "playTimeMax": 40,
   "minAge": 14,
   "year": 2025,
+  "complexity": 2.17,
   "categories": [
     "Перевозки",
-    "Путешествия"
+    "Путешествия",
+    "Transportation",
+    "Travel"
+  ],
+  "mechanics": [
+    "Connections",
+    "Grid Coverage",
+    "Line Drawing",
+    "Network and Route Building",
+    "Paper-and-Pencil",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -34,12 +46,23 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2296955"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.39,
+      "scale": 10,
+      "votes": 212,
+      "url": "https://boardgamegeek.com/boardgame/406454"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/en_route_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/406454"
     }
   ],
   "confidence": "high",
@@ -47,6 +70,7 @@
     "raw-images/IMG_20261206_172042.jpg",
     "raw-images/IMG_20261206_172051.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:56:58.049Z",
   "cover": "en-route/cover.jpg",
   "gallery": []
 }

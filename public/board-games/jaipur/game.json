@@ -12,10 +12,20 @@
   "maxPlayers": 2,
   "playTime": 30,
   "playTimeMax": 30,
-  "minAge": 12,
+  "minAge": 10,
   "year": 2009,
+  "complexity": 1.46,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game",
+    "Economic"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Hand Management",
+    "Hidden Victory Points",
+    "Market",
+    "Open Drafting"
   ],
   "ratings": [
     {
@@ -27,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.48,
       "scale": 10,
-      "votes": null,
+      "votes": 59532,
       "url": "https://boardgamegeek.com/boardgame/54043"
     },
     {
@@ -44,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/jaipur"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/54043"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:04:09.510Z",
   "cover": "jaipur/cover.jpg",
   "gallery": [
     "jaipur/gallery-1.jpg"

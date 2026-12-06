@@ -9,7 +9,8 @@
     "Мария Иванова",
     "Илья Коновалов",
     "Vadim Poluboyarov",
-    "Егор Жарков"
+    "Егор Жарков",
+    "Ivan Lashin"
   ],
   "minPlayers": 2,
   "maxPlayers": 4,
@@ -17,8 +18,20 @@
   "playTimeMax": 60,
   "minAge": 12,
   "year": 2020,
+  "complexity": 2.31,
   "categories": [
-    "Индустриальные"
+    "Индустриальные",
+    "Card Game",
+    "Economic",
+    "Industry / Manufacturing",
+    "Post-Napoleonic"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Auction / Bidding",
+    "Auction Compensation",
+    "Auction: Fixed Placement",
+    "Auction: Multiple Lot"
   ],
   "ratings": [
     {
@@ -30,9 +43,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.4,
+      "value": 7.38,
       "scale": 10,
-      "votes": null,
+      "votes": 13818,
       "url": "https://boardgamegeek.com/boardgame/318084"
     },
     {
@@ -47,12 +60,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/furnace"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/318084"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172042.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:51:04.188Z",
   "cover": "furnace/cover.jpg",
   "gallery": []
 }

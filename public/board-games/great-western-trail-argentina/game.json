@@ -13,9 +13,18 @@
   "playTimeMax": 150,
   "minAge": 12,
   "year": 2022,
+  "complexity": 3.91,
   "categories": [
     "Животные",
-    "Экономика"
+    "Экономика",
+    "Animals"
+  ],
+  "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Ownership",
+    "Rondel",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -27,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.4,
+      "value": 8.18,
       "scale": 10,
-      "votes": null,
+      "votes": 5843,
       "url": "https://boardgamegeek.com/boardgame/364011"
     },
     {
@@ -44,12 +53,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/great_western_trail_argentina"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/364011"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183350.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:52:35.347Z",
   "cover": "great-western-trail-argentina/cover.jpg",
   "gallery": [
     "great-western-trail-argentina/gallery-1.jpg"

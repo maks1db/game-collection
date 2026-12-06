@@ -14,10 +14,23 @@
   "playTimeMax": 180,
   "minAge": 14,
   "year": 2023,
+  "complexity": 4.27,
   "categories": [
     "Экономика",
     "Обучающие",
-    "Политика"
+    "Политика",
+    "Economic",
+    "Educational",
+    "Negotiation",
+    "Political"
+  ],
+  "mechanics": [
+    "Action / Event",
+    "Hand Management",
+    "Simulation",
+    "Variable Player Powers",
+    "Voting",
+    "Worker Placement, Different Worker Types"
   ],
   "ratings": [
     {
@@ -29,9 +42,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.5,
+      "value": 8.34,
       "scale": 10,
-      "votes": null,
+      "votes": 13378,
       "url": "https://boardgamegeek.com/boardgame/321608"
     },
     {
@@ -46,12 +59,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/hegemony_lead_your_class_to_victory"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/321608"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:52:58.026Z",
   "cover": "hegemony/cover.jpg",
   "gallery": [
     "hegemony/gallery-1.jpg",

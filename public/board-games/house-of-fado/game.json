@@ -14,9 +14,20 @@
   "playTimeMax": 60,
   "minAge": 14,
   "year": 2024,
+  "complexity": 2.78,
   "categories": [
     "Экономика",
-    "Музыка"
+    "Музыка",
+    "Economic",
+    "Music"
+  ],
+  "mechanics": [
+    "Commodity Speculation",
+    "Market",
+    "Open Drafting",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -32,18 +43,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2208834"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.56,
+      "scale": 10,
+      "votes": 1350,
+      "url": "https://boardgamegeek.com/boardgame/373667"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/house_of_fado"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/373667"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:02:00.189Z",
   "cover": "house-of-fado/cover.jpg",
   "gallery": [
     "house-of-fado/gallery-1.jpg",

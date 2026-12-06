@@ -1,12 +1,13 @@
 {
   "slug": "gzel",
   "title": "Гжель",
-  "originalTitle": null,
+  "originalTitle": "Gzhel",
   "description": "Игроки соревнуются в создании бело-синих орнаментов, комбинируя жетоны цветов и узоров. Игра посвящена народному промыслу Гжели и создана в сотрудничестве с Всероссийским музеем декоративного искусства.",
   "authors": [
     "Kristina Soozar",
     "Никита Сорокин",
-    "Марина Станкевич"
+    "Марина Станкевич",
+    "Nikita Sorokin"
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
@@ -14,11 +15,20 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2025,
+  "complexity": 2,
   "categories": [
     "Абстрактные",
     "Древность",
     "Средневековые",
-    "Математика"
+    "Математика",
+    "Abstract Strategy"
+  ],
+  "mechanics": [
+    "Connections",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Pattern Building",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -27,12 +37,23 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/gzel/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.19,
+      "scale": 10,
+      "votes": 44,
+      "url": "https://boardgamegeek.com/boardgame/445637"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/gzel"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/445637"
     }
   ],
   "confidence": "high",
@@ -40,6 +61,7 @@
     "raw-images/IMG_20261206_141624.jpg",
     "raw-images/IMG_20261206_172058.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:00:52.392Z",
   "cover": "gzel/cover.jpg",
   "gallery": [
     "gzel/gallery-1.jpg"

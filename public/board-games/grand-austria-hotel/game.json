@@ -14,8 +14,17 @@
   "playTimeMax": 120,
   "minAge": 12,
   "year": 2015,
+  "complexity": 3.19,
   "categories": [
-    "Экономика"
+    "Экономика",
+    "Economic"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Contracts",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Hand Management"
   ],
   "ratings": [
     {
@@ -27,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.9,
+      "value": 7.96,
       "scale": 10,
-      "votes": null,
+      "votes": 25984,
       "url": "https://boardgamegeek.com/boardgame/182874"
     },
     {
@@ -44,12 +53,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/grand_austria_hotel"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/182874"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172058.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:52:12.608Z",
   "cover": "grand-austria-hotel/cover.jpg",
   "gallery": []
 }

@@ -13,22 +13,43 @@
   "playTimeMax": 45,
   "minAge": 15,
   "year": 2026,
+  "complexity": 1.57,
   "categories": [
     "Животные",
     "Карточная",
-    "Ужас"
+    "Ужас",
+    "Animals",
+    "Card Game",
+    "Horror"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Hand Management",
+    "Ladder Climbing"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.83,
+      "scale": 10,
+      "votes": 243,
+      "url": "https://boardgamegeek.com/boardgame/443195"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/haunted_mouse_deluxe_edition"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/443195"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183911.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:01:37.553Z",
   "cover": "haunted-mouse-deluxe-edition/cover.jpg",
   "gallery": []
 }

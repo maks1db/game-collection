@@ -19,10 +19,18 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2019,
+  "complexity": 1.88,
   "categories": [
     "Строительство",
     "Цивилизации",
-    "Кубики"
+    "Кубики",
+    "City Building",
+    "Civilization",
+    "Dice"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Paper-and-Pencil"
   ],
   "ratings": [
     {
@@ -34,9 +42,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6.3,
+      "value": 6.24,
       "scale": 10,
-      "votes": null,
+      "votes": 2583,
       "url": "https://boardgamegeek.com/boardgame/270836"
     },
     {
@@ -51,12 +59,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/imperial_settlers_roll_write"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/270836"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172053.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:53:43.224Z",
   "cover": "imperial-settlers-roll-and-write/cover.jpg",
   "gallery": []
 }
