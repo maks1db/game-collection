@@ -1,0 +1,44 @@
+{
+  "slug": "moustache",
+  "title": "Хмырь",
+  "originalTitle": "Moustache",
+  "description": "Командная игра на взятки с усатыми хомяками, свиньями, ламами и моржами. Состав команд и правила меняются каждый раунд, а размер усов и особые голографические карты влияют на исход розыгрышей.",
+  "authors": [
+    "Jules Messaud",
+    "Alexandre Aguilar",
+    "Manu Gorobeï"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2025,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Дедукция",
+    "Юмор"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.44,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/moustache/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/moustache"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183908.jpg"
+  ],
+  "cover": "moustache/cover.jpg",
+  "gallery": []
+}

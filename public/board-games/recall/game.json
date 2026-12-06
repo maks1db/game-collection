@@ -1,0 +1,53 @@
+{
+  "slug": "recall",
+  "title": "Воспоминания",
+  "originalTitle": "Recall",
+  "description": "Стратегическая игра о развитии племён и исследовании следов древних цивилизаций. Игроки заселяют земли, строят мастерские и памятники, улучшают карты и действия, а также выбирают пути развития, влияющие на итоговые очки.",
+  "authors": [
+    "Kristian Amundsen Østby",
+    "Helge Meissner",
+    "Anna Wermlund",
+    "Gjermund Bohne",
+    "Kjetil Svendsen",
+    "Reese Keefe"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2025,
+  "categories": [
+    "Цивилизации",
+    "Исследование",
+    "Индустриальные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.28,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/recall_3/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.32,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2486466"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/recall_3"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "cover": "recall/cover.jpg",
+  "gallery": [
+    "recall/gallery-1.jpg"
+  ]
+}

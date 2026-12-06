@@ -1,0 +1,44 @@
+{
+  "slug": "spectacular",
+  "title": "Заповедник",
+  "originalTitle": "Spectacular",
+  "description": "Игроки создают парки для уязвимых видов животных, выбирают тайлы и размещают кубики еды в подходящих средах обитания. Очки приносят связанные области, размножение животных, сторожевые башни и разнообразие видов.",
+  "authors": [
+    "Эйлиф Свенссон"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "животные / природа"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.23,
+      "scale": 10,
+      "votes": 60,
+      "url": "https://teseraru.com/game/spectacular/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.29,
+      "scale": 10,
+      "votes": 1263,
+      "url": "https://boardgamegeek.com/boardgame/415147"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://teseraru.com/game/spectacular/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "cover": "spectacular/cover.jpg",
+  "gallery": []
+}

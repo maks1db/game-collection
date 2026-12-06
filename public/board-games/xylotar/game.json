@@ -1,0 +1,49 @@
+{
+  "slug": "xylotar",
+  "title": "Ксилотар",
+  "originalTitle": "Xylotar",
+  "description": "Музыкальная карточная игра Кристофера Рэя для 2–5 участников. Подробное описание в источнике отсутствует.",
+  "authors": [
+    "Christopher Wray"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 14,
+  "year": 2024,
+  "categories": [
+    "Карточная",
+    "Музыка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.64,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/xylotar/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/xylotar"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183918.jpg"
+  ],
+  "cover": "xylotar/cover.jpg",
+  "gallery": [
+    "xylotar/gallery-1.jpg",
+    "xylotar/gallery-2.jpg",
+    "xylotar/gallery-3.jpg",
+    "xylotar/gallery-4.jpg",
+    "xylotar/gallery-5.jpg",
+    "xylotar/gallery-6.jpg",
+    "xylotar/gallery-7.jpg",
+    "xylotar/gallery-8.jpg"
+  ]
+}

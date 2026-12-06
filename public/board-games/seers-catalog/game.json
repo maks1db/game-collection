@@ -1,0 +1,40 @@
+{
+  "slug": "seers-catalog",
+  "title": "Каталог провидца",
+  "originalTitle": "Seers Catalog",
+  "description": "Карточная игра от Taylor Reiner с иллюстрациями Christine Mitzuk.",
+  "authors": [
+    "Christine Mitzuk",
+    "Taylor Reiner"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/seers_catalog/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/seers_catalog"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183941.jpg"
+  ],
+  "cover": "seers-catalog/cover.jpg",
+  "gallery": []
+}

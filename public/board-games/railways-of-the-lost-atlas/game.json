@@ -1,0 +1,57 @@
+{
+  "slug": "railways-of-the-lost-atlas",
+  "title": "Железные дороги утерянного атласа",
+  "originalTitle": "Railways of the Lost Atlas",
+  "description": "Экономическая игра в духе 18XX об инвестициях и железнодорожных компаниях. Участники строят карту и инфраструктуру, развивают небольшие компании, объединяют их в крупные и увеличивают стоимость своих акций.",
+  "authors": [
+    "Kevin Delger",
+    "Jacob Schacht"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 150,
+  "playTimeMax": 300,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "Экономика",
+    "Поезда"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.33,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/railways_of_the_lost_atlas/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.65,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2341072"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/railways_of_the_lost_atlas"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183915.jpg"
+  ],
+  "cover": "railways-of-the-lost-atlas/cover.jpg",
+  "gallery": [
+    "railways-of-the-lost-atlas/gallery-1.jpg",
+    "railways-of-the-lost-atlas/gallery-2.jpg",
+    "railways-of-the-lost-atlas/gallery-3.jpg",
+    "railways-of-the-lost-atlas/gallery-4.jpg",
+    "railways-of-the-lost-atlas/gallery-5.jpg",
+    "railways-of-the-lost-atlas/gallery-6.jpg",
+    "railways-of-the-lost-atlas/gallery-7.jpg",
+    "railways-of-the-lost-atlas/gallery-8.jpg"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "chasing-shadows",
+  "title": "Chasing Shadows",
+  "originalTitle": null,
+  "description": "Игра Дэвида Спалински для 3–5 участников, рассчитанная на 30–40 минут. Подробное описание в источнике отсутствует.",
+  "authors": [
+    "David Spalinski"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2025,
+  "categories": [],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/chasing_shadows"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183934.jpg"
+  ],
+  "cover": null,
+  "gallery": []
+}

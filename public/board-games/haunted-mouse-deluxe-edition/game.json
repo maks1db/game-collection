@@ -1,0 +1,34 @@
+{
+  "slug": "haunted-mouse-deluxe-edition",
+  "title": "Мышкины кошмары",
+  "originalTitle": "Haunted Mouse",
+  "description": "Карточная игра о мышатах, которым мешают спать кошмары с призрачными котами, змеями и совами. Игроки собирают комбинации, избавляются от карт кошмаров и стараются первыми проснуться и получить наибольший кусок сыра.",
+  "authors": [
+    "Jonathan Cox",
+    "別府さい (Sai Beppu)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 45,
+  "minAge": 15,
+  "year": 2026,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Ужас"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/haunted_mouse_deluxe_edition"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183911.jpg"
+  ],
+  "cover": "haunted-mouse-deluxe-edition/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,29 @@
+{
+  "slug": "sandbag",
+  "title": "Балласт",
+  "originalTitle": "Sandbag",
+  "description": "Игра на взятки о соревновании воздушных шаров. Участники избавляются от мешков с песком, меняют козырную масть и стараются получить ракеты, избегая штрафных карт; побеждает игрок с наименьшим результатом.",
+  "authors": [
+    "Тед Олспач"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/sandbag/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183941.jpg"
+  ],
+  "cover": "sandbag/cover.jpg",
+  "gallery": []
+}

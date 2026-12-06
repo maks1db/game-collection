@@ -1,0 +1,44 @@
+{
+  "slug": "poker-a-voces",
+  "title": "Шумный покер",
+  "originalTitle": "Póker a Voces",
+  "description": "Шумная игра для компании о покерных комбинациях, блефе и скорости. Игроки одновременно выкрикивают предложения обмена, собирают три комбинации по пять карт и делают ставки, а особые карты меняют привычные правила.",
+  "authors": [
+    "David Amorin",
+    "Jesús Fuentes",
+    "Jorge J Barroso",
+    "Fran P. Lobato"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 14,
+  "year": 2025,
+  "categories": [
+    "Блеф",
+    "Карточная",
+    "Вечеринка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/poker_a_voces/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/poker_a_voces"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183938.jpg"
+  ],
+  "cover": "poker-a-voces/cover.jpg",
+  "gallery": []
+}

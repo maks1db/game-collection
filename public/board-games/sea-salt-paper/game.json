@@ -1,0 +1,63 @@
+{
+  "slug": "sea-salt-paper",
+  "title": "Море, соль, бумага",
+  "originalTitle": "Sea Salt & Paper",
+  "description": "Карточная игра на сбор комбинаций с морскими мотивами и бумажным оригами. Игроки выбирают открытые или закрытые карты, разыгрывают пары ради эффектов и решают, когда завершить раунд или рискнуть ради особого подсчёта очков.",
+  "authors": [
+    "Bruno Cathala",
+    "Théo Rivière"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2022,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.52,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/sea_salt_paper/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/367220"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.68,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2156641"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/sea_salt_paper"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183946.jpg"
+  ],
+  "cover": "sea-salt-paper/cover.jpg",
+  "gallery": [
+    "sea-salt-paper/gallery-1.jpg",
+    "sea-salt-paper/gallery-2.jpg",
+    "sea-salt-paper/gallery-3.jpg",
+    "sea-salt-paper/gallery-4.jpg",
+    "sea-salt-paper/gallery-5.jpg",
+    "sea-salt-paper/gallery-6.jpg",
+    "sea-salt-paper/gallery-7.jpg",
+    "sea-salt-paper/gallery-8.jpg"
+  ]
+}

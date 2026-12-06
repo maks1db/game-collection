@@ -1,0 +1,48 @@
+{
+  "slug": "tricktakers",
+  "title": "Tricktakers",
+  "originalTitle": null,
+  "description": "Игра на взятки с выбором персонажей, каждый из которых меняет цели и возможности игрока. Победить можно, набирая взятки, выполняя особые условия персонажа или собирая очки за три раунда.",
+  "authors": [
+    "Hiroken",
+    "Nina (イラスト)",
+    "Ito Taichi"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2021,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.14,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/tricktakers/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/343566"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tricktakers"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183929.jpg"
+  ],
+  "cover": "tricktakers/cover.jpg",
+  "gallery": []
+}

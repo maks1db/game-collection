@@ -1,0 +1,47 @@
+{
+  "slug": "bottle-imp",
+  "title": "Тень в бутылке",
+  "originalTitle": "Bottle Imp",
+  "description": "Игра на взятки по мотивам рассказа Роберта Луиса Стивенсона. Карты ниже текущей цены бутылки становятся козырями, меняют её владельца и снижают цену, а оставшись с бутылкой в конце раунда, игрок рискует получить отрицательные очки.",
+  "authors": [
+    "Günter Cornett",
+    "Maxime Morin"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "Карточная",
+    "Поп-культура"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.84,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_bottle_imp_2/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_bottle_imp_2"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183922.jpg"
+  ],
+  "cover": "bottle-imp/cover.jpg",
+  "gallery": [
+    "bottle-imp/gallery-1.jpg",
+    "bottle-imp/gallery-2.jpg",
+    "bottle-imp/gallery-3.jpg",
+    "bottle-imp/gallery-4.jpg",
+    "bottle-imp/gallery-5.jpg"
+  ]
+}

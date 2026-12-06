@@ -1,0 +1,68 @@
+{
+  "slug": "awkward-guests",
+  "title": "Опасные гости. Кто убил мистера Уолтона?",
+  "originalTitle": "Awkward Guests",
+  "description": "Детективная игра о расследовании убийства мистера Уолтона. Игроки обмениваются уликами, анализируют обстоятельства дела и с помощью дедукции пытаются первыми назвать убийцу и восстановить события преступления.",
+  "authors": [
+    "Ron Gonzalo García",
+    "Samuel Gonzalo García",
+    "Laura Medina Solera"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "playTime": 45,
+  "playTimeMax": 75,
+  "minAge": 12,
+  "year": 2016,
+  "categories": [
+    "Карточная",
+    "Дедукция",
+    "Юмор",
+    "Поп-культура",
+    "Детектив"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.01,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/awkward_guests/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/188866"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.24,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1342373"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/awkward_guests"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183905.jpg"
+  ],
+  "cover": "awkward-guests/cover.jpg",
+  "gallery": [
+    "awkward-guests/gallery-1.jpg",
+    "awkward-guests/gallery-2.jpg",
+    "awkward-guests/gallery-3.jpg",
+    "awkward-guests/gallery-4.jpg",
+    "awkward-guests/gallery-5.jpg",
+    "awkward-guests/gallery-6.jpg",
+    "awkward-guests/gallery-7.jpg",
+    "awkward-guests/gallery-8.jpg"
+  ]
+}

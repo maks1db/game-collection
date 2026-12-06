@@ -1,0 +1,32 @@
+{
+  "slug": "lunar-trick",
+  "title": "Lunar Trick",
+  "originalTitle": null,
+  "description": "Карточная игра на взятки с лунным оформлением от японского автора Иори Цукинами.",
+  "authors": [
+    "Iori Tsukinami (月並いおり)",
+    "TANSAN Inc."
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2025,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/lunar_trick"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183936.jpg"
+  ],
+  "cover": "lunar-trick/cover.jpg",
+  "gallery": []
+}

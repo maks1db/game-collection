@@ -1,0 +1,56 @@
+{
+  "slug": "magical-athlete",
+  "title": "Безумные бегуны",
+  "originalTitle": "Magical Athlete",
+  "description": "Быстрая и абсурдная игра-гонка. Игроки выбирают по четыре персонажа на четыре заезда, бросают кубик, перемещаются по трассе и применяют уникальные способности гонщиков, которые постоянно меняют ход соревнования.",
+  "authors": [
+    "Richard Garfield",
+    "Takashi Ishida",
+    "Angela Kirkwood"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 6,
+  "year": 2025,
+  "categories": [
+    "Кубики",
+    "Гонка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.34,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/magical_athlete_2/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.38,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2525160"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/magical_athlete_2"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "cover": "magical-athlete/cover.jpg",
+  "gallery": [
+    "magical-athlete/gallery-1.jpg",
+    "magical-athlete/gallery-2.jpg",
+    "magical-athlete/gallery-3.jpg",
+    "magical-athlete/gallery-4.jpg",
+    "magical-athlete/gallery-5.jpg",
+    "magical-athlete/gallery-6.jpg",
+    "magical-athlete/gallery-7.jpg",
+    "magical-athlete/gallery-8.jpg"
+  ]
+}

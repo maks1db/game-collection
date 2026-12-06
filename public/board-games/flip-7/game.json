@@ -1,0 +1,56 @@
+{
+  "slug": "flip-7",
+  "title": "Flip 7",
+  "originalTitle": null,
+  "description": "Азартная карточная игра, в которой нужно открывать карты, не получая повторяющиеся числа. Можно вовремя остановиться и сохранить очки или рискнуть ради бонуса за семь разных чисел, а специальные карты меняют ход партии.",
+  "authors": [
+    "Eric Olsen",
+    "O'Neil Mabile"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 18,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/flip_7/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.29,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2405190"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/flip_7"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183938.jpg"
+  ],
+  "cover": "flip-7/cover.jpg",
+  "gallery": [
+    "flip-7/gallery-1.jpg",
+    "flip-7/gallery-2.jpg",
+    "flip-7/gallery-3.jpg",
+    "flip-7/gallery-4.jpg",
+    "flip-7/gallery-5.jpg",
+    "flip-7/gallery-6.jpg",
+    "flip-7/gallery-7.jpg",
+    "flip-7/gallery-8.jpg"
+  ]
+}

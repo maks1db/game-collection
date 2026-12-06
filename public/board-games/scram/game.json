@@ -1,0 +1,33 @@
+{
+  "slug": "scram",
+  "title": "Брысь!",
+  "originalTitle": "Scram! Critters vs. Campers",
+  "description": "Командная игра Теда Олспача о противостоянии животных и туристов. Подробное описание на странице источника отсутствует.",
+  "authors": [
+    "Тед Олспач"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 15,
+  "year": 2023,
+  "categories": [
+    "Животные"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/Scram/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183918.jpg"
+  ],
+  "cover": "scram/cover.jpg",
+  "gallery": [
+    "scram/gallery-1.jpg"
+  ]
+}

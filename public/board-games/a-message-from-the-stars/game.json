@@ -1,0 +1,40 @@
+{
+  "slug": "a-message-from-the-stars",
+  "title": "Послание из космоса",
+  "originalTitle": "A Message From the Stars",
+  "description": "Дедуктивная игра в слова о контакте с инопланетным разумом. Учёные отправляют слова в космос, получают зашифрованные ответы и пытаются вычислить значения букв; доступны командный соревновательный и кооперативный режимы.",
+  "authors": [
+    "Léonard Dupond",
+    "Clarence Simpson"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 11,
+  "year": 2024,
+  "categories": [
+    "Научная фантастика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/a_message_from_the_stars/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/a_message_from_the_stars"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183924.jpg"
+  ],
+  "cover": "a-message-from-the-stars/cover.jpg",
+  "gallery": []
+}
