@@ -1,0 +1,52 @@
+{
+  "slug": "trio",
+  "title": "Трио",
+  "originalTitle": "Trio",
+  "description": "Динамичная игра с числами: запрашивайте карты у соперников и со стола, используйте открытую информацию и соберите три одинаковых числа раньше остальных.",
+  "authors": [
+    "Kaya Miyano"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 7,
+  "year": 2023,
+  "categories": [
+    "Дедуктивные",
+    "Карты",
+    "Абстрактная"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.89,
+      "scale": 10,
+      "votes": 114,
+      "url": "https://tesera.ru/game/trio-game/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.28,
+      "scale": 10,
+      "votes": 3227,
+      "url": "https://boardgamegeek.com/boardgame/352515"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/trio-game/"
+    },
+    {
+      "site": "Стиль Жизни",
+      "url": "https://lifestyleltd.ru/games/trio/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "trio/cover.jpg",
+  "gallery": []
+}

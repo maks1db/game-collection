@@ -1,0 +1,49 @@
+{
+  "slug": "lacrimosa",
+  "title": "Лакримоза",
+  "originalTitle": "Lacrimosa",
+  "description": "Игроки становятся покровителями Моцарта: разыгрывают карты в двух временных линиях, поддерживают его сочинения и завершают последний Реквием.",
+  "authors": [
+    "Gerard Ascensi",
+    "Ferran Renalias",
+    "Jared Blando",
+    "Enrique Corominas"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2022,
+  "categories": [
+    "Музыка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/lacrimosa/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/348450"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/lacrimosa"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "lacrimosa/cover.jpg",
+  "gallery": []
+}

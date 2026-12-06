@@ -1,0 +1,48 @@
+{
+  "slug": "sanctuary",
+  "title": "Sanctuary",
+  "originalTitle": "Sanctuary: An Ark Nova Game",
+  "description": "Создайте современный зоопарк будущего: размещайте животных, здания и природоохранные проекты, развивая парк и выполняя цели сохранения природы.",
+  "authors": [
+    "Christof Tisch",
+    "Dennis Lohausen",
+    "Felix Wermke",
+    "Mathias Wigge"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 100,
+  "minAge": 12,
+  "year": 2025,
+  "categories": [
+    "Животные",
+    "Экология",
+    "Строительство"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.28,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/sanctuary_2/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/sanctuary_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/441696/sanctuary"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "sanctuary/cover.jpg",
+  "gallery": []
+}

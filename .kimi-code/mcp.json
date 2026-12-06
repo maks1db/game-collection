@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "game-collection": {
+      "command": "npm",
+      "args": ["run", "mcp"],
+      "cwd": ".",
+      "startupTimeoutMs": 30000,
+      "toolTimeoutMs": 120000
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@1.15.0"],
+      "startupTimeoutMs": 30000,
+      "toolTimeoutMs": 120000
+    }
+  }
+}

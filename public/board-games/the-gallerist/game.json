@@ -1,0 +1,54 @@
+{
+  "slug": "the-gallerist",
+  "title": "Галерист",
+  "originalTitle": "The Gallerist",
+  "description": "Управляйте художественной галереей: открывайте художников, покупайте и продавайте работы, устраивайте выставки и повышайте влияние своего заведения.",
+  "authors": [
+    "Vital Lacerda",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2015,
+  "categories": [
+    "Экономика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_gallerist/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/125153"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.11,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/550989"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_gallerist"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "the-gallerist/cover.jpg",
+  "gallery": []
+}

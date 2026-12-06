@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Board game catalog entry",
+  "type": "object",
+  "required": [
+    "slug",
+    "title",
+    "originalTitle",
+    "description",
+    "authors",
+    "cover",
+    "gallery",
+    "minPlayers",
+    "maxPlayers",
+    "playTime",
+    "playTimeMax",
+    "minAge",
+    "year",
+    "categories",
+    "ratings",
+    "sources",
+    "confidence",
+    "importedFrom"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "slug": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "title": { "type": "string", "minLength": 1 },
+    "originalTitle": { "type": ["string", "null"] },
+    "description": { "type": "string" },
+    "authors": { "type": "array", "items": { "type": "string", "minLength": 1 } },
+    "cover": { "type": ["string", "null"] },
+    "gallery": { "type": "array", "items": { "type": "string" } },
+    "minPlayers": { "type": ["integer", "null"], "minimum": 1 },
+    "maxPlayers": { "type": ["integer", "null"], "minimum": 1 },
+    "playTime": { "type": ["integer", "null"], "minimum": 1 },
+    "playTimeMax": { "type": ["integer", "null"], "minimum": 1 },
+    "minAge": { "type": ["integer", "null"], "minimum": 0 },
+    "year": { "type": ["integer", "null"], "minimum": 1900 },
+    "categories": { "type": "array", "items": { "type": "string" } },
+    "ratings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["source", "value", "scale", "votes", "url"],
+        "additionalProperties": false,
+        "properties": {
+          "source": { "type": "string" },
+          "value": { "type": "number", "minimum": 0 },
+          "scale": { "type": "number", "exclusiveMinimum": 0 },
+          "votes": { "type": ["integer", "null"], "minimum": 0 },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "sources": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["site", "url"],
+        "additionalProperties": false,
+        "properties": {
+          "site": { "type": "string" },
+          "url": { "type": "string", "format": "uri" }
+        }
+      }
+    },
+    "confidence": { "enum": ["high", "medium", "low"] },
+    "importedFrom": { "type": "array", "items": { "type": "string" } }
+  },
+  "examples": [
+    {
+      "slug": "catan",
+      "title": "Колонизаторы",
+      "originalTitle": "Catan",
+      "description": "Стратегическая игра об освоении острова, добыче ресурсов и торговле.",
+      "authors": ["Клаус Тойбер"],
+      "cover": "catan/cover.jpg",
+      "gallery": [],
+      "minPlayers": 3,
+      "maxPlayers": 4,
+      "playTime": 75,
+      "playTimeMax": 75,
+      "minAge": 10,
+      "year": 1995,
+      "categories": ["Стратегия", "Торговля"],
+      "ratings": [
+        {
+          "source": "Tesera",
+          "value": 7.5,
+          "scale": 10,
+          "votes": null,
+          "url": "https://tesera.ru/game/catan"
+        }
+      ],
+      "sources": [{ "site": "Tesera", "url": "https://tesera.ru/game/catan" }],
+      "confidence": "high",
+      "importedFrom": ["raw-images/shelf-01.jpg"]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "kanban-ev",
+  "title": "Канбан Электро",
+  "originalTitle": "Kanban EV",
+  "description": "Управляйте производством электромобилей: организуйте поставки, внедряйте инновации, работайте на сборочной линии и повышайте эффективность фабрики.",
+  "authors": [
+    "Vital Lacerda",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 180,
+  "minAge": 14,
+  "year": 2020,
+  "categories": [
+    "Экономика",
+    "Индустриальные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.24,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/kanban_ev/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/284378"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.56,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1488119"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/kanban_ev"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "kanban-ev/cover.jpg",
+  "gallery": []
+}

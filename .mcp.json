@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "game-collection": {
+      "command": "npm",
+      "args": ["run", "mcp"]
+    },
+    "chrome-devtools": {
+      "command": "npx",
+      "args": ["-y", "chrome-devtools-mcp@1.15.0"]
+    }
+  }
+}

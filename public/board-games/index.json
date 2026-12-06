@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "games": [
+    "galactic-cruise/game.json",
+    "inventions-evolution-of-ideas/game.json",
+    "kanban-ev/game.json",
+    "lacrimosa/game.json",
+    "lisboa/game.json",
+    "on-mars/game.json",
+    "sanctuary/game.json",
+    "speakeasy/game.json",
+    "the-gallerist/game.json",
+    "trio/game.json",
+    "weather-machine/game.json"
+  ]
+}

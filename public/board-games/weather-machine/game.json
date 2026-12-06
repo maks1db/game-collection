@@ -1,0 +1,48 @@
+{
+  "slug": "weather-machine",
+  "title": "Машина погоды",
+  "originalTitle": "Weather Machine",
+  "description": "Помощники профессора Латива исследуют погоду, расширяют мастерские и собирают собственную машину, стараясь не повторить его катастрофические ошибки.",
+  "authors": [
+    "Vital Lacerda",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2022,
+  "categories": [
+    "Научная фантастика",
+    "Экология"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.94,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/weather_machine/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/237179"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/weather_machine"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "weather-machine/cover.jpg",
+  "gallery": []
+}

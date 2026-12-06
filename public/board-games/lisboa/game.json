@@ -1,0 +1,57 @@
+{
+  "slug": "lisboa",
+  "title": "Лиссабон",
+  "originalTitle": "Lisboa",
+  "description": "Стратегическая игра о восстановлении Лиссабона после землетрясения 1755 года: строительство кварталов, торговля и взаимодействие с королевским двором.",
+  "authors": [
+    "Vital Lacerda",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2017,
+  "categories": [
+    "Строительство",
+    "Экономика",
+    "Политика",
+    "Индустриальные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.19,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/lisboa/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/161533"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.48,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/783625"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/lisboa"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "lisboa/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "galactic-cruise",
+  "title": "Галактический круиз",
+  "originalTitle": "Galactic Cruise",
+  "description": "Развивайте компанию космического туризма: проектируйте и запускайте корабли, обучайте персонал, внедряйте технологии и отправляйте довольных туристов в круизы.",
+  "authors": [
+    "Ian O'Toole",
+    "Koltin Thompson",
+    "T.K. King"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2025,
+  "categories": [
+    "Авиация",
+    "Экономика",
+    "Индустриальные",
+    "Научная фантастика",
+    "Космос"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.95,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/galactic_cruise/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 9.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/391137"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.41,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2238359"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/galactic_cruise"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "galactic-cruise/cover.jpg",
+  "gallery": []
+}
