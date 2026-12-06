@@ -1,0 +1,55 @@
+{
+  "slug": "grand-austria-hotel",
+  "title": "Гранд-отель «Австрия»",
+  "originalTitle": "Grand Austria Hotel",
+  "description": "Владельцы гостиниц используют кубики действий, выполняют заказы постояльцев в кафе, заселяют их в номера и нанимают персонал для развития отеля.",
+  "authors": [
+    "Simone Luciani",
+    "Klemens Franz",
+    "Virginio Gigli"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2015,
+  "categories": [
+    "Экономика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.95,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/grand_austria_hotel/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/182874"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.29,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/636272"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/grand_austria_hotel"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172058.jpg"
+  ],
+  "cover": "grand-austria-hotel/cover.jpg",
+  "gallery": []
+}

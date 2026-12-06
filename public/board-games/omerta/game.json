@@ -1,0 +1,58 @@
+{
+  "slug": "omerta",
+  "title": "Омерта",
+  "originalTitle": "Omerta",
+  "description": "Карточная игра на память о контрабанде в Чикаго 1932 года. Игроки меняют закрытые карты бутылок и помощников, стараясь запомнить их и вовремя завершить раунд с наименьшей суммой очков.",
+  "authors": [
+    "Adrien Dumont",
+    "Timothée Rignault",
+    "Florian Bellon"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2019,
+  "categories": [
+    "Карточная",
+    "Мафия"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.12,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/omerta/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/270445"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.73,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2300991"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/omerta"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "omerta/cover.jpg",
+  "gallery": [
+    "omerta/gallery-1.jpg"
+  ]
+}

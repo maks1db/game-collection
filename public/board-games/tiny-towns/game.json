@@ -1,0 +1,57 @@
+{
+  "slug": "tiny-towns",
+  "title": "Крошечные города",
+  "originalTitle": "Tiny Towns",
+  "description": "Игроки размещают ресурсы на небольшом поле по строительным шаблонам, возводят здания и стараются создать самый эффективный лесной городок.",
+  "authors": [
+    "Peter McPherson",
+    "Gong Studios",
+    "Matt Paquette"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 45,
+  "playTimeMax": 60,
+  "minAge": 14,
+  "year": 2019,
+  "categories": [
+    "Абстрактные",
+    "Строительство",
+    "Животные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.14,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/tiny_towns/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/265736"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.26,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1366065"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tiny_towns"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172037.jpg"
+  ],
+  "cover": "tiny-towns/cover.jpg",
+  "gallery": []
+}

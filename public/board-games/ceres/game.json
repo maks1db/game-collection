@@ -1,0 +1,55 @@
+{
+  "slug": "ceres",
+  "title": "Церера",
+  "originalTitle": "Ceres",
+  "description": "Добывающие корпорации осваивают астероидную колонию. Игроки строят и улучшают станции, нанимают общих рабочих, исследуют астероиды и выбирают собственную производственную стратегию.",
+  "authors": [
+    "Tan Ho Sim",
+    "Gustaf Sundström"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2022,
+  "categories": [
+    "Научная фантастика",
+    "Космос"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.44,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/ceres/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/349948"
+    },
+    {
+      "source": "Tesera",
+      "value": 5.57,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2022606"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/ceres"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "ceres/cover.jpg",
+  "gallery": []
+}

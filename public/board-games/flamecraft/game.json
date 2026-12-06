@@ -1,0 +1,49 @@
+{
+  "slug": "flamecraft",
+  "title": "Мастера пламени",
+  "originalTitle": "Flamecraft",
+  "description": "Хранители огня размещают маленьких драконов по ремесленным лавкам, улучшают их и зарабатывают репутацию в волшебном городе.",
+  "authors": [
+    "Manny Vega",
+    "Sandara Tang Sin Yun"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 14,
+  "year": 2022,
+  "categories": [
+    "Животные",
+    "Фэнтези",
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/flamecraft/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/336986"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/flamecraft"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172037.jpg"
+  ],
+  "cover": "flamecraft/cover.jpg",
+  "gallery": []
+}

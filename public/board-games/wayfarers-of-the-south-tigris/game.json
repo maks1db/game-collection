@@ -1,0 +1,50 @@
+{
+  "slug": "wayfarers-of-the-south-tigris",
+  "title": "Путешественники с южного Тигра",
+  "originalTitle": "Wayfarers of the South Tigris",
+  "description": "Исследователи в Багдаде эпохи Аббасидов наносят на карту открытия, размещают и улучшают кубики на планшете и развивают снаряжение для путешествий.",
+  "authors": [
+    "Shem Phillips",
+    "S J Macdonald",
+    "Mihajlo Dimitrievski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 12,
+  "year": 2022,
+  "categories": [
+    "Арабские",
+    "Исследование",
+    "Средневековые"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.54,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/wayfarers_of_the_south_tigris/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/350316"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/wayfarers_of_the_south_tigris"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172106.jpg"
+  ],
+  "cover": "wayfarers-of-the-south-tigris/cover.jpg",
+  "gallery": []
+}

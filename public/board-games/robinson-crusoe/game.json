@@ -1,0 +1,68 @@
+{
+  "slug": "robinson-crusoe",
+  "title": "Робинзон Крузо. Приключения на таинственном острове",
+  "originalTitle": "Robinson Crusoe: Adventures on the Cursed Island",
+  "description": "Кооперативная игра о выживании на необитаемом острове: исследуйте территории, преодолевайте опасности и выполняйте цели семи различных сценариев.",
+  "authors": [
+    "Ignacy Trzewiczek",
+    "Rafał Szyma",
+    "Vincent Dutrait",
+    "Piotr Słaby",
+    "Tomasz Bentkowski",
+    "Mateusz Bielski",
+    "Jerzy Ferdyn",
+    "Mateusz Kopacz",
+    "Mateusz Lenart",
+    "Maciej Mutwil",
+    "Zhao Run Quan",
+    "Michał J. Zieliński"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2012,
+  "categories": [
+    "Приключения",
+    "Исследование",
+    "Сражения",
+    "Поп-культура"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.32,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/robinson_crusoe_adventures_on_the_cursed_island/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/121921"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.11,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/103323"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/robinson_crusoe_adventures_on_the_cursed_island"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172051.jpg",
+    "raw-images/IMG_20261206_172101.jpg"
+  ],
+  "cover": "robinson-crusoe/cover.jpg",
+  "gallery": []
+}

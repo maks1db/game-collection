@@ -1,0 +1,37 @@
+{
+  "slug": "world-order-deluxe",
+  "title": "Мировой порядок. Расширенное издание",
+  "originalTitle": "World Order. Deluxe",
+  "description": "США, Китай, Россия и Евросоюз соперничают за глобальное влияние в 2010-х. Игроки сочетают дипломатию, экономическое давление, региональные союзы и военную силу.",
+  "authors": [
+    "Vangelis Bagiartakis",
+    "Miłosz Wojtasik",
+    "Varnavas Timotheou"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 120,
+  "playTimeMax": 180,
+  "minAge": 14,
+  "year": 2026,
+  "categories": [
+    "Экономика",
+    "Обучающие",
+    "Политика"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/world_order_deluxe"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "world-order-deluxe/cover.jpg",
+  "gallery": [
+    "world-order-deluxe/gallery-1.jpg"
+  ]
+}

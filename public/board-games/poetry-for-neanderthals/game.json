@@ -1,0 +1,45 @@
+{
+  "slug": "poetry-for-neanderthals",
+  "title": "Поэзия неандертальцев",
+  "originalTitle": "Poetry for Neanderthals",
+  "description": "Командная игра на объяснение слов, в которой разрешено использовать только односложные слова, а ошибка грозит ударом игрушечной дубинки и потерей очков.",
+  "authors": [],
+  "minPlayers": 2,
+  "maxPlayers": 12,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 7,
+  "year": 2020,
+  "categories": [
+    "Вечеринка",
+    "Разговорные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/poetry_for_neanderthals/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/312786"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/poetry_for_neanderthals"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172040.jpg"
+  ],
+  "cover": "poetry-for-neanderthals/cover.jpg",
+  "gallery": []
+}

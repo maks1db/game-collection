@@ -1,0 +1,47 @@
+{
+  "slug": "gzel",
+  "title": "Гжель",
+  "originalTitle": null,
+  "description": "Игроки соревнуются в создании бело-синих орнаментов, комбинируя жетоны цветов и узоров. Игра посвящена народному промыслу Гжели и создана в сотрудничестве с Всероссийским музеем декоративного искусства.",
+  "authors": [
+    "Kristina Soozar",
+    "Никита Сорокин",
+    "Марина Станкевич"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2025,
+  "categories": [
+    "Абстрактные",
+    "Древность",
+    "Средневековые",
+    "Математика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/gzel/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/gzel"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_172058.jpg"
+  ],
+  "cover": "gzel/cover.jpg",
+  "gallery": [
+    "gzel/gallery-1.jpg"
+  ]
+}

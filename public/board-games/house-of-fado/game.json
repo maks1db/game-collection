@@ -1,0 +1,58 @@
+{
+  "slug": "house-of-fado",
+  "title": "Дом фаду",
+  "originalTitle": "House of Fado",
+  "description": "«Дом фаду» — это динамичная и атмосферная евростратегия средней сложности для 1–4 игроков, в которой вы управляете португальским рестораном и нанимаете музыкантов для исполнения национальной меланхоличной музыки фаду. Партия строится на размещении работников на общем поле с возможностью выдворения соперников и использовании шестигранных кубиков для обозначения уровня известности без бросков.",
+  "authors": [
+    "Vital Lacerda",
+    "João Quintela Martins",
+    "Marina Costa"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 14,
+  "year": 2024,
+  "categories": [
+    "Экономика",
+    "Музыка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.47,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/house_of_fado/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.88,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2208834"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/house_of_fado"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_135707.jpg"
+  ],
+  "cover": "house-of-fado/cover.jpg",
+  "gallery": [
+    "house-of-fado/gallery-1.jpg",
+    "house-of-fado/gallery-2.jpg",
+    "house-of-fado/gallery-3.jpg",
+    "house-of-fado/gallery-4.jpg",
+    "house-of-fado/gallery-5.jpg",
+    "house-of-fado/gallery-6.jpg",
+    "house-of-fado/gallery-7.jpg",
+    "house-of-fado/gallery-8.jpg"
+  ]
+}

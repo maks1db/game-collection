@@ -1,0 +1,62 @@
+{
+  "slug": "wingspan",
+  "title": "Крылья",
+  "originalTitle": "Wingspan",
+  "description": "Орнитологи привлекают птиц разных видов в собственный заповедник. Карты птиц, ресурсы и действия образуют развивающийся движок, а цели четырёх раундов задают направление стратегии.",
+  "authors": [
+    "Elizabeth Hargrave",
+    "Ana Maria Martinez Jaramillo",
+    "Natalia Rojas",
+    "Beth Sobel"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 70,
+  "minAge": 10,
+  "year": 2019,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Экономика",
+    "Обучающие"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.67,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/wingspan/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/266192"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.94,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1352213"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/wingspan"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_172101.jpg"
+  ],
+  "cover": "wingspan/cover.jpg",
+  "gallery": [
+    "wingspan/gallery-1.jpg"
+  ]
+}

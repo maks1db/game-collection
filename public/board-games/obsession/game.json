@@ -1,0 +1,59 @@
+{
+  "slug": "obsession",
+  "title": "Обольщение",
+  "originalTitle": "Obsession",
+  "description": "Главы поместий в викторианском Дербыши восстанавливают богатство и репутацию семей. Строительство, управление слугами и светские мероприятия помогают заводить влиятельные знакомства и выполнять требования будущего брачного союза.",
+  "authors": [
+    "Dan Hallagan"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 90,
+  "minAge": 13,
+  "year": 2018,
+  "categories": [
+    "Экономика",
+    "Индустриальные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.55,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/obsession/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/231733"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1331270"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/obsession"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_171547.jpg",
+    "raw-images/IMG_20261206_172030.jpg",
+    "raw-images/IMG_20261206_172109.jpg"
+  ],
+  "cover": "obsession/cover.jpg",
+  "gallery": [
+    "obsession/gallery-1.jpg"
+  ]
+}

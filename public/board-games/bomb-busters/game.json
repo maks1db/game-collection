@@ -1,0 +1,55 @@
+{
+  "slug": "bomb-busters",
+  "title": "Это Бомба",
+  "originalTitle": "Bomb Busters",
+  "description": "Кооперативная дедуктивная игра об обезвреживании бомбы. Участники по значениям собственных проводов вычисляют совпадения у коллег и перерезают пары, избегая опасных красных проводов.",
+  "authors": [
+    "Hisashi Hayashi"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 12,
+  "year": 2024,
+  "categories": [
+    "Дедукция",
+    "Секретные агенты"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.17,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/bomb_busters/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.69,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2386637"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/bomb_busters"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_171547.jpg",
+    "raw-images/IMG_20261206_171553.jpg",
+    "raw-images/IMG_20261206_172030.jpg",
+    "raw-images/IMG_20261206_172033.jpg",
+    "raw-images/IMG_20261206_172109.jpg",
+    "raw-images/IMG_20261206_172112.jpg"
+  ],
+  "cover": "bomb-busters/cover.jpg",
+  "gallery": [
+    "bomb-busters/gallery-1.jpg"
+  ]
+}

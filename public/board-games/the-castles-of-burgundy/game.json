@@ -1,0 +1,59 @@
+{
+  "slug": "the-castles-of-burgundy",
+  "title": "Замки Бургундии",
+  "originalTitle": "The Castles of Burgundy",
+  "description": "Аристократы застраивают средневековые княжества тайлами поселений, замков, шахт и торговых объектов. Значения двух кубиков определяют доступные действия, но на них можно влиять и снижать роль случайности.",
+  "authors": [
+    "Stefan Feld",
+    "Harald Lieske",
+    "Julien Delval"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 90,
+  "minAge": 12,
+  "year": 2011,
+  "categories": [
+    "Кубики",
+    "Средневековые",
+    "Строительство"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.23,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_castles_of_burgundy/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/84876"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.34,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/21157"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_castles_of_burgundy"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "the-castles-of-burgundy/cover.jpg",
+  "gallery": [
+    "the-castles-of-burgundy/gallery-1.jpg"
+  ]
+}

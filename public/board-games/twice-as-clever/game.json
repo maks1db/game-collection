@@ -1,0 +1,54 @@
+{
+  "slug": "twice-as-clever",
+  "title": "Дважды хитрый",
+  "originalTitle": "Twice As Clever",
+  "description": "Продолжение «Хитрого хода» с новыми комбинациями в блокноте. Игроки выбирают кубики для собственных областей, а менее удобные значения оставляют соперникам.",
+  "authors": [
+    "Wolfgang Warsch",
+    "Leon Schiffer"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2019,
+  "categories": [
+    "Кубики"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.41,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/twice_as_clever/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/269210"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1382256"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/twice_as_clever"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "twice-as-clever/cover.jpg",
+  "gallery": []
+}

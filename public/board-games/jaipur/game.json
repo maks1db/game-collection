@@ -1,0 +1,57 @@
+{
+  "slug": "jaipur",
+  "title": "Джайпур",
+  "originalTitle": "Jaipur",
+  "description": "Два торговца соперничают за поставки ко двору махараджи. Игроки пополняют руку из общего рынка, собирают стада верблюдов и продают однотипные товары ради ценных наград и печатей.",
+  "authors": [
+    "Sébastien Pauchon",
+    "Vincent Dutrait",
+    "Alexandre Roche"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 12,
+  "year": 2009,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.09,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/jaipur/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/54043"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/5114"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/jaipur"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "jaipur/cover.jpg",
+  "gallery": [
+    "jaipur/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "slug": "the-white-castle",
+  "title": "Белый замок",
+  "originalTitle": "The White Castle",
+  "description": "Кланы соревнуются за влияние при дворе замка Химэдзи. Игроки размещают работников и используют кубики для ухода за садами, защиты стен и продвижения придворных.",
+  "authors": [
+    "Isra C.",
+    "Shei S."
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 70,
+  "playTimeMax": 90,
+  "minAge": 12,
+  "year": 2023,
+  "categories": [
+    "Кубики",
+    "Экономика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.96,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_white_castle/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/371942"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2178717"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_white_castle"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "the-white-castle/cover.jpg",
+  "gallery": [
+    "the-white-castle/gallery-1.jpg",
+    "the-white-castle/gallery-2.jpg"
+  ]
+}

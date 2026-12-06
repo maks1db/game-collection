@@ -1,0 +1,59 @@
+{
+  "slug": "treasure-island",
+  "title": "Остров сокровищ. Тайна Джона Сильвера",
+  "originalTitle": "Treasure Island",
+  "description": "Пираты ищут клад на острове, полагаясь на подсказки пленённого Джона Сильвера, который знает его местонахождение, блефует и ждёт случая сбежать.",
+  "authors": [
+    "Marc Paquien",
+    "Vincent Dutrait"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2018,
+  "categories": [
+    "Блеф",
+    "Дедукция",
+    "Исследование",
+    "Поп-культура",
+    "Пираты"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.39,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/treasure_island/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/242639"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.71,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1300967"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/treasure_island"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172040.jpg",
+    "raw-images/IMG_20261206_172104.jpg"
+  ],
+  "cover": "treasure-island/cover.jpg",
+  "gallery": []
+}

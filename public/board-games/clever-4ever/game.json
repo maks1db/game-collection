@@ -1,0 +1,54 @@
+{
+  "slug": "clever-4ever",
+  "title": "Ве4но хитрый",
+  "originalTitle": "Clever 4Ever",
+  "description": "Самостоятельное продолжение серии «Хитрый ход» с новыми категориями очков. Игроки распределяют кубики по цветным областям, создают цепочки бонусов и делятся невыбранными значениями с соперниками.",
+  "authors": [
+    "Wolfgang Warsch"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 14,
+  "year": 2022,
+  "categories": [
+    "Кубики",
+    "Математика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/clever_4ever/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/366162"
+    },
+    {
+      "source": "Tesera",
+      "value": 4.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2107115"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/clever_4ever"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "clever-4ever/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "rats-of-wistar",
+  "title": "Побег из Вистара",
+  "originalTitle": "Rats of Wistar",
+  "description": "Евростратегия о разумных крысах: размещайте предводителей на вращающемся колесе действий, распределяйте работников по зонам, исследуйте ферму и создавайте изобретения.",
+  "authors": [
+    "Simone Luciani",
+    "Danilo Sabia",
+    "Sara Valentino",
+    "Candida Corsi"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2023,
+  "categories": [
+    "Животные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/rats_of_wistar/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/387780"
+    },
+    {
+      "source": "Tesera",
+      "value": 10,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2234102"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/rats_of_wistar"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172058.jpg"
+  ],
+  "cover": "rats-of-wistar/cover.jpg",
+  "gallery": []
+}

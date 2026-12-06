@@ -1,0 +1,53 @@
+{
+  "slug": "decorum",
+  "title": "Décorum",
+  "originalTitle": "Décorum",
+  "description": "Кооперативная логическая игра об оформлении общего дома. Игроки тайно получают разные требования к комнатам и предметам, а сообщать о реакции на действия партнёра можно только короткими оговоренными фразами.",
+  "authors": [],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 13,
+  "year": 2021,
+  "categories": [
+    "Пазл"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.78,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/decorum/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/344554"
+    },
+    {
+      "source": "Tesera",
+      "value": 6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2000713"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/decorum"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "decorum/cover.jpg",
+  "gallery": [
+    "decorum/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "starship-captains",
+  "title": "Звёздные Капитаны",
+  "originalTitle": "Starship Captains",
+  "description": "Капитаны звездолётов исследуют галактику, выполняют миссии, сражаются с пиратами, обучают команду и осваивают инопланетные технологии.",
+  "authors": [
+    "Radim Pech",
+    "Jakub Politzer",
+    "František Sedláček",
+    "Peter B. Hoffgaard",
+    "Mergen Erdenebayar",
+    "Jiří Mikovec"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 100,
+  "minAge": 12,
+  "year": 2022,
+  "categories": [
+    "Научная фантастика",
+    "Космос"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.78,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/starship_captains/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/363369"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/starship_captains"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172048.jpg"
+  ],
+  "cover": "starship-captains/cover.jpg",
+  "gallery": []
+}

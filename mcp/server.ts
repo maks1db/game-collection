@@ -50,7 +50,7 @@ server.registerTool(
   'search_source',
   {
     description:
-      'Ищет игру на Nastolio или Tesera; для BGG возвращает URL для ручного браузерного сценария',
+      'Ищет игру или до 50 названий на Nastolio или Tesera; для BGG возвращает URL для ручного браузерного сценария',
     inputSchema: searchSourceSchema,
   },
   async (args) => searchSource(args),

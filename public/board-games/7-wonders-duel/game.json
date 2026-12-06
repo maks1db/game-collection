@@ -1,0 +1,58 @@
+{
+  "slug": "7-wonders-duel",
+  "title": "7 Чудес. Дуэль",
+  "originalTitle": "7 Wonders Duel",
+  "description": "Самостоятельная игра серии для двух участников: выбирайте карты из особых раскладов, развивайте цивилизацию и победите через очки, науку или военное превосходство.",
+  "authors": [
+    "Bruno Cathala",
+    "Antoine Bauza",
+    "Miguel Coimbra"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2015,
+  "categories": [
+    "Древность",
+    "Карточная",
+    "Строительство",
+    "Цивилизации"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.18,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/7_wonders_duel/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/173346"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.36,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/563105"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/7_wonders_duel"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172053.jpg"
+  ],
+  "cover": "7-wonders-duel/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,53 @@
+{
+  "slug": "sheriff-of-nottingham-second-edition",
+  "title": "Шериф Ноттингема. Вторая редакция",
+  "originalTitle": "Sheriff of Nottingham (Second Edition)",
+  "description": "Торговцы провозят товары на рынок, используя блеф и взятки, а сменяющийся шериф решает, чьи мешки досмотреть. Во вторую редакцию входят обновлённые правила и дополнительные модули.",
+  "authors": [
+    "Sérgio Halaban",
+    "André Zatz"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 60,
+  "playTimeMax": 60,
+  "minAge": 14,
+  "year": 2020,
+  "categories": [
+    "Блеф",
+    "Карточная",
+    "Юмор",
+    "Средневековые",
+    "Переговоры",
+    "Поп-культура",
+    "Вечеринка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/sheriff_of_nottingham_second_edition/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/298638"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/sheriff_of_nottingham_second_edition"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172045.jpg"
+  ],
+  "cover": "sheriff-of-nottingham-second-edition/cover.jpg",
+  "gallery": []
+}

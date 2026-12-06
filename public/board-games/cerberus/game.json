@@ -1,0 +1,64 @@
+{
+  "slug": "cerberus",
+  "title": "Цербер",
+  "originalTitle": "Cerberus",
+  "description": "Полукооперативный побег из подземного мира, охраняемого трёхголовым Цербером. Игрокам нужно сообща добраться до лодки, но мест всем не хватит, поэтому сотрудничество постепенно сменяется жертвами и торгом.",
+  "authors": [
+    "Pierre Buty",
+    "Pierre Ples"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 7,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2018,
+  "categories": [
+    "Приключения",
+    "Мифология",
+    "Переговоры"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.51,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/cerberus/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/256918"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.22,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1324726"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/cerberus"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_171547.jpg",
+    "raw-images/IMG_20261206_171553.jpg",
+    "raw-images/IMG_20261206_172030.jpg",
+    "raw-images/IMG_20261206_172033.jpg",
+    "raw-images/IMG_20261206_172109.jpg",
+    "raw-images/IMG_20261206_172112.jpg"
+  ],
+  "cover": "cerberus/cover.jpg",
+  "gallery": [
+    "cerberus/gallery-1.jpg"
+  ]
+}

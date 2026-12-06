@@ -1,0 +1,57 @@
+{
+  "slug": "revive",
+  "title": "Проект Возрождение",
+  "originalTitle": "Revive",
+  "description": "Племена восстанавливают цивилизацию на замороженных землях спустя пять тысяч лет после катастрофы. Игроки исследуют территории, улучшают карты и машины, развивают технологии и заселяют ключевые локации без прямых сражений.",
+  "authors": [
+    "Eilif Svensson",
+    "Kristian Amundsen Østby",
+    "Helge Meissner",
+    "Anna Wermlund",
+    "Gjermund Bohne",
+    "Martin Mottet",
+    "Dan Roff"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2022,
+  "categories": [
+    "Цивилизации",
+    "Индустриальные",
+    "Научная фантастика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.03,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/revive/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/332772"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/revive"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_172106.jpg"
+  ],
+  "cover": "revive/cover.jpg",
+  "gallery": [
+    "revive/gallery-1.jpg"
+  ]
+}

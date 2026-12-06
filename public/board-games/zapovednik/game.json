@@ -1,0 +1,37 @@
+{
+  "slug": "zapovednik",
+  "title": "Заповедник",
+  "originalTitle": null,
+  "description": "Небольшая игра о создании собственного заповедника. Участники подбирают среду обитания и размещают животных так, чтобы все обитатели оказались в подходящих условиях.",
+  "authors": [
+    "Максим Верещагин",
+    "Ульяна Антоненко"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 15,
+  "playTimeMax": 20,
+  "minAge": 6,
+  "year": 2011,
+  "categories": [
+    "Детская",
+    "Животные",
+    "Фермерские"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/zapovednik"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_172058.jpg"
+  ],
+  "cover": "zapovednik/cover.jpg",
+  "gallery": [
+    "zapovednik/gallery-1.jpg"
+  ]
+}

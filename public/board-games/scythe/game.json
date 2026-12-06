@@ -1,0 +1,57 @@
+{
+  "slug": "scythe",
+  "title": "Серп",
+  "originalTitle": "Scythe",
+  "description": "Стратегия в альтернативной Восточной Европе: развивайте производство, добывайте ресурсы, используйте боевые шагоходы и выполняйте разнообразные условия победы.",
+  "authors": [
+    "Jamey Stegmaier",
+    "Jakub Rozalski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 90,
+  "playTimeMax": 115,
+  "minAge": 14,
+  "year": 2016,
+  "categories": [
+    "Экономика",
+    "Сражения",
+    "Научная фантастика",
+    "Строительство"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.96,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/scythe/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/169786"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.31,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/478961"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/scythe"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172051.jpg"
+  ],
+  "cover": "scythe/cover.jpg",
+  "gallery": []
+}

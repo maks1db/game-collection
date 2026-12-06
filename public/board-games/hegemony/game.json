@@ -1,0 +1,60 @@
+{
+  "slug": "hegemony",
+  "title": "Гегемония. Классовая борьба",
+  "originalTitle": "Hegemony: Lead your class to victory",
+  "description": "Асимметричная политико-экономическая игра о рабочем и среднем классе, корпорациях и государстве. Каждая сторона использует собственные механики и пытается проводить реформы, развивать экономику и усиливать влияние.",
+  "authors": [
+    "Vangelis Bagiartakis",
+    "Jakub Skop",
+    "Varnavas Timotheou"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 180,
+  "minAge": 14,
+  "year": 2023,
+  "categories": [
+    "Экономика",
+    "Обучающие",
+    "Политика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.35,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/hegemony_lead_your_class_to_victory/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/321608"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1770386"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/hegemony_lead_your_class_to_victory"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "hegemony/cover.jpg",
+  "gallery": [
+    "hegemony/gallery-1.jpg",
+    "hegemony/gallery-2.jpg"
+  ]
+}

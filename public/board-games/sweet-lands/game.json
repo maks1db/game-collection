@@ -1,0 +1,50 @@
+{
+  "slug": "sweet-lands",
+  "title": "Сладкоземье",
+  "originalTitle": "Sweet Lands",
+  "description": "Евростратегия о борьбе за власть в королевстве сладостей. Игроки развивают город, заручаются поддержкой горожан и строят карточный движок, используя способности четырнадцати персонажей.",
+  "authors": [
+    "totsuca chuo",
+    "Tatsuki Asano"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 100,
+  "playTimeMax": 200,
+  "minAge": 14,
+  "year": 2025,
+  "categories": [
+    "Фэнтези"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.11,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/sweet_lands/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2392327"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/sweet_lands"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_172104.jpg"
+  ],
+  "cover": "sweet-lands/cover.jpg",
+  "gallery": [
+    "sweet-lands/gallery-1.jpg"
+  ]
+}

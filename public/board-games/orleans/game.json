@@ -1,0 +1,58 @@
+{
+  "slug": "orleans",
+  "title": "Орлеан",
+  "originalTitle": "Orléans",
+  "description": "В средневековой Франции игроки вербуют сторонников и вытягивают их из мешка для активации действий. Развитие торговли, науки и состава мешка помогает набирать очки влияния.",
+  "authors": [
+    "Reiner Stockhausen",
+    "Klemens Franz"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 90,
+  "minAge": 12,
+  "year": 2014,
+  "categories": [
+    "Средневековые",
+    "Религия",
+    "Путешествия"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/orleans/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/164928"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/471170"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/orleans"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "orleans/cover.jpg",
+  "gallery": [
+    "orleans/gallery-1.jpg"
+  ]
+}

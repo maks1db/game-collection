@@ -1,0 +1,50 @@
+{
+  "slug": "deep-regrets",
+  "title": "Глубокие печали",
+  "originalTitle": "Deep Regrets",
+  "description": "Стратегическая хоррор-игра о рискованной рыбалке. Кубики определяют силу улова, а странная добыча приносит сожаления: они усиливают безумие и открывают преимущества, но самый ожесточённый рыбак рискует потерять ценный трофей.",
+  "authors": [
+    "Judson Cowan"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2025,
+  "categories": [
+    "Кубики",
+    "Ужас",
+    "Морские"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.94,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/deep_regrets/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2382163"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/deep_regrets"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "deep-regrets/cover.jpg",
+  "gallery": [
+    "deep-regrets/gallery-1.jpg"
+  ]
+}

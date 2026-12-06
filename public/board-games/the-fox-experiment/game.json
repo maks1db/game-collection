@@ -1,0 +1,48 @@
+{
+  "slug": "the-fox-experiment",
+  "title": "Эксперимент. Домашние лисы",
+  "originalTitle": "The Fox Experiment",
+  "description": "Игроки воспроизводят эксперимент по одомашниванию лис: выбирают пары особей, бросают кубики наследственных черт, выводят щенков и проводят исследования.",
+  "authors": [
+    "Elizabeth Hargrave",
+    "Jeff Fraser"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 60,
+  "minAge": 14,
+  "year": 2023,
+  "categories": [
+    "Животные",
+    "Кубики"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.15,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_fox_experiment/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/368432"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_fox_experiment"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172055.jpg"
+  ],
+  "cover": "the-fox-experiment/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "cartographers",
+  "title": "Картографы",
+  "originalTitle": "Cartographers: A Roll Player Tale",
+  "description": "Игроки рисуют карту новых земель королевства, размещая типы местности по открытым картам. Победные очки зависят от королевских указов, а форпосты драгулов мешают развитию территории.",
+  "authors": [
+    "Luis Francisco",
+    "Jordy Adan",
+    "Lucas Ribeiro"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 100,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2019,
+  "categories": [
+    "Фэнтези",
+    "Строительство"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.36,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/cartographers_a_roll_player_tale/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/263918"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.55,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1396932"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/cartographers_a_roll_player_tale"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "cartographers/cover.jpg",
+  "gallery": [
+    "cartographers/gallery-1.jpg",
+    "cartographers/gallery-2.jpg"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "familiar-tales",
+  "title": "Фамильяры. Семейные тайны",
+  "originalTitle": "Familiar Tales",
+  "description": "Сюжетное кооперативное приключение о четырёх фамильярах волшебника, которые защищают необычного ребёнка, развивают навыки и сражаются с силами зла.",
+  "authors": [
+    "Jerry Hawthorne",
+    "Dan Smith",
+    "JJ Ariosa",
+    "Tregis",
+    "Fajareka Setiawan",
+    "Vanessa Morales"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 120,
+  "minAge": 8,
+  "year": 2022,
+  "categories": [
+    "Приключения",
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/familiar_tales/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/350948"
+    },
+    {
+      "source": "Tesera",
+      "value": 5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1974169"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/familiar_tales"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172040.jpg"
+  ],
+  "cover": "familiar-tales/cover.jpg",
+  "gallery": []
+}

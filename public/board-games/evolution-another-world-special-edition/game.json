@@ -1,0 +1,51 @@
+{
+  "slug": "evolution-another-world-special-edition",
+  "title": "Эволюция волшебных тварей. Подарочный набор",
+  "originalTitle": "Evolution: Another World – Special Edition",
+  "description": "Волшебные существа собирают кристаллы энергии, развивают способности и трансмутируют. Подарочный набор включает базовую игру и несколько дополнений.",
+  "authors": [
+    "Юрий Ямщиков",
+    "Maria Efremova"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 11,
+  "year": 2024,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Обучающие",
+    "Экология",
+    "Фэнтези"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/evolution_another_world_special_edition/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2233002"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/evolution_another_world_special_edition"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172051.jpg"
+  ],
+  "cover": "evolution-another-world-special-edition/cover.jpg",
+  "gallery": []
+}

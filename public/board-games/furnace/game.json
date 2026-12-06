@@ -1,0 +1,58 @@
+{
+  "slug": "furnace",
+  "title": "Индустрия",
+  "originalTitle": "Furnace",
+  "description": "Промышленные магнаты приобретают и улучшают предприятия, добывают и перерабатывают ресурсы, создавая прибыльные производственные цепочки.",
+  "authors": [
+    "Иван Лашин",
+    "Сергей Дулин",
+    "Мария Иванова",
+    "Илья Коновалов",
+    "Vadim Poluboyarov",
+    "Егор Жарков"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2020,
+  "categories": [
+    "Индустриальные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.36,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/furnace/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/318084"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1731710"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/furnace"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172042.jpg"
+  ],
+  "cover": "furnace/cover.jpg",
+  "gallery": []
+}

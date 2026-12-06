@@ -1,0 +1,50 @@
+{
+  "slug": "penumbra-trials-of-arcana",
+  "title": "Пенумбра",
+  "originalTitle": "Penumbra: Trials of Arcana",
+  "description": "Комплексная евроигра о начинающих волшебниках: развивайте магические дисциплины, изучайте заклинания, варите зелья, призывайте фамильяров и проходите испытания.",
+  "authors": [
+    "Dmitry Bogdanov",
+    "Дмитрий Богданов"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2024,
+  "categories": [
+    "Приключения",
+    "Карточная",
+    "Кубики",
+    "Фэнтези"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/penumbra_trials_of_arcana/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.77,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2364037"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/penumbra_trials_of_arcana"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172101.jpg"
+  ],
+  "cover": "penumbra-trials-of-arcana/cover.jpg",
+  "gallery": []
+}

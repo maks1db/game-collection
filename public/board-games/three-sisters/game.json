@@ -1,0 +1,50 @@
+{
+  "slug": "three-sisters",
+  "title": "Три сестры",
+  "originalTitle": "Three Sisters",
+  "description": "Игра о совместном выращивании тыквы, кукурузы и бобов. За восемь раундов игроки выбирают сгруппированные кубики, развивают участок и используют бонусы рынка, сарая и дождя.",
+  "authors": [
+    "Ben Pinchback",
+    "Matt Riddle"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2022,
+  "categories": [
+    "Кубики",
+    "Фермерские"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/three_sisters/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/291845"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/three_sisters"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "three-sisters/cover.jpg",
+  "gallery": [
+    "three-sisters/gallery-1.jpg"
+  ]
+}

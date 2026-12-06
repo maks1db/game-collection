@@ -1,0 +1,48 @@
+{
+  "slug": "shackleton-base",
+  "title": "База Шеклтон. Путешествие на Луну",
+  "originalTitle": "Shackleton Base: A Journey to the Moon",
+  "description": "Космические агентства развивают лунную базу, выбирают шаттлы, направляют астронавтов, строят сооружения и финансируют проекты трёх уникальных корпораций.",
+  "authors": [
+    "Nestore Mangone",
+    "Fabio Lopiano",
+    "David Sitbon"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2024,
+  "categories": [
+    "Космос"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.64,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/shackleton_base_a_journey_to_the_moon/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.85,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2305497"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/shackleton_base_a_journey_to_the_moon"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172101.jpg"
+  ],
+  "cover": "shackleton-base/cover.jpg",
+  "gallery": []
+}

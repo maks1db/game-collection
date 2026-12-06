@@ -1,0 +1,62 @@
+{
+  "slug": "imperial-settlers-roll-and-write",
+  "title": "Поселенцы. Наброски империи",
+  "originalTitle": "Imperial Settlers: Roll & Write",
+  "description": "Самостоятельная игра во вселенной «Поселенцев» с бросками кубиков и записями: добывайте ресурсы, возводите постройки и собирайте урожай.",
+  "authors": [
+    "Ignacy Trzewiczek",
+    "Rafał Szyma",
+    "Tomasz Jedruszek",
+    "Denis Martynets",
+    "Aga Jakimiec",
+    "Grzegorz Bobrowski",
+    "Roman Kucharski",
+    "Maria Pekina"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2019,
+  "categories": [
+    "Строительство",
+    "Цивилизации",
+    "Кубики"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.04,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/imperial_settlers_roll_write/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/270836"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.52,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1396926"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/imperial_settlers_roll_write"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172053.jpg"
+  ],
+  "cover": "imperial-settlers-roll-and-write/cover.jpg",
+  "gallery": []
+}

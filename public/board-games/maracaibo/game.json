@@ -1,0 +1,60 @@
+{
+  "slug": "maracaibo",
+  "title": "Маракайбо",
+  "originalTitle": "Maracaibo",
+  "description": "Капитаны сражаются за влияние в Карибском море XVII века. Торговля, задания, экспедиции, помощники и развитие корабля предлагают несколько взаимосвязанных путей к победе.",
+  "authors": [
+    "Alexander Pfister",
+    "Fiore GmbH",
+    "Andreas Resch",
+    "Aline Kirrmann"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 150,
+  "minAge": 12,
+  "year": 2019,
+  "categories": [
+    "Экономика",
+    "Исследование"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.56,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/maracaibo/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/276025"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.96,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1324435"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/maracaibo"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "maracaibo/cover.jpg",
+  "gallery": [
+    "maracaibo/gallery-1.jpg",
+    "maracaibo/gallery-2.jpg"
+  ]
+}

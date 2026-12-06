@@ -1,0 +1,56 @@
+{
+  "slug": "earth",
+  "title": "Земля",
+  "originalTitle": "Earth",
+  "description": "Карточная стратегия о создании самоподдерживающихся экосистем: выращивайте растения, развивайте территории и используйте компост для дальнейшего роста.",
+  "authors": [
+    "Maxime Tardif"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 45,
+  "playTimeMax": 90,
+  "minAge": 13,
+  "year": 2023,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Экология",
+    "Строительство"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.22,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/earth/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/350184"
+    },
+    {
+      "source": "Tesera",
+      "value": 5.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2026153"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/earth"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172101.jpg"
+  ],
+  "cover": "earth/cover.jpg",
+  "gallery": []
+}

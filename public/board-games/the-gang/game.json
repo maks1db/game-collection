@@ -1,0 +1,51 @@
+{
+  "slug": "the-gang",
+  "title": "The Gang",
+  "originalTitle": "The Gang",
+  "description": "Кооперативная игра на основе Техасского холдема. Участники без обсуждения выбирают фишки оценки своих рук и уточняют прогноз по мере открытия общих карт, пытаясь вскрыть три банковских хранилища до трёх срабатываний сигнализации.",
+  "authors": [
+    "Джон Купер",
+    "Kory Heath"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.43,
+      "scale": 10,
+      "votes": 119,
+      "url": "https://tesera.ru/game/the-gang/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": 4699,
+      "url": "https://boardgamegeek.com/boardgame/411567"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/the-gang/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_171547.jpg",
+    "raw-images/IMG_20261206_171553.jpg",
+    "raw-images/IMG_20261206_172030.jpg",
+    "raw-images/IMG_20261206_172033.jpg",
+    "raw-images/IMG_20261206_172109.jpg",
+    "raw-images/IMG_20261206_172112.jpg"
+  ],
+  "cover": "the-gang/cover.jpg",
+  "gallery": []
+}

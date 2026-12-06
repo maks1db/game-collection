@@ -1,0 +1,56 @@
+{
+  "slug": "sky-team",
+  "title": "Крутое пике",
+  "originalTitle": "Sky Team",
+  "description": "Два пилота кооперируются для посадки пассажирского самолёта. Не обсуждая решения, они размещают кубики в кабине, контролируя крен, скорость, закрылки, шасси и связь с диспетчером.",
+  "authors": [
+    "Luc Remond",
+    "Sébastien Bizos"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2023,
+  "categories": [
+    "Авиация"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.09,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/sky_team/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/373106"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.05,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2203653"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/sky_team"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "sky-team/cover.jpg",
+  "gallery": [
+    "sky-team/gallery-1.jpg"
+  ]
+}

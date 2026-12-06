@@ -1,0 +1,55 @@
+{
+  "slug": "lewis-and-clark",
+  "title": "Льюис и Кларк. Экспедиция",
+  "originalTitle": "Lewis & Clark: The Expedition",
+  "description": "Карточная гонка экспедиций через Северную Америку: нанимайте персонажей, управляйте ресурсами и первым доберитесь до западного побережья.",
+  "authors": [
+    "Cédrick Chaboussit",
+    "Vincent Dutrait"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 120,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2013,
+  "categories": [
+    "Дикий запад",
+    "Гонка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/lewis_clark/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/140620"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.93,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/227480"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/lewis_clark"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172045.jpg"
+  ],
+  "cover": "lewis-and-clark/cover.jpg",
+  "gallery": []
+}

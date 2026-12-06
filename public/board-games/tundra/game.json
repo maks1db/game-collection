@@ -1,0 +1,54 @@
+{
+  "slug": "tundra",
+  "title": "Тундра",
+  "originalTitle": "Tundra",
+  "description": "Стратегия об освоении северных земель: нанимайте работников, добывайте ресурсы, возводите здания и выполняйте задания, пока царь медведь не проснулся весной.",
+  "authors": [
+    "David Simiand",
+    "Luc Remond"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2024,
+  "categories": [
+    "Кубики",
+    "Экономика",
+    "Строительство",
+    "Исследование"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/tundra/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.49,
+      "scale": 10,
+      "votes": 28,
+      "url": "https://tesera.ru/game/tundra/"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tundra"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/tundra/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172055.jpg"
+  ],
+  "cover": "tundra/cover.jpg",
+  "gallery": []
+}

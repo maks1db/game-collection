@@ -18,7 +18,8 @@
   "categories": [
     "Животные",
     "Экология",
-    "Строительство"
+    "Строительство",
+    "животные / природа"
   ],
   "ratings": [
     {
@@ -27,6 +28,13 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/sanctuary_2/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.45,
+      "scale": 10,
+      "votes": 27,
+      "url": "https://tesera.ru/game/sanctuary/"
     }
   ],
   "sources": [
@@ -37,6 +45,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/441696/sanctuary"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/sanctuary/"
     }
   ],
   "confidence": "high",

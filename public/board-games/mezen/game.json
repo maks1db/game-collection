@@ -1,0 +1,55 @@
+{
+  "slug": "mezen",
+  "title": "Мезень",
+  "originalTitle": null,
+  "description": "Северные ремесленники комбинируют символы и переворачивают жетоны, создавая орнаменты в стиле мезенской росписи и выполняя цели.",
+  "authors": [
+    "Никита Сорокин",
+    "Mariya Stankevich"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2023,
+  "categories": [
+    "Абстрактные",
+    "Экология"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.51,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/mezen/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/380183"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.74,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2190554"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/mezen"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172042.jpg"
+  ],
+  "cover": "mezen/cover.jpg",
+  "gallery": []
+}

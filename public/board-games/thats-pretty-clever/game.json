@@ -1,0 +1,57 @@
+{
+  "slug": "thats-pretty-clever",
+  "title": "Хитрый ход",
+  "originalTitle": "That's Pretty Clever",
+  "description": "Игроки бросают шесть кубиков и выбирают значения для цветовых комбинаций в личном блокноте. Особые правила каждой области позволяют выстраивать цепочки и набирать больше очков.",
+  "authors": [
+    "Wolfgang Warsch",
+    "Leon Schiffer"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2018,
+  "categories": [
+    "Кубики"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.36,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/thats_pretty_clever/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/244522"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1254358"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/thats_pretty_clever"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "thats-pretty-clever/cover.jpg",
+  "gallery": [
+    "thats-pretty-clever/gallery-1.jpg",
+    "thats-pretty-clever/gallery-2.jpg"
+  ]
+}

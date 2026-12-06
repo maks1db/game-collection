@@ -12,6 +12,8 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "catalog:validate": "node .kimi-code/skills/import-board-games/scripts/validate-catalog.mjs",
+    "image:read": "npm run build:mcp && node dist-mcp/read-image.js",
+    "image:import": "npm run build:mcp && node dist-mcp/import-image.js",
     "preview": "vite preview"
   },
   "dependencies": {

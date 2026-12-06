@@ -1,0 +1,48 @@
+{
+  "slug": "city-of-the-great-machine",
+  "title": "Город Великой машины",
+  "originalTitle": "City of the Great Machine",
+  "description": "Асимметричная стратегия со скрытыми перемещениями: герои тайно организуют восстания в стимпанк-городе, а искусственный интеллект пытается их выследить и завершить свой план.",
+  "authors": [
+    "German Tikhomirov"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2023,
+  "categories": [
+    "Индустриальные",
+    "Миниатюры",
+    "Научная фантастика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.65,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_city_of_the_great_machine/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/263895"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_city_of_the_great_machine"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172040.jpg"
+  ],
+  "cover": "city-of-the-great-machine/cover.jpg",
+  "gallery": []
+}

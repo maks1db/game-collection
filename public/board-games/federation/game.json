@@ -1,0 +1,57 @@
+{
+  "slug": "federation",
+  "title": "Федерация",
+  "originalTitle": "Federation",
+  "description": "Космическая евроигра с двусторонними рабочими-послами: участники торгуют, выполняют миссии, влияют на законы сената и борются за вступление в федерацию.",
+  "authors": [
+    "Dimitri Perrier",
+    "Matthieu Verdier",
+    "Miguel Coimbra"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2022,
+  "categories": [
+    "Политика",
+    "Научная фантастика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.51,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/federation_2/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/345868"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.28,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2000882"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/federation_2"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172055.jpg",
+    "raw-images/IMG_20261206_172106.jpg"
+  ],
+  "cover": "federation/cover.jpg",
+  "gallery": []
+}

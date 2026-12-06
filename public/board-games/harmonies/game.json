@@ -1,0 +1,54 @@
+{
+  "slug": "harmonies",
+  "title": "Гармония",
+  "originalTitle": "Harmonies",
+  "description": "Игроки создают ландшафты из цветных трехмерных фишек и заселяют их животными. Форма и высота ареалов определяют выполнение заданий и итоговые очки.",
+  "authors": [
+    "Johan Benvenuto",
+    "Maëva da Silva"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "Животные",
+    "Экология",
+    "Абстрактные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.04,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/harmonies/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.94,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2338701"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/harmonies"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_171547.jpg",
+    "raw-images/IMG_20261206_172030.jpg",
+    "raw-images/IMG_20261206_172109.jpg"
+  ],
+  "cover": "harmonies/cover.jpg",
+  "gallery": [
+    "harmonies/gallery-1.jpg"
+  ]
+}

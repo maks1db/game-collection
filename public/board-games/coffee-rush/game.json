@@ -1,0 +1,55 @@
+{
+  "slug": "coffee-rush",
+  "title": "Время кофе",
+  "originalTitle": "Coffee Rush",
+  "description": "Бариста быстро выполняют заказы посетителей, собирая из объёмных компонентов кофе, чай и другие напитки и повышая свою репутацию.",
+  "authors": [
+    "Euijin Han"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2023,
+  "categories": [
+    "Индустриальные",
+    "Коллекционирование",
+    "Поп-культура"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.08,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/coffee_rush/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/377061"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.35,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2192797"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/coffee_rush"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172051.jpg"
+  ],
+  "cover": "coffee-rush/cover.jpg",
+  "gallery": []
+}

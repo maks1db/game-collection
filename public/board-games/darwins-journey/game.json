@@ -1,0 +1,56 @@
+{
+  "slug": "darwins-journey",
+  "title": "Путешествие Дарвина",
+  "originalTitle": "Darwin's Journey",
+  "description": "Евроигра об исследованиях Галапагосских островов: улучшайте рабочих, изучайте новые дисциплины, собирайте образцы и отправляйте находки в музеи.",
+  "authors": [
+    "Simone Luciani",
+    "Nestore Mangone",
+    "Paolo Voto"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2023,
+  "categories": [
+    "Исследование",
+    "Путешествия"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.82,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/darwins_journey/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/322289"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.33,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1760939"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/darwins_journey"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172058.jpg"
+  ],
+  "cover": "darwins-journey/cover.jpg",
+  "gallery": []
+}

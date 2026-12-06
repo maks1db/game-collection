@@ -1,0 +1,56 @@
+{
+  "slug": "the-quacks-of-quedlinburg",
+  "title": "Шарлатаны из Кведлинбурга",
+  "originalTitle": "The Quacks of Quedlinburg",
+  "description": "Знахари соревнуются в приготовлении зелий, вытягивая ингредиенты из мешка и продвигаясь по спирали котла. Слишком большая сумма белых жетонов взрывает зелье, поэтому приходится балансировать между риском и наградой.",
+  "authors": [
+    "Wolfgang Warsch",
+    "Dennis Lohausen"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2018,
+  "categories": [
+    "Средневековые"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.61,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_quacks_of_quedlinburg/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/244521"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1254361"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_quacks_of_quedlinburg"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "the-quacks-of-quedlinburg/cover.jpg",
+  "gallery": [
+    "the-quacks-of-quedlinburg/gallery-1.jpg"
+  ]
+}

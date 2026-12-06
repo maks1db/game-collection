@@ -1,0 +1,56 @@
+{
+  "slug": "paris-la-cite-de-la-lumiere",
+  "title": "Париж. Город Огней",
+  "originalTitle": "Paris: La Cité de la Lumière",
+  "description": "Абстрактная дуэль о застройке Парижа: размещайте тайлы мостовых, возводите здания и старайтесь осветить их как можно большим числом уличных фонарей.",
+  "authors": [
+    "Jose Antonio Abascal Acebo",
+    "Oriol Hernández"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2019,
+  "categories": [
+    "Строительство",
+    "Пазл",
+    "Абстрактные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.19,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/paris_la_cite_de_la_lumiere/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/276498"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.58,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1559680"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/paris_la_cite_de_la_lumiere"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172053.jpg"
+  ],
+  "cover": "paris-la-cite-de-la-lumiere/cover.jpg",
+  "gallery": []
+}

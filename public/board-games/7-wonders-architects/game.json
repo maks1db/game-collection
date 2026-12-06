@@ -1,0 +1,48 @@
+{
+  "slug": "7-wonders-architects",
+  "title": "7 Чудес: Архитекторы",
+  "originalTitle": "7 Wonders: Architects",
+  "description": "Самостоятельная игра серии «7 чудес»: собирайте ресурсы, развивайте науку и военную мощь и первым завершите строительство своего чуда света.",
+  "authors": [
+    "Антуан Боза"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 7,
+  "playTime": 25,
+  "playTimeMax": 25,
+  "minAge": 8,
+  "year": 2021,
+  "categories": [
+    "со специальными колодами",
+    "древний мир",
+    "строительство"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.82,
+      "scale": 10,
+      "votes": 178,
+      "url": "https://tesera.ru/game/7-wonders-architects/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.04,
+      "scale": 10,
+      "votes": 12442,
+      "url": "https://boardgamegeek.com/boardgame/346703"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/7-wonders-architects/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172053.jpg"
+  ],
+  "cover": "7-wonders-architects/cover.jpg",
+  "gallery": []
+}

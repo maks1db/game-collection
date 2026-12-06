@@ -1,0 +1,59 @@
+{
+  "slug": "merv",
+  "title": "Мерв",
+  "originalTitle": "Merv: The Heart of the Silk Road",
+  "description": "Игроки накапливают влияние и богатство в центре Шёлкового пути через торговлю, пожертвования и дворцовые интриги. Одновременно приходится возводить защитные стены перед приближением монгольских войск.",
+  "authors": [
+    "Fabio Lopiano",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2020,
+  "categories": [
+    "Арабские",
+    "Строительство",
+    "Экономика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.22,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/merv_the_heart_of_the_silk_road/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/306040"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.07,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1663751"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/merv_the_heart_of_the_silk_road"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg",
+    "raw-images/IMG_20261206_172104.jpg"
+  ],
+  "cover": "merv/cover.jpg",
+  "gallery": [
+    "merv/gallery-1.jpg"
+  ]
+}

@@ -68,7 +68,8 @@ export async function getNastolioGame(url: string): Promise<SourceGame> {
 
   const players = range(field($, 'Количество игроков'))
   const playTime = range(field($, 'Время игры'))
-  const coverUrl = absoluteUrl($('meta[property="og:image"]').attr('content'), url)
+  const coverCandidate = absoluteUrl($('meta[property="og:image"]').attr('content'), url)
+  const coverUrl = coverCandidate?.endsWith('/share_vk.jpg') ? null : coverCandidate
   const galleryUrls: string[] = []
   const imagesAttribute = $('games-main-image').first().attr(':images')
   if (imagesAttribute) {

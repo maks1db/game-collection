@@ -1,0 +1,46 @@
+{
+  "slug": "clever-cubed",
+  "title": "Хитрый в кубе",
+  "originalTitle": "Clever cubed",
+  "description": "Самостоятельная игра серии «Хитрый ход» с новыми областями подсчёта очков. Выбранные кубики образуют комбинации, а меньшие неиспользованные значения становятся доступны остальным участникам.",
+  "authors": [
+    "Wolfgang Warsch"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2020,
+  "categories": [
+    "Кубики"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.35,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/clever_hoch_drei/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/316546"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/clever_hoch_drei"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_141624.jpg"
+  ],
+  "cover": "clever-cubed/cover.jpg",
+  "gallery": []
+}

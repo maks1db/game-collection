@@ -1,0 +1,49 @@
+{
+  "slug": "wild-serengeti",
+  "title": "Дикая природа Серенгети",
+  "originalTitle": "Wild: Serengeti",
+  "description": "Игроки создают сцены дикой природы Восточной Африки, решая пространственные головоломки, собирая комбинации животных и используя карты локаций и событий.",
+  "authors": [
+    "Hani Chang",
+    "Gunho Kim",
+    "Sophia Kang"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2022,
+  "categories": [
+    "Животные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.41,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/wild_serengeti/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/335427"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/wild_serengeti"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172053.jpg",
+    "raw-images/IMG_20261206_172104.jpg"
+  ],
+  "cover": "wild-serengeti/cover.jpg",
+  "gallery": []
+}

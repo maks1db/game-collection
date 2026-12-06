@@ -1,0 +1,60 @@
+{
+  "slug": "tzolkin-the-mayan-calendar",
+  "title": "Tzolk'in. Календарь Майя",
+  "originalTitle": "Tzolk'in: The Mayan Calendar",
+  "description": "Стратегия о развитии племени майя с вращающимися шестерёнками: размещайте рабочих, добывайте кукурузу и ресурсы, стройте здания и развивайте технологии.",
+  "authors": [
+    "Simone Luciani",
+    "Daniele Tascini",
+    "Milan Vavroň"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 90,
+  "minAge": 13,
+  "year": 2012,
+  "categories": [
+    "Древность",
+    "Цивилизации",
+    "Экономика",
+    "Фермерские",
+    "Мифология"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/tzolkin_the_mayan_calendar/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/126163"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.21,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/152653"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tzolkin_the_mayan_calendar"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_172048.jpg",
+    "raw-images/IMG_20261206_172058.jpg"
+  ],
+  "cover": "tzolkin-the-mayan-calendar/cover.jpg",
+  "gallery": []
+}
