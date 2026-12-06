@@ -1,0 +1,48 @@
+{
+  "slug": "wind-the-film",
+  "title": "Фотограф",
+  "originalTitle": "Wind the Film!",
+  "description": "Семейная карточная игра о фотографах с механиками драфта и сбора наборов. Нельзя менять порядок карт на руке: нужно вовремя выбирать снимки и выкладывать их в ряды плёнки по возрастанию или убыванию номеров.",
+  "authors": [
+    "Saashi",
+    "Takako Takarai"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 12,
+  "year": 2016,
+  "categories": [
+    "Карточная",
+    "Математика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.09,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/wind_the_film/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/215471"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/wind_the_film"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "wind-the-film/cover.jpg",
+  "gallery": []
+}

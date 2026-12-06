@@ -1,0 +1,62 @@
+{
+  "slug": "project-l",
+  "title": "Проект L",
+  "originalTitle": "Project L",
+  "description": "Абстрактная игра-головоломка на построение эффективного движка действий. Участники получают и улучшают пластиковые фигуры, заполняют ими задания и зарабатывают новые фигуры и победные очки.",
+  "authors": [
+    "Jan Soukal",
+    "Michal Mikeš",
+    "Adam Spanel",
+    "Jaroslav Jurica",
+    "Pavel Richter"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 8,
+  "year": 2019,
+  "categories": [
+    "Абстрактные",
+    "Пазл",
+    "Компьютерная игра"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.12,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/project_l/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/260180"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.42,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1372679"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/project_l"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181536.jpg"
+  ],
+  "cover": "project-l/cover.jpg",
+  "gallery": [
+    "project-l/gallery-1.jpg",
+    "project-l/gallery-2.jpg"
+  ]
+}

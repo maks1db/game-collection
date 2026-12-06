@@ -1,0 +1,51 @@
+{
+  "slug": "lone-wolves",
+  "title": "Стая",
+  "originalTitle": "Lone Wolves",
+  "description": "Дуэльная стратегия о борьбе волчьих стай за территории. Игроки разыгрывают карты волков и перебивают ставки соперника, но сильнейшая карта не всегда приносит победу, а проигранная битва может дать преимущество в дальнейшем.",
+  "authors": [
+    "中村 泰之 (Yasuyuki Nakamura)",
+    "Anthony Perone",
+    "Yuan Momoco"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 8,
+  "year": 2024,
+  "categories": [
+    "Карточная",
+    "Животные",
+    "Блеф",
+    "Математика"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/lone_wolves/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.05,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2408533"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/lone_wolves"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "lone-wolves/cover.jpg",
+  "gallery": []
+}

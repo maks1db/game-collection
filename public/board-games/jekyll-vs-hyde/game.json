@@ -1,0 +1,47 @@
+{
+  "slug": "jekyll-vs-hyde",
+  "title": "Джекилл против Хайда",
+  "originalTitle": "Jekyll vs. Hyde",
+  "description": "Дуэльная игра на взятки о борьбе доктора Джекилла со своим альтер-эго. Старшинство мастей постоянно меняется, а разница во взятках сдвигает фишку личности: Хайд стремится окончательно поглотить разум доктора за три раунда.",
+  "authors": [
+    "Vincent Dutrait",
+    "Geonil"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 25,
+  "playTimeMax": 40,
+  "minAge": 8,
+  "year": 2020,
+  "categories": [
+    "Поп-культура"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.13,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/jekyll_vs_hyde/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/297129"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/jekyll_vs_hyde"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175335.jpg"
+  ],
+  "cover": "jekyll-vs-hyde/cover.jpg",
+  "gallery": []
+}

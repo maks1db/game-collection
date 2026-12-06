@@ -1,0 +1,62 @@
+{
+  "slug": "paleo",
+  "title": "Палео",
+  "originalTitle": "Paleo",
+  "description": "Кооперативная приключенческая игра о выживании первобытного племени. Игроки исследуют окрестности, добывают ресурсы, создают орудия и вместе справляются с опасностями, чтобы собрать наскальный рисунок мамонта.",
+  "authors": [
+    "Peter Rustemeyer"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 10,
+  "year": 2020,
+  "categories": [
+    "Доисторические",
+    "Карточная",
+    "Исследование"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/paleo_2/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/300531"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.87,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1760369"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/paleo_2"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "cover": "paleo/cover.jpg",
+  "gallery": [
+    "paleo/gallery-1.jpg",
+    "paleo/gallery-2.jpg",
+    "paleo/gallery-3.jpg",
+    "paleo/gallery-4.jpg",
+    "paleo/gallery-5.jpg",
+    "paleo/gallery-6.jpg",
+    "paleo/gallery-7.jpg",
+    "paleo/gallery-8.jpg"
+  ]
+}

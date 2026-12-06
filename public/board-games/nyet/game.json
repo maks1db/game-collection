@@ -1,0 +1,56 @@
+{
+  "slug": "nyet",
+  "title": "Nyet!",
+  "originalTitle": null,
+  "description": "Командная игра на взятки, в которой условия раунда создают сами участники. Перед началом они по очереди вычёркивают варианты первого игрока, козырей, сброса и ценности взяток, пока в каждой категории не останется один выбор.",
+  "authors": [
+    "Stefan Dorra",
+    "Franz Vohwinkel",
+    "Biboun"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 1997,
+  "categories": [
+    "Животные",
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.76,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/nyet/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/1107"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.99,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/618195"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/nyet"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "nyet/cover.jpg",
+  "gallery": []
+}

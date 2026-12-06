@@ -1,0 +1,48 @@
+{
+  "slug": "panda-spin",
+  "title": "Пандоворот",
+  "originalTitle": "Panda Spin",
+  "description": "Карточная игра о панде и животных китайского гороскопа. Участники стараются избавиться от карт и заработать бамбуковые очки; проигранные карты возвращаются на руку перевёрнутыми, благодаря чему их номинал повышается.",
+  "authors": [
+    "Carl Chudyk",
+    "CMYM",
+    "Wenjue Zhuang"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 25,
+  "playTimeMax": 40,
+  "minAge": 14,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.42,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/panda_spin/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.12,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2381207"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/panda_spin"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "panda-spin/cover.jpg",
+  "gallery": []
+}

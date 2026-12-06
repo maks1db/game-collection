@@ -1,0 +1,56 @@
+{
+  "slug": "for-northwood",
+  "title": "За Нортвуд!",
+  "originalTitle": "For Northwood! A Solo Trick-Taking Game",
+  "description": "Одиночная игра на взятки об объединении королевства зверей. За восемь визитов к правителям нужно выполнять их требования к числу побед, используя способности союзников и разные козырные масти. Есть 16 сценариев и настройка сложности.",
+  "authors": [
+    "Wilhelm Su"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "playTime": 10,
+  "playTimeMax": 20,
+  "minAge": 12,
+  "year": 2021,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Фэнтези",
+    "Распечатай и играй"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.18,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/for_northwood_a_solo_trick_taking_game/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/334590"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.36,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2056194"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/for_northwood_a_solo_trick_taking_game"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175338.jpg"
+  ],
+  "cover": "for-northwood/cover.jpg",
+  "gallery": []
+}

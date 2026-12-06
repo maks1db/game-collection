@@ -1,0 +1,49 @@
+{
+  "slug": "vampire-queen",
+  "title": "Vampire Queen",
+  "originalTitle": null,
+  "description": "Карточная игра о вампирах, спешащих вернуться в свои гробницы. Участники разыгрывают одиночные карты и одинаковые наборы, стараясь первыми избавиться от руки и не оставить у себя штрафных охотников на вампиров.",
+  "authors": [
+    "Wolfgang Kramer",
+    "Eckhard Freytag",
+    "Irene Bressel",
+    "Hami"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 12,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2016,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/191073"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.17,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2158486"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/vampire_queen"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175326.jpg"
+  ],
+  "cover": "vampire-queen/cover.jpg",
+  "gallery": []
+}

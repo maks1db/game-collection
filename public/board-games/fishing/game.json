@@ -1,0 +1,47 @@
+{
+  "slug": "fishing",
+  "title": "Fishing",
+  "originalTitle": null,
+  "description": "Игра Фридемана Фризе на взятки с постепенным построением колоды. Карты из выигранных взяток переходят в руку следующего раунда, а недостающие добираются из общей «океанской» колоды с новыми мастями и способностями. Всего восемь раундов.",
+  "authors": [
+    "Friedemann Friese",
+    "Maren Rache"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 60,
+  "minAge": 8,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.22,
+      "scale": 10,
+      "votes": 38,
+      "url": "https://tesera.ru/game/Fishing/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.33,
+      "scale": 10,
+      "votes": 2325,
+      "url": "https://boardgamegeek.com/boardgame/419195"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/Fishing/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "fishing/cover.jpg",
+  "gallery": []
+}

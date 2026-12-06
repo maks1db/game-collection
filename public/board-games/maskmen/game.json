@@ -1,0 +1,55 @@
+{
+  "slug": "maskmen",
+  "title": "Maskmen",
+  "originalTitle": null,
+  "description": "Карточная игра о соревнованиях рестлеров. Разыгрывая наборы карт одного типа, участники определяют силу новых борцов и стараются раньше соперников избавиться от руки, чтобы получить более ценный жетон очков.",
+  "authors": [
+    "Jun Sasaki",
+    "Taiki Shinzawa (新澤 大樹)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 9,
+  "year": 2014,
+  "categories": [
+    "Карточная",
+    "Спорт"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/maskmen/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/159581"
+    },
+    {
+      "source": "Tesera",
+      "value": 3.98,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1100308"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/maskmen"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "maskmen/cover.jpg",
+  "gallery": []
+}

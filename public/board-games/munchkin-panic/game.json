@@ -1,0 +1,60 @@
+{
+  "slug": "munchkin-panic",
+  "title": "Манчкин в осаде",
+  "originalTitle": "Munchkin Panic",
+  "description": "Пародийная защита замка во вселенной Манчкина по мотивам Castle Panic. Игроки сообщают отражают волны монстров с помощью карт ударов и сокровищ, собирая трофеи и стараясь сохранить башни.",
+  "authors": [
+    "John Kovalic",
+    "Anne-Marie De Witt",
+    "Steve Jackson (I)"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 45,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2014,
+  "categories": [
+    "Карточная",
+    "Фэнтези",
+    "Юмор",
+    "Сражения"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 4.58,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/munchkin_panic/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/156786"
+    },
+    {
+      "source": "Tesera",
+      "value": 5.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/387059"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/munchkin_panic"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183354.jpg"
+  ],
+  "cover": "munchkin-panic/cover.jpg",
+  "gallery": [
+    "munchkin-panic/gallery-1.jpg"
+  ]
+}

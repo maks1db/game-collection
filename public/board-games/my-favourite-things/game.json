@@ -1,0 +1,32 @@
+{
+  "slug": "my-favourite-things",
+  "title": "My Favourite Things",
+  "originalTitle": null,
+  "description": "Карточная игра Дайки Аоямы, также известного как Nilgiri, с иллюстрациями Pepe_R. Рассчитана на компанию от трёх до шести человек; партия длится около 20–35 минут.",
+  "authors": [
+    "Daiki (Nilgiri) Aoyama",
+    "ぺぺR (Pepe_R)"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 35,
+  "minAge": 12,
+  "year": 2015,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/My-Favourite-Things/"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "my-favourite-things/cover.jpg",
+  "gallery": []
+}

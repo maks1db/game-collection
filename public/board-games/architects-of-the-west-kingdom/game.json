@@ -1,0 +1,58 @@
+{
+  "slug": "architects-of-the-west-kingdom",
+  "title": "Архитекторы Западного королевства",
+  "originalTitle": "Architects of the West Kingdom",
+  "description": "Стратегия на размещение рабочих в средневековом королевстве. Игроки добывают ресурсы, нанимают помощников, посещают чёрный рынок и арестовывают чужих работников, выбирая собственный путь к победным очкам.",
+  "authors": [
+    "Shem Phillips",
+    "S J Macdonald",
+    "Mihajlo Dimitrievski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 60,
+  "playTimeMax": 80,
+  "minAge": 12,
+  "year": 2018,
+  "categories": [
+    "Строительство",
+    "Средневековые"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.45,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/architects_of_the_west_kingdom/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/236457"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.74,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1110719"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/architects_of_the_west_kingdom"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183350.jpg"
+  ],
+  "cover": "architects-of-the-west-kingdom/cover.jpg",
+  "gallery": [
+    "architects-of-the-west-kingdom/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "penguin-airlines",
+  "title": "Пингвин Авиа",
+  "originalTitle": "Penguin Airlines",
+  "description": "Весёлая игра в реальном времени на внимание и реакцию. Экипажу пингвиньего самолёта нужно быстро и слаженно выполнять инструкции диспетчера и справляться с аварийными ситуациями.",
+  "authors": [
+    "Javier Martínez Gómez",
+    "Jesús Fuentes"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 9,
+  "year": 2022,
+  "categories": [
+    "Ловкость",
+    "Животные",
+    "Авиация",
+    "Вечеринка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.41,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/penguin_airlines/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/369388"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/penguin_airlines"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183357.jpg"
+  ],
+  "cover": "penguin-airlines/cover.jpg",
+  "gallery": [
+    "penguin-airlines/gallery-1.jpg"
+  ]
+}

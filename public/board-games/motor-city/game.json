@@ -1,0 +1,53 @@
+{
+  "slug": "motor-city",
+  "title": "Город моторов",
+  "originalTitle": "Motor City",
+  "description": "Экономическая игра с кубиками об управлении автомобильным заводом в Детройте. Игроки развивают отделы, проектируют, тестируют и продают машины, выстраивая цепочки действий на двух листах планшета.",
+  "authors": [
+    "Ben Pinchback",
+    "Matt Riddle",
+    "Adam Hill"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 45,
+  "playTimeMax": 60,
+  "minAge": 14,
+  "year": 2023,
+  "categories": [
+    "Кубики",
+    "Индустриальные"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.65,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/motor_city/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/335116"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/motor_city"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181506.jpg",
+    "raw-images/IMG_20261206_181509.jpg"
+  ],
+  "cover": "motor-city/cover.jpg",
+  "gallery": [
+    "motor-city/gallery-1.jpg",
+    "motor-city/gallery-2.jpg"
+  ]
+}

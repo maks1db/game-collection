@@ -1,0 +1,61 @@
+{
+  "slug": "splendor",
+  "title": "Роскошь",
+  "originalTitle": "Splendor",
+  "description": "Экономическая карточная игра о купцах эпохи Возрождения. Игроки собирают ресурсы, развивают шахты, транспорт и мастерские, приобретают карты развития и привлекают знатных покровителей.",
+  "authors": [
+    "Marc André",
+    "Pascal Quidault",
+    "Abbas Amirabadi",
+    "Mahmoud Arasteh Nasab"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2014,
+  "categories": [
+    "Карточная",
+    "Экономика",
+    "Ренессанс"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.27,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/splendor/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/148228"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.45,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/320747"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/splendor"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181533.jpg"
+  ],
+  "cover": "splendor/cover.jpg",
+  "gallery": [
+    "splendor/gallery-1.jpg",
+    "splendor/gallery-2.jpg"
+  ]
+}

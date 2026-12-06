@@ -1,0 +1,54 @@
+{
+  "slug": "startups",
+  "title": "Startups",
+  "originalTitle": null,
+  "description": "Карточная игра об инвестициях в шесть перспективных компаний. Игроки скрытно наращивают капитал, прогнозируют решения соперников и стремятся стать крупнейшими акционерами, чтобы получать прибыль.",
+  "authors": [
+    "Jun Sasaki",
+    "Hiroko Izumida"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 7,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2017,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.76,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/startups/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/223770"
+    },
+    {
+      "source": "Tesera",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1057164"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/startups"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "startups/cover.jpg",
+  "gallery": []
+}

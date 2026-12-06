@@ -1,0 +1,41 @@
+{
+  "slug": "odin",
+  "title": "Воины Одина",
+  "originalTitle": "Odin",
+  "description": "Компактная карточная игра о сражениях викингов. Игроки объединяют своих воинов в удачные комбинации, побеждают соседние племена и получают карты павших воинов соперника.",
+  "authors": [
+    "Gary Kim",
+    "Hope S. Hwang",
+    "Yohan Goh"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 7,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.51,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/odin/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/odin"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175338.jpg"
+  ],
+  "cover": "odin/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "spots",
+  "title": "Косточки",
+  "originalTitle": "Spots",
+  "description": "Азартная игра с кубиками о пятнистых собаках. Игроки стараются выбросить значения, изображённые на карточках питомцев, и решают, продолжать ли рисковать ради нужных комбинаций.",
+  "authors": [
+    "Alex Hague",
+    "Justin Vickers",
+    "Jon Perry"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 25,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2022,
+  "categories": [
+    "Кубики"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.16,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/spots_4/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/372559"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.03,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2222619"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/spots_4"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183402.jpg"
+  ],
+  "cover": "spots/cover.jpg",
+  "gallery": [
+    "spots/gallery-1.jpg"
+  ]
+}

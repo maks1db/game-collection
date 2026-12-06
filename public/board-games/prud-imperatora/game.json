@@ -1,0 +1,61 @@
+{
+  "slug": "prud-imperatora",
+  "title": "Пруд Императора",
+  "originalTitle": null,
+  "description": "Соревнование карпов кои в императорском пруду. Игроки перемещают рыбок по гексагональному полю с помощью карт манёвров, собирают еду, улучшают личные планшеты и стремятся первыми достичь вознесения.",
+  "authors": [
+    "Александр Чупров"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 5,
+  "year": 2021,
+  "categories": [
+    "Животные",
+    "Абстрактные",
+    "Головоломки"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.86,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/prud_imperatora/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/363557"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.54,
+      "scale": 10,
+      "votes": 18,
+      "url": "https://tesera.ru/game/prud-imperatora/"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/prud_imperatora"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/prud-imperatora/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183337.jpg"
+  ],
+  "cover": "prud-imperatora/cover.jpg",
+  "gallery": [
+    "prud-imperatora/gallery-1.jpg"
+  ]
+}

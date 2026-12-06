@@ -1,0 +1,40 @@
+{
+  "slug": "the-fellowship-of-the-ring-trick-taking-game",
+  "title": "The Lord of the Rings: The Fellowship of the Ring Trick-Taking Game",
+  "originalTitle": "The Fellowship of the Ring: Trick-Taking Game",
+  "description": "Кооперативная сюжетная игра на взятки по «Братству Кольца». В 18 главах участники берут на себя роли Фродо, Гэндальфа, Сэма и других героев, выполняя индивидуальные условия персонажей, чтобы продвинуться по истории.",
+  "authors": [
+    "Bryan Bornmueller"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": null,
+  "playTimeMax": null,
+  "minAge": null,
+  "year": 2025,
+  "categories": [
+    "Карточная",
+    "Фэнтези"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.62,
+      "scale": 10,
+      "votes": 67,
+      "url": "https://tesera.ru/game/the-fellowship-of-the-ring-trick-taking-game/"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/the-fellowship-of-the-ring-trick-taking-game/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175324.jpg"
+  ],
+  "cover": "the-fellowship-of-the-ring-trick-taking-game/cover.jpg",
+  "gallery": []
+}

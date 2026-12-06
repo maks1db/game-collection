@@ -1,0 +1,42 @@
+{
+  "slug": "prophecy",
+  "title": "Prophecy",
+  "originalTitle": null,
+  "description": "Карточная игра о жрецах майя, истолковывающих циклы создания и разрушения. Участники жертвуют карты и стараются выигрывать соответствующие взятки, чтобы составить самые точные пророчества и стать верховным жрецом.",
+  "authors": [
+    "Christopher Haviland",
+    "Robert A. Kamp",
+    "Philippe Tytgat"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2022,
+  "categories": [
+    "Карточная",
+    "Абстрактная"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.85,
+      "scale": 10,
+      "votes": 203,
+      "url": "https://boardgamegeek.com/boardgame/373435"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/prophecy-iello/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "prophecy/cover.jpg",
+  "gallery": []
+}

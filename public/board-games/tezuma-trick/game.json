@@ -1,0 +1,39 @@
+{
+  "slug": "tezuma-trick",
+  "title": "Tezuma Trick",
+  "originalTitle": "てづま師 (Tezuma Master)",
+  "description": "Игра на взятки о традиционных японских фокусах. Перед раундом игроки тайно выбирают условие подсчёта очков, а во время партии используют особые способности и единственные козырные карты каждой масти.",
+  "authors": [
+    "折口 日向 (Hinata Origuchi)"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2015,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/187607/tezuma-trick"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tezuma_master"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "tezuma-trick/cover.jpg",
+  "gallery": []
+}

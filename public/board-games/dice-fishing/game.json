@@ -1,0 +1,60 @@
+{
+  "slug": "dice-fishing",
+  "title": "Кубическая рыбалка",
+  "originalTitle": "Dice Fishing",
+  "description": "Игра с кубиками о рыбной ловле. Игроки собирают нужные комбинации наживки, пытаются поймать разные виды рыб и используют особые карты, соревнуясь за улов и дополнительные награды.",
+  "authors": [
+    "Филипп Иванов",
+    "Алексей Жданов",
+    "Анастасия Сенько"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 7,
+  "year": 2021,
+  "categories": [
+    "Карточная",
+    "Кубики",
+    "Спорт",
+    "Детская"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.88,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/dice_fishing/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/322555"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.85,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1734186"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/dice_fishing"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183318.jpg"
+  ],
+  "cover": "dice-fishing/cover.jpg",
+  "gallery": [
+    "dice-fishing/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "slug": "milkuro",
+  "title": "Milkuro",
+  "originalTitle": null,
+  "description": "Карточная игра Цутому Дэдзимы с иллюстрациями Сатоси Такахаты. Рассчитана на компанию от двух до четырёх человек; партия длится около 20–30 минут.",
+  "authors": [
+    "Tsutomu DEJIMA (出嶋 勉)",
+    "Satoshi Takahata (高畑 慧)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/Milkuro/"
+    },
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/milkuro"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "milkuro/cover.jpg",
+  "gallery": []
+}

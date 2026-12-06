@@ -1,0 +1,54 @@
+{
+  "slug": "12-chip-trick",
+  "title": "12 фишек",
+  "originalTitle": "12 Chip Trick",
+  "description": "Игра на взятки с покерными фишками для трёх участников. Нужно набирать фишки с высокой суммарной стоимостью, но не превысить 21: перебор сжигает результат раунда. Побеждает первый набравший три победных очка.",
+  "authors": [
+    "root (ルート)",
+    "Chong"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 3,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2022,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.91,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/12_12_chip_trick/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/358669"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.64,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2291112"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/12_12_chip_trick"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175338.jpg"
+  ],
+  "cover": "12-chip-trick/cover.jpg",
+  "gallery": []
+}

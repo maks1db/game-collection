@@ -1,0 +1,40 @@
+{
+  "slug": "novogodniy-turboschet",
+  "title": "Новогодний Турбосчёт",
+  "originalTitle": null,
+  "description": "Праздничное издание обучающей игры на скоростной устный счёт. Участники быстро сравнивают числа и выполняют арифметические задания с картами животных в новогоднем оформлении.",
+  "authors": [],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 15,
+  "playTimeMax": 20,
+  "minAge": 6,
+  "year": 2020,
+  "categories": [
+    "Детская",
+    "Обучающие",
+    "Математика",
+    "В реальном времени"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio — базовая игра",
+      "url": "https://nastolio.ru/turboschet"
+    },
+    {
+      "site": "22Games",
+      "url": "https://22games.net/shop/novogodniy-turboschet/"
+    },
+    {
+      "site": "Мир книг",
+      "url": "https://mirknig.eu/nastolnaja-igra-novogodnij-turboschjot"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183315.jpg"
+  ],
+  "cover": null,
+  "gallery": []
+}

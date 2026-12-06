@@ -1,0 +1,57 @@
+{
+  "slug": "barenpark",
+  "title": "Медвежий парк",
+  "originalTitle": "Bärenpark",
+  "description": "Семейная игра-головоломка о строительстве парка для медведей. Игроки размещают на своих территориях вольеры и другие фигурные участки, стараясь эффективно заполнить пространство и заработать очки.",
+  "authors": [
+    "Phil Walker-Harding",
+    "Klemens Franz"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2017,
+  "categories": [
+    "Животные",
+    "Пазл"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/barenpark/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/219513"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.16,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1007079"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/barenpark"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183310.jpg"
+  ],
+  "cover": "barenpark/cover.jpg",
+  "gallery": [
+    "barenpark/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "traveling-fair",
+  "title": "Бродячая ярмарка Дзёбана",
+  "originalTitle": "Traveling Fair",
+  "description": "Семейная игра об организации японской ярмарки для дракона Дзёбана. Игроки строят разноцветные лавки, учитывают пожелания торговцев, используют бонусы и выполняют личные задания ради очков влияния.",
+  "authors": [
+    "Юрий Ямщиков",
+    "Надежда Пенкрат"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 7,
+  "year": 2023,
+  "categories": [],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/traveling_fair_2/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/traveling_fair_2"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181533.jpg"
+  ],
+  "cover": "traveling-fair/cover.jpg",
+  "gallery": []
+}

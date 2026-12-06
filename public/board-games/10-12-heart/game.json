@@ -1,0 +1,31 @@
+{
+  "slug": "10-12-heart",
+  "title": "10/12 Heart",
+  "originalTitle": null,
+  "description": "Игра на взятки строго для четырёх участников. В каждом раунде один игрок становится дилером без карт на руках и раскрывает заранее выбранные условия, а остальные трое соревнуются за взятки.",
+  "authors": [
+    "Yusuke Matsumoto"
+  ],
+  "minPlayers": 4,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 12,
+  "year": 2025,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/1012heart/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "10-12-heart/cover.jpg",
+  "gallery": []
+}

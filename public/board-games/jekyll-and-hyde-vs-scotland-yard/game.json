@@ -1,0 +1,50 @@
+{
+  "slug": "jekyll-and-hyde-vs-scotland-yard",
+  "title": "Джекил и Хайд против Скотланд-Ярда",
+  "originalTitle": "Jekyll & Hyde vs Scotland Yard",
+  "description": "Кооперативная карточная игра для двух участников о противостоянии Джекила и Хайда со Скотланд-Ярдом. Игрокам нужно сообща справляться с заданиями на взятки, согласовывая действия при ограниченном обмене информацией.",
+  "authors": [
+    "Gaëtan Beaujannot",
+    "Olivier Cipière",
+    "Vincent Dutrait",
+    "Geonil"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2023,
+  "categories": [
+    "Карточная",
+    "Поп-культура"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/jekyll_hyde_vs_scotland_yard/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/377793"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/jekyll_hyde_vs_scotland_yard"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175321.jpg"
+  ],
+  "cover": "jekyll-and-hyde-vs-scotland-yard/cover.jpg",
+  "gallery": []
+}

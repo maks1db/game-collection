@@ -1,0 +1,60 @@
+{
+  "slug": "6-nimmt",
+  "title": "Корова 006",
+  "originalTitle": "6 nimmt!",
+  "description": "Динамичная карточная игра на расчёт и удачу. Игроки одновременно выбирают карты и выкладывают их в ряды по возрастанию, стараясь не оказаться шестыми и не забрать штрафные карты с коровами.",
+  "authors": [
+    "Wolfgang Kramer",
+    "Design Edge",
+    "Тимур Баскаков",
+    "Franz Vohwinkel",
+    "Bill Herrin",
+    "Gatis Sluka"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 10,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 1994,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/6_nimmt/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/432"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1587"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/6_nimmt"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183357.jpg"
+  ],
+  "cover": "6-nimmt/cover.jpg",
+  "gallery": [
+    "6-nimmt/gallery-1.jpg"
+  ]
+}

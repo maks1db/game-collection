@@ -1,0 +1,40 @@
+{
+  "slug": "the-lord-of-the-rings-the-two-towers-trick-taking-game",
+  "title": "The Lord of the Rings: The Two Towers Trick Taking Game",
+  "originalTitle": null,
+  "description": "Кооперативная повествовательная карточная игра по событиям «Двух башен». За 18 глав участники играют разных персонажей и выполняют их особые условия на взятки, чтобы продвигаться по истории.",
+  "authors": [
+    "Bryan Bornmueller"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2026,
+  "categories": [
+    "Карточная",
+    "Фэнтези"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.42,
+      "scale": 10,
+      "votes": 12,
+      "url": "https://tesera.ru/game/the-lord-of-the-rings-the-two-towers-trick-taking-game/"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/the-lord-of-the-rings-the-two-towers-trick-taking-game/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175324.jpg"
+  ],
+  "cover": "the-lord-of-the-rings-the-two-towers-trick-taking-game/cover.jpg",
+  "gallery": []
+}

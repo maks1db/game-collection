@@ -1,0 +1,53 @@
+{
+  "slug": "mlem-space-agency",
+  "title": "MLEM: Space Agency",
+  "originalTitle": null,
+  "description": "Семейная игра о кошачьих космических капитанах. Игроки бросают кубики, продвигают общую ракету и выбирают, когда высадиться ради награды, рискуя остаться ни с чем при взрыве.",
+  "authors": [
+    "Reiner Knizia",
+    "Joanna Rzepecka"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 8,
+  "year": 2024,
+  "categories": [
+    "Животные",
+    "Кубики",
+    "Гонка",
+    "Исследование",
+    "Космос"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.15,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/mlem_space_agency/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/387378"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/mlem_space_agency"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183359.jpg"
+  ],
+  "cover": "mlem-space-agency/cover.jpg",
+  "gallery": [
+    "mlem-space-agency/gallery-1.jpg"
+  ]
+}

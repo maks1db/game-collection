@@ -1,0 +1,55 @@
+{
+  "slug": "entropy",
+  "title": "Энтропия",
+  "originalTitle": "Entropy",
+  "description": "Стратегическая игра о создании солнечных систем: игроки перемещают учёных по игровому полю, выполняют действия, разыгрывают карты, формируют звёзды, планеты и биомы. Партия завершается после достижения двух из шести основных целей, а побеждает набравший больше победных очков.",
+  "authors": [
+    "Simone Luciani",
+    "Nestore Mangone",
+    "Tommaso Battista"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 150,
+  "minAge": 14,
+  "year": 2026,
+  "categories": [
+    "Экономика",
+    "Научная фантастика",
+    "Космос",
+    "Стратегия"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.86,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/entropy_3/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/462941"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/entropy_3"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/entropy_2026/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "cover": "entropy/cover.jpg",
+  "gallery": [
+    "entropy/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "moon-adventure",
+  "title": "Moon Adventure",
+  "originalTitle": null,
+  "description": "Кооперативная игра об экспедиции на Луну. Команде нужно собрать припасы и выжить, несмотря на магнитные бури и ограниченный запас кислорода.",
+  "authors": [
+    "Jun Sasaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2021,
+  "categories": [
+    "Исследование"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/moon_adventure/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/330403"
+    },
+    {
+      "source": "Tesera",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1982049"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/moon_adventure"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181522.jpg",
+    "raw-images/IMG_20261206_181525.jpg",
+    "raw-images/IMG_20261206_181530.jpg"
+  ],
+  "cover": "moon-adventure/cover.jpg",
+  "gallery": []
+}

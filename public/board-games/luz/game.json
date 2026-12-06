@@ -1,0 +1,41 @@
+{
+  "slug": "luz",
+  "title": "LUZ",
+  "originalTitle": null,
+  "description": "Необычная игра на взятки, где игрок видит масти своих карт, но не знает их достоинств. Наблюдая за соперниками, нужно оценить собственную руку и точно предсказать количество будущих побед.",
+  "authors": [
+    "Taiki Shinzawa (新澤 大樹)",
+    "Crocotame"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "Карточная",
+    "Дедукция"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.16,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/luz_3/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/luz_3"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "luz/cover.jpg",
+  "gallery": []
+}

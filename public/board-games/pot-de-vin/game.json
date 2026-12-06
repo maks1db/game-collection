@@ -1,0 +1,50 @@
+{
+  "slug": "pot-de-vin",
+  "title": "Масти власти",
+  "originalTitle": "Pot de Vin",
+  "description": "Игра на взятки о борьбе за поддержку влиятельных гильдий. Козыри меняются каждый раунд, а самые старшие карты приносят не только победы, но и риск штрафов. Игроки собирают символы гильдий и могут откупаться самоцветами от нежелательных карт.",
+  "authors": [
+    "Luis Francisco",
+    "Fel Barros",
+    "Warny Marçano",
+    "Weberson Santiago"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 14,
+  "year": 2017,
+  "categories": [
+    "Политика",
+    "Ренессанс"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.43,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/pot_de_vin/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.3,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/232078"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/pot_de_vin"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175321.jpg"
+  ],
+  "cover": "pot-de-vin/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "loners",
+  "title": "Loners",
+  "originalTitle": null,
+  "description": "Карточная игра о противостоянии уличных банд. Игроки разыгрывают нарастающие комбинации, вербуют общих Loners для усиления своей команды и стараются первыми избавиться от карт, не позволив соперникам сорвать планы.",
+  "authors": [
+    "Dan Cassaro",
+    "Young Jerks",
+    "Brett Stenson"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2026,
+  "categories": [
+    "Карточная",
+    "Математика"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/loners"
+    },
+    {
+      "site": "Weast Coast",
+      "url": "https://weastcoast.games/products/loners-card-game"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181514.jpg"
+  ],
+  "cover": null,
+  "gallery": []
+}

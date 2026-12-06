@@ -1,0 +1,57 @@
+{
+  "slug": "new-york-zoo",
+  "title": "Зоопарк Нью-Йорка",
+  "originalTitle": "New York Zoo",
+  "description": "Игра Уве Розенберга о создании зоопарка. Участники выкладывают фигурные вольеры, заселяют их животными и выращивают потомство, стараясь первыми заполнить территорию своего парка.",
+  "authors": [
+    "Uwe Rosenberg"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2020,
+  "categories": [
+    "Абстрактные",
+    "Животные",
+    "Пазл"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.42,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/new_york_zoo/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/300877"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.87,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1733692"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/new_york_zoo"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183310.jpg"
+  ],
+  "cover": "new-york-zoo/cover.jpg",
+  "gallery": [
+    "new-york-zoo/gallery-1.jpg"
+  ]
+}

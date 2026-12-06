@@ -1,0 +1,31 @@
+{
+  "slug": "fibonachos",
+  "title": "Fibonachos",
+  "originalTitle": null,
+  "description": "Карточная игра Джорди Адана для компании от двух до четырёх человек. Партия длится около 20–35 минут.",
+  "authors": [
+    "Jordy Adan"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 35,
+  "minAge": 7,
+  "year": 2023,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/fibonachos"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "fibonachos/cover.jpg",
+  "gallery": []
+}

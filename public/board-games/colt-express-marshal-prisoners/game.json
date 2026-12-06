@@ -1,0 +1,55 @@
+{
+  "slug": "colt-express-marshal-prisoners",
+  "title": "Кольт Экспресс. Шериф и заключенные",
+  "originalTitle": "Colt Express: Marshal & Prisoners",
+  "description": "Дополнение к «Кольт Экспресс» добавляет персонажа Мей, тюремный вагон и возможность взять на себя роль маршала. Защитник закона мешает бандитам, а ограбления поезда получают новые правила и тактические возможности.",
+  "authors": [
+    "Christophe Raimbault"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 8,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2016,
+  "categories": [
+    "Дикий запад"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.68,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/colt_express_marshal_prisoners/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/191865"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.77,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/700253"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/colt_express_marshal_prisoners"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183347.jpg"
+  ],
+  "cover": "colt-express-marshal-prisoners/cover.jpg",
+  "gallery": [
+    "colt-express-marshal-prisoners/gallery-1.jpg"
+  ]
+}

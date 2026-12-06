@@ -1,0 +1,61 @@
+{
+  "slug": "rebel-princess",
+  "title": "Принцессы бунтарки",
+  "originalTitle": "Rebel Princess",
+  "description": "Сказочные принцессы проводят пятидневный бал и хотят избежать предложений руки и сердца. В этой игре на взятки участники стараются не забирать карты принцев, используют особые способности принцесс и учитывают новое правило каждого раунда.",
+  "authors": [
+    "Alfredo Cáceres",
+    "Daniel Byrne",
+    "José Gerardo Guerrero",
+    "Kevin Peláez",
+    "Tirso Virgós"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": null,
+  "playTimeMax": null,
+  "minAge": 8,
+  "year": 2023,
+  "categories": [
+    "Карточная",
+    "Дедукция",
+    "Юмор",
+    "Память",
+    "Вечеринка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.43,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/rebel_princess/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/381249"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.09,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2284055"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/rebel_princess"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "rebel-princess/cover.jpg",
+  "gallery": []
+}

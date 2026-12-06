@@ -1,0 +1,32 @@
+{
+  "slug": "skull-queen",
+  "title": "Skull Queen",
+  "originalTitle": null,
+  "description": "Карточная игра Стефана Дорры в пиратской стилистике. Партия рассчитана на небольшую компанию и длится около получаса.",
+  "authors": [
+    "Stefan Dorra"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2024,
+  "categories": [
+    "Карточная",
+    "Пираты"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/skull_queen"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175321.jpg"
+  ],
+  "cover": "skull-queen/cover.jpg",
+  "gallery": []
+}

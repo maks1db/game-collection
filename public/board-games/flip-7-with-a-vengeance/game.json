@@ -1,0 +1,42 @@
+{
+  "slug": "flip-7-with-a-vengeance",
+  "title": "Flip 7: With A Vengeance",
+  "originalTitle": null,
+  "description": "Самостоятельное продолжение Flip 7 с новыми специальными картами и взаимодействием между игроками. Участники открывают карты, стараясь собрать семь разных чисел и не получить повтор, а также могут мешать соперникам и изменять очки.",
+  "authors": [
+    "Eric Olsen",
+    "Alyssa Swatek"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 28,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2026,
+  "categories": [
+    "Карточная",
+    "Математика",
+    "Вечеринка"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.27,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/flip_7_with_a_vengeance/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/flip_7_with_a_vengeance"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "flip-7-with-a-vengeance/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "eruption",
+  "title": "Вулкан",
+  "originalTitle": "Eruption",
+  "description": "Тактическая игра о спасении деревень от извержения. Игроки добавляют участки лавы, возводят преграды и меняют направление потоков, пытаясь защитить свою деревню и перенаправить опасность к соперникам.",
+  "authors": [
+    "Chris James (I)",
+    "Andy Kurzen",
+    "Matt Plett"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 10,
+  "year": 2011,
+  "categories": [],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.21,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/eruption/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/88594"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.57,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/67113"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/eruption"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183324.jpg"
+  ],
+  "cover": "eruption/cover.jpg",
+  "gallery": [
+    "eruption/gallery-1.jpg"
+  ]
+}

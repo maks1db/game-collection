@@ -1,0 +1,57 @@
+{
+  "slug": "the-fox-in-the-forest",
+  "title": "Лисица на опушке",
+  "originalTitle": "The Fox in the Forest",
+  "description": "Дуэльная сказочная игра на взятки с особыми свойствами нечётных карт. Нужно набирать победы в подходящем количестве: слишком мало взяток не принесёт награды, а чрезмерная жадность приведёт к поражению.",
+  "authors": [
+    "Joshua Buergel",
+    "Jennifer L. Meyer",
+    "Keith Pishnery"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2017,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Фэнтези"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_fox_in_the_forest/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/221965"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.53,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/972416"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_fox_in_the_forest"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "the-fox-in-the-forest/cover.jpg",
+  "gallery": []
+}

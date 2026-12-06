@@ -1,0 +1,60 @@
+{
+  "slug": "trek-12",
+  "title": "Трек 12. Гималаи",
+  "originalTitle": "Trek 12: Himalayas",
+  "description": "Альпинистская игра с бросками кубиков и заполнением листов. Значения кубиков комбинируются математическими действиями, а полученные числа образуют маршруты и группы. Блокноты разной сложности и запечатанные конверты объединяют партии в кампанию.",
+  "authors": [
+    "Bruno Cathala",
+    "Corentin Lebrat"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 99,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2020,
+  "categories": [
+    "Абстрактные",
+    "Приключения",
+    "Кубики",
+    "Спорт"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.57,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/trek_12/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/303672"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1743895"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/trek_12"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181517.jpg"
+  ],
+  "cover": "trek-12/cover.jpg",
+  "gallery": [
+    "trek-12/gallery-1.jpg",
+    "trek-12/gallery-2.jpg"
+  ]
+}

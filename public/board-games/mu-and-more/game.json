@@ -1,0 +1,47 @@
+{
+  "slug": "mu-and-more",
+  "title": "Mü & More",
+  "originalTitle": null,
+  "description": "Колода из 60 карт пяти мастей и правила нескольких игр, главная среди которых — Mü. В ней участники объявляют ставки, выбирают козырные числа и масти, назначают роли и партнёра, а затем борются за взятки и очковые карты.",
+  "authors": [
+    "Doris Matthäus",
+    "Frank Nestel"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "playTime": 60,
+  "playTimeMax": 60,
+  "minAge": 11,
+  "year": 1995,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/152"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.72,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/24903"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/mu_more"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "mu-and-more/cover.jpg",
+  "gallery": []
+}

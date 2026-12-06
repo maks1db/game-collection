@@ -1,0 +1,40 @@
+{
+  "slug": "monster-trick",
+  "title": "Monster Trick",
+  "originalTitle": null,
+  "description": "Игра на взятки, в которой одновременно идут до четырёх конов. Нужно заранее распределять карты между ними и точно выполнять прогноз числа побед: лишние и недостающие взятки мешают набрать очки.",
+  "authors": [
+    "Ralf zur Linde",
+    "Charlotte Wagner"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2015,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/172309"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/monster_trick"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "monster-trick/cover.jpg",
+  "gallery": []
+}

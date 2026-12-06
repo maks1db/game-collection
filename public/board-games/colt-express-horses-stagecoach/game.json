@@ -1,0 +1,55 @@
+{
+  "slug": "colt-express-horses-stagecoach",
+  "title": "Кольт Экспресс. Лошади и Дилижанс",
+  "originalTitle": "Colt Express: Horses & Stagecoach",
+  "description": "Дополнение к «Кольт Экспресс» вводит лошадей, дилижанс и заложников. Новые компоненты расширяют действия бандитов и добавляют вариативность в ограбление поезда.",
+  "authors": [
+    "Christophe Raimbault"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 10,
+  "year": 2015,
+  "categories": [
+    "Дикий запад"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.56,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/colt_express_horses_stagecoach/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/181158"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.91,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/589727"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/colt_express_horses_stagecoach"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183347.jpg"
+  ],
+  "cover": "colt-express-horses-stagecoach/cover.jpg",
+  "gallery": [
+    "colt-express-horses-stagecoach/gallery-1.jpg"
+  ]
+}

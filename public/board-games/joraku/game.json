@@ -1,0 +1,56 @@
+{
+  "slug": "joraku",
+  "title": "Joraku. Поход на Киото",
+  "originalTitle": "Joraku",
+  "description": "Сочетание игры на взятки и контроля территорий в Японии эпохи Сэнгоку. Даймё разыгрывают карты, размещают самураев в областях и за три раунда стараются получить наибольший престиж.",
+  "authors": [
+    "Iori Tsukinami (月並いおり)",
+    "Nariko (ナリコ)",
+    "Katie Welch"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2015,
+  "categories": [
+    "Средневековые"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.23,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/joraku/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/180901"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.32,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/832457"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/joraku"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175328.jpg",
+    "raw-images/IMG_20261206_175330.jpg"
+  ],
+  "cover": "joraku/cover.jpg",
+  "gallery": []
+}

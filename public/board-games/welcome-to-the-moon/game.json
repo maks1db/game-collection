@@ -1,0 +1,54 @@
+{
+  "slug": "welcome-to-the-moon",
+  "title": "Добро пожаловать на Луну",
+  "originalTitle": "Welcome to the Moon",
+  "description": "Игра с заполнением листов о спасении человечества и освоении Луны. Восемь самостоятельных приключений можно проходить по отдельности или объединить в сюжетную кампанию с особыми заданиями и правилами.",
+  "authors": [
+    "Benoit Turpin",
+    "Alexis Allard",
+    "Anne Heidsieck"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 25,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2021,
+  "categories": [
+    "Строительство",
+    "Научная фантастика",
+    "Космос"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.97,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/welcome_to_the_moon/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/339789"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/welcome_to_the_moon"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181506.jpg",
+    "raw-images/IMG_20261206_181509.jpg"
+  ],
+  "cover": "welcome-to-the-moon/cover.jpg",
+  "gallery": [
+    "welcome-to-the-moon/gallery-1.jpg",
+    "welcome-to-the-moon/gallery-2.jpg"
+  ]
+}

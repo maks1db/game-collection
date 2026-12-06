@@ -1,0 +1,61 @@
+{
+  "slug": "terraforming-mars",
+  "title": "Покорение Марса",
+  "originalTitle": "Terraforming Mars",
+  "description": "Стратегия об освоении Красной планеты. Корпорации реализуют проекты, повышают температуру и уровень кислорода, создают океаны и зарабатывают победные очки за развитие инфраструктуры и ресурсы.",
+  "authors": [
+    "Jacob Fryxelius",
+    "Isaac Fryxelius"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 120,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2016,
+  "categories": [
+    "Экономика",
+    "Экология",
+    "Индустриальные",
+    "Научная фантастика",
+    "Космос",
+    "Строительство"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.26,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/terraforming_mars/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/167791"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.55,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/526664"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/terraforming_mars"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183354.jpg"
+  ],
+  "cover": "terraforming-mars/cover.jpg",
+  "gallery": [
+    "terraforming-mars/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "call-of-yeti",
+  "title": "Call of Yeti",
+  "originalTitle": "魔龍 屠るべし 破",
+  "description": "Карточная игра Юичи Сакаситы с иллюстрациями Тори Хасэгавы. Рассчитана на компанию от трёх до пяти человек; партия занимает около 20–30 минут.",
+  "authors": [
+    "Yuichi Sakashita",
+    "長谷川 登鯉 (Tori Hasegawa)"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/call_of_yeti"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": null,
+  "gallery": []
+}

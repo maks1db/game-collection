@@ -1,0 +1,60 @@
+{
+  "slug": "trails-of-tucana",
+  "title": "Тропы Туканы",
+  "originalTitle": "Trails of Tucana",
+  "description": "Игра с рисованием маршрутов на карте острова. Игроки соединяют деревни тропами, обходят горы, реки и другие препятствия и стремятся проложить наиболее выгодные пути.",
+  "authors": [
+    "Eilif Svensson",
+    "Kristian Amundsen Østby",
+    "Gjermund Bohne"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 8,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 8,
+  "year": 2019,
+  "categories": [
+    "Исследование"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.11,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/trails_of_tucana/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/283864"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.23,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1552672"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/trails_of_tucana"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181522.jpg",
+    "raw-images/IMG_20261206_181525.jpg",
+    "raw-images/IMG_20261206_181530.jpg"
+  ],
+  "cover": "trails-of-tucana/cover.jpg",
+  "gallery": [
+    "trails-of-tucana/gallery-1.jpg",
+    "trails-of-tucana/gallery-2.jpg"
+  ]
+}

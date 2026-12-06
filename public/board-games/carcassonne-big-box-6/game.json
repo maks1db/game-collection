@@ -1,0 +1,58 @@
+{
+  "slug": "carcassonne-big-box-6",
+  "title": "Каркассон. Big Box",
+  "originalTitle": "Carcassonne Big Box 6",
+  "description": "Большое издание «Каркассона» с базовой игрой и 11 дополнениями. Игроки выкладывают ландшафтные тайлы, занимают города, дороги, монастыри и поля, а дополнения добавляют новые механики и компоненты.",
+  "authors": [
+    "Klaus-Jürgen Wrede",
+    "Chris Quilliams",
+    "Anne Pätzke"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 35,
+  "playTimeMax": 35,
+  "minAge": 7,
+  "year": 2017,
+  "categories": [
+    "Строительство",
+    "Средневековые"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.06,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/carcassonne_big_box_6/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/230914"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.97,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1109530"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/carcassonne_big_box_6"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183329.jpg"
+  ],
+  "cover": "carcassonne-big-box-6/cover.jpg",
+  "gallery": [
+    "carcassonne-big-box-6/gallery-1.jpg"
+  ]
+}

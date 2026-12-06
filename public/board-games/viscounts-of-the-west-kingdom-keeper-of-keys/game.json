@@ -1,0 +1,57 @@
+{
+  "slug": "viscounts-of-the-west-kingdom-keeper-of-keys",
+  "title": "Виконты Западного королевства. Хранитель ключей",
+  "originalTitle": "Viscounts of the West Kingdom: Keeper of Keys",
+  "description": "Дополнение к «Виконтам Западного королевства» добавляет общие постройки, усиленные планшеты, сундуки, новых горожан, героев и манускрипты, а также заменяемых стартовых персонажей.",
+  "authors": [
+    "Shem Phillips",
+    "S J Macdonald",
+    "Mihajlo Dimitrievski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 12,
+  "year": 2022,
+  "categories": [
+    "Средневековые"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.71,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/viscounts_of_the_west_kingdom_keeper_of_keys/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/343470"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1923721"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/viscounts_of_the_west_kingdom_keeper_of_keys"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183337.jpg"
+  ],
+  "cover": "viscounts-of-the-west-kingdom-keeper-of-keys/cover.jpg",
+  "gallery": [
+    "viscounts-of-the-west-kingdom-keeper-of-keys/gallery-1.jpg"
+  ]
+}

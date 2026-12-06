@@ -1,0 +1,52 @@
+{
+  "slug": "village-big-box",
+  "title": "Летопись. Полное издание",
+  "originalTitle": "Village: Big Box",
+  "description": "Полное издание стратегии о жизни средневековой деревни. Члены семей занимаются ремёслами, путешествуют, участвуют в делах церкви и совета, а самые замечательные судьбы попадают в деревенскую летопись.",
+  "authors": [
+    "Inka Brand",
+    "Markus Brand",
+    "Chris Quilliams",
+    "Jacqui Davis"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 90,
+  "playTimeMax": 150,
+  "minAge": 12,
+  "year": 2022,
+  "categories": [
+    "Фермерские",
+    "Средневековые"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.68,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/village_big_box/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/365056"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/village_big_box"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183329.jpg"
+  ],
+  "cover": "village-big-box/cover.jpg",
+  "gallery": [
+    "village-big-box/gallery-1.jpg"
+  ]
+}

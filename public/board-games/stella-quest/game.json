@@ -1,0 +1,40 @@
+{
+  "slug": "stella-quest",
+  "title": "Карта звёзд",
+  "originalTitle": "Stella Quest",
+  "description": "Необычная игра на взятки о духах-путешественниках, изучающих человеческие эмоции. Игроки видят масти на руках соперников, выбирают момент для победы во взятке и собирают нужные наборы, рискуя потерять фишки сияния.",
+  "authors": [
+    "Beomhee Kim",
+    "Doming"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 25,
+  "playTimeMax": 25,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/stella_quest/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/stella_quest"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175321.jpg"
+  ],
+  "cover": "stella-quest/cover.jpg",
+  "gallery": []
+}

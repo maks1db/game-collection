@@ -1,0 +1,56 @@
+{
+  "slug": "dracula-vs-van-helsing",
+  "title": "Дракула против Ван Хельсинга",
+  "originalTitle": "Dracula vs Van Helsing",
+  "description": "Дуэльная карточная игра о возвращении Дракулы в английский город Уитби. Ван Хельсинг пытается одолеть вампира до того, как тот обратит слишком много жителей, а Дракула ведёт собственную игру.",
+  "authors": [
+    "Maxime Rambourg",
+    "Théo Rivière",
+    "Weberson Santiago"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 20,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2023,
+  "categories": [
+    "Карточная",
+    "Поп-культура"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.18,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/dracula_vs_van_helsing/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/381278"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.48,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2248845"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/dracula_vs_van_helsing"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175335.jpg"
+  ],
+  "cover": "dracula-vs-van-helsing/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "forbidden-island",
+  "title": "Затерянный остров",
+  "originalTitle": "Forbidden Island",
+  "description": "Кооперативное приключение на тонущем острове. Команде нужно совместно найти четыре артефакта и успеть эвакуироваться, пока участки острова один за другим не ушли под воду.",
+  "authors": [
+    "Matt Leacock",
+    "C. B. Canga"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2010,
+  "categories": [
+    "Приключения",
+    "Фэнтези"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.06,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/forbidden_island/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/65244"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.58,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2332"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/forbidden_island"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183343.jpg"
+  ],
+  "cover": "forbidden-island/cover.jpg",
+  "gallery": [
+    "forbidden-island/gallery-1.jpg"
+  ]
+}

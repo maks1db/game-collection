@@ -1,0 +1,53 @@
+{
+  "slug": "furnace-interbellum",
+  "title": "Индустрия. Интербеллум",
+  "originalTitle": "Furnace: Interbellum",
+  "description": "Дополнение к «Индустрии» добавляет новые предприятия и промышленников, диски капитала с переменными значениями, университеты и агентов для одиночной игры. Также появляются компоненты для пятого участника.",
+  "authors": [
+    "Иван Лашин"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2022,
+  "categories": [
+    "производство",
+    "бизнес / промышленность"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.65,
+      "scale": 10,
+      "votes": 35,
+      "url": "https://tesera.ru/game/furnace-interbellum/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.67,
+      "scale": 10,
+      "votes": 600,
+      "url": "https://boardgamegeek.com/boardgame/363077"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/industriya_interbellum"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/furnace-interbellum/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_181517.jpg"
+  ],
+  "cover": "furnace-interbellum/cover.jpg",
+  "gallery": [
+    "furnace-interbellum/gallery-1.jpg"
+  ]
+}

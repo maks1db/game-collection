@@ -1,0 +1,40 @@
+{
+  "slug": "vivo",
+  "title": "Vivo",
+  "originalTitle": "VIVO",
+  "description": "Игра на взятки о поющих собаках, которым нужно соблюдать гармонию. Число мастей меняется в зависимости от выступления — соло, дуэта, трио или квартета, а очки получают игроки с самой высокой и самой низкой нотами.",
+  "authors": [
+    "LEO (レオ)",
+    "Higawind (ヒガウィンド)"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/vivo/reviews"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/vivo"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "vivo/cover.jpg",
+  "gallery": []
+}

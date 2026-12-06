@@ -1,0 +1,41 @@
+{
+  "slug": "kuna-yala",
+  "title": "Kuna Yala",
+  "originalTitle": null,
+  "description": "Детская карточная игра о формировании стай рыб. Игроки выбирают по две карты, одну добавляют к себе, а другую сопернику, учитывая соседство кораллов, рыб, осьминогов и акул и стремясь набрать больше очков.",
+  "authors": [
+    "Antoine Rabreau"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2017,
+  "categories": [
+    "Животные",
+    "Детская"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/246071"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/kuna_yala"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183318.jpg",
+    "raw-images/IMG_20261206_183326.jpg"
+  ],
+  "cover": "kuna-yala/cover.jpg",
+  "gallery": []
+}

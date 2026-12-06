@@ -1,0 +1,53 @@
+{
+  "slug": "pompiers",
+  "title": "Pompiers",
+  "originalTitle": null,
+  "description": "Игра на взятки с заданиями: например, выиграть ровно одну взятку или не взять красных карт. Козырная масть случайно определяется картами игроков, а выполненные задания и особый порядок выигранных взяток приносят очки.",
+  "authors": [
+    "sirou (シロウ)"
+  ],
+  "minPlayers": 4,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 50,
+  "minAge": 10,
+  "year": 2019,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/pompiers/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/279056"
+    },
+    {
+      "source": "Tesera",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2211453"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/pompiers"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175335.jpg"
+  ],
+  "cover": "pompiers/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "cat-in-the-box",
+  "title": "Кот в коробке",
+  "originalTitle": "Cat in the Box (Second edition)",
+  "description": "Карточная игра на взятки, в которой масть карты определяется только в момент розыгрыша. Участники прогнозируют число побед и размещают жетоны на общем планшете, стараясь формировать крупные группы и избегать противоречий.",
+  "authors": [
+    "Muneyuki Yokouchi",
+    "Osamu Inoue (井上磨)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 13,
+  "year": 2022,
+  "categories": [
+    "Животные",
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.05,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/cat_in_the_box_second_edition/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/345972"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.03,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2226421"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/cat_in_the_box_second_edition"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg"
+  ],
+  "cover": "cat-in-the-box/cover.jpg",
+  "gallery": []
+}

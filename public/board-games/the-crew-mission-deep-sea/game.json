@@ -1,0 +1,53 @@
+{
+  "slug": "the-crew-mission-deep-sea",
+  "title": "Экипаж. Погружение в бездну",
+  "originalTitle": "The Crew: Mission Deep Sea",
+  "description": "Самостоятельная кооперативная игра на взятки об исследовании океанских глубин. Команда выполняет разнообразные задания из 96 карт, согласовывая действия при ограниченном общении.",
+  "authors": [
+    "Thomas Sing"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
+  "year": 2021,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.74,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/die_crew_mission_tiefsee/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/324856"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.69,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1795567"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/die_crew_mission_tiefsee"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175340.jpg"
+  ],
+  "cover": "the-crew-mission-deep-sea/cover.jpg",
+  "gallery": []
+}

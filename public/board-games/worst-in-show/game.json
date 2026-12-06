@@ -1,0 +1,38 @@
+{
+  "slug": "worst-in-show",
+  "title": "Mashikamaru's Worst In Show",
+  "originalTitle": "Worst In Show",
+  "description": "Игра на взятки о финале собачьей выставки, где псы-чемпионы начинают понемногу шалить. Обычно нужно следовать ведущей масти, но при особых условиях это правило можно нарушить. Обновлённая версия Iyados получила новый подсчёт очков и иллюстрации Бет Собел.",
+  "authors": [
+    "ましかまる (Mashikamaru)",
+    "Beth Sobel",
+    "Yoshiharu Nakahara"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2022,
+  "categories": [
+    "Карточная",
+    "Животные"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "New Mill Industries",
+      "url": "https://www.newmillindustries.com/store/p/worst-in-show"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/361483/worst-in-show"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "worst-in-show/cover.jpg",
+  "gallery": []
+}

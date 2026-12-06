@@ -1,0 +1,32 @@
+{
+  "slug": "tricky-kids",
+  "title": "Tricky Kids",
+  "originalTitle": null,
+  "description": "Карточная игра Даниэль Рейнольдс и Стивена Унгаро для компании от двух до шести человек. Партия занимает около 20–30 минут.",
+  "authors": [
+    "Danielle Reynolds",
+    "Steven Ungaro"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 12,
+  "year": 2025,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tricky_kids"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "tricky-kids/cover.jpg",
+  "gallery": []
+}

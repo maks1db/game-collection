@@ -1,0 +1,31 @@
+{
+  "slug": "agency",
+  "title": "Agency",
+  "originalTitle": null,
+  "description": "Командная игра на взятки строго для четырёх участников. Игроки делят руки карт с соседями-соперниками, а партнёр сидит напротив. Очки приносят только особые карты во взятках, а карты-стены разделяют общие руки и меняют привычный розыгрыш.",
+  "authors": [
+    "Daniel Newman"
+  ],
+  "minPlayers": 4,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 12,
+  "year": 2024,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/agency/"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175343.jpg"
+  ],
+  "cover": "agency/cover.jpg",
+  "gallery": []
+}

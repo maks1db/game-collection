@@ -1,0 +1,33 @@
+{
+  "slug": "no-loose-ends",
+  "title": "No Loose Ends",
+  "originalTitle": null,
+  "description": "Карточная игра Тайки Синдзавы с иллюстрациями Сая Бэппу. Рассчитана на компанию от двух до пяти человек; партия длится около 40 минут.",
+  "authors": [
+    "Taiki Shinzawa (新澤 大樹)",
+    "別府さい (Sai Beppu)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 12,
+  "year": 2025,
+  "categories": [
+    "Карточная"
+  ],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/no_loose_ends"
+    }
+  ],
+  "confidence": "medium",
+  "importedFrom": [
+    "raw-images/IMG_20261206_175333.jpg",
+    "raw-images/IMG_20261206_175338.jpg"
+  ],
+  "cover": "no-loose-ends/cover.jpg",
+  "gallery": []
+}

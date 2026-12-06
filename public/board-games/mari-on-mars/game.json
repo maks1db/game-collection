@@ -1,0 +1,47 @@
+{
+  "slug": "mari-on-mars",
+  "title": "М.А.Р.И. на Марсе",
+  "originalTitle": "M.A.R.I. on Mars",
+  "description": "Самостоятельная одиночная головоломка о роботе М.А.Р.И., отправленной на Марс за ценными кристаллами. Продолжение игры о безумной фабрике добавляет героине новую миссию и неожиданные открытия на Красной планете.",
+  "authors": [
+    "Johannes Krenner",
+    "Dmitry Derzhavin"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 1,
+  "playTime": 5,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2023,
+  "categories": [],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.86,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/mari_on_mars/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.94,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2222372"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/mari_on_mars"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261206_183312.jpg"
+  ],
+  "cover": "mari-on-mars/cover.jpg",
+  "gallery": [
+    "mari-on-mars/gallery-1.jpg"
+  ]
+}
