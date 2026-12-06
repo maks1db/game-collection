@@ -14,9 +14,20 @@
   "playTimeMax": 80,
   "minAge": 12,
   "year": 2018,
+  "complexity": 2.76,
   "categories": [
     "Строительство",
-    "Средневековые"
+    "Средневековые",
+    "City Building",
+    "Economic",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Area Movement",
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Increase Value of Unchosen Resources"
   ],
   "ratings": [
     {
@@ -30,7 +41,7 @@
       "source": "BoardGameGeek",
       "value": 7.7,
       "scale": 10,
-      "votes": null,
+      "votes": 33270,
       "url": "https://boardgamegeek.com/boardgame/236457"
     },
     {
@@ -45,12 +56,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/architects_of_the_west_kingdom"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/236457"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183350.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:16:44.423Z",
   "cover": "architects-of-the-west-kingdom/cover.jpg",
   "gallery": [
     "architects-of-the-west-kingdom/gallery-1.jpg"

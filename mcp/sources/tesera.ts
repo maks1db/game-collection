@@ -102,10 +102,12 @@ export async function getTeseraGame(url: string): Promise<SourceGame> {
     playTimeMax: playTime.max,
     minAge: integer(fact('Возраст')),
     year: integer(String(document.datePublished ?? '')),
+    complexity: null,
     categories: $('ul[aria-label="Тип и тематика"] a')
       .map((_, element) => $(element).text().trim())
       .get()
       .filter(Boolean),
+    mechanics: [],
     ratings,
     sources: [{ site: 'Tesera', url }],
     coverUrl: coverUrl?.replace(/\/\d+x\d+x[^/]+\//, '/1600x1200xsxy/') ?? null,

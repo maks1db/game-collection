@@ -14,9 +14,20 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2022,
+  "complexity": 3.75,
   "categories": [
     "Политика",
-    "Научная фантастика"
+    "Научная фантастика",
+    "Political",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "End Game Bonuses",
+    "Variable Set-up",
+    "Voting",
+    "Worker Placement",
+    "Worker Placement, Different Worker Types"
   ],
   "ratings": [
     {
@@ -28,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 7.82,
       "scale": 10,
-      "votes": null,
+      "votes": 3529,
       "url": "https://boardgamegeek.com/boardgame/345868"
     },
     {
@@ -45,6 +56,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/federation_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/345868"
     }
   ],
   "confidence": "high",
@@ -52,6 +67,7 @@
     "raw-images/IMG_20261206_172055.jpg",
     "raw-images/IMG_20261206_172106.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:48:47.897Z",
   "cover": "federation/cover.jpg",
   "gallery": []
 }

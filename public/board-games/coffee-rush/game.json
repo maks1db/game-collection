@@ -12,10 +12,17 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2023,
+  "complexity": 1.8,
   "categories": [
     "Индустриальные",
     "Коллекционирование",
-    "Поп-культура"
+    "Поп-культура",
+    "Economic"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Grid Movement",
+    "Simulation"
   ],
   "ratings": [
     {
@@ -27,9 +34,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.2,
+      "value": 7.08,
       "scale": 10,
-      "votes": null,
+      "votes": 6261,
       "url": "https://boardgamegeek.com/boardgame/377061"
     },
     {
@@ -44,12 +51,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/coffee_rush"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/377061"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172051.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:43:53.933Z",
   "cover": "coffee-rush/cover.jpg",
   "gallery": []
 }

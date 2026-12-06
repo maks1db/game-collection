@@ -13,9 +13,20 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2010,
+  "complexity": 1.74,
   "categories": [
     "Приключения",
-    "Фэнтези"
+    "Фэнтези",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Cooperative Game",
+    "Events",
+    "Grid Movement",
+    "Hand Management"
   ],
   "ratings": [
     {
@@ -27,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6.8,
+      "value": 6.75,
       "scale": 10,
-      "votes": null,
+      "votes": 55175,
       "url": "https://boardgamegeek.com/boardgame/65244"
     },
     {
@@ -44,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/forbidden_island"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/65244"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183343.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:50:18.934Z",
   "cover": "forbidden-island/cover.jpg",
   "gallery": [
     "forbidden-island/gallery-1.jpg"

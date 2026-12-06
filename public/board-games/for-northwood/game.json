@@ -8,15 +8,27 @@
   ],
   "minPlayers": 1,
   "maxPlayers": 1,
-  "playTime": 10,
-  "playTimeMax": 20,
+  "playTime": 15,
+  "playTimeMax": 30,
   "minAge": 12,
   "year": 2021,
+  "complexity": 1.84,
   "categories": [
     "Животные",
     "Карточная",
     "Фэнтези",
-    "Распечатай и играй"
+    "Распечатай и играй",
+    "Animals",
+    "Card Game",
+    "Fantasy",
+    "Print & Play"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Predictive Bid",
+    "Scenario / Mission / Campaign Game",
+    "Solo / Solitaire Game",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -28,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 7.74,
       "scale": 10,
-      "votes": null,
+      "votes": 5936,
       "url": "https://boardgamegeek.com/boardgame/334590"
     },
     {
@@ -45,12 +57,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/for_northwood_a_solo_trick_taking_game"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/334590"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175338.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:49:55.791Z",
   "cover": "for-northwood/cover.jpg",
   "gallery": []
 }

@@ -7,7 +7,8 @@
     "Eilif Svensson",
     "Fridtjof Buvarp",
     "Pauline Buvarp",
-    "Åsmund Svensson"
+    "Åsmund Svensson",
+    "Maija Buvarp"
   ],
   "minPlayers": 3,
   "maxPlayers": 7,
@@ -15,8 +16,17 @@
   "playTimeMax": 20,
   "minAge": 10,
   "year": 2021,
+  "complexity": 1,
   "categories": [
-    "Вечеринка"
+    "Вечеринка",
+    "Party Game",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Drawing",
+    "Line Drawing",
+    "Score-and-Reset Game"
   ],
   "ratings": [
     {
@@ -28,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.3,
+      "value": 7.31,
       "scale": 10,
-      "votes": null,
+      "votes": 987,
       "url": "https://boardgamegeek.com/boardgame/334379"
     },
     {
@@ -45,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/doodle_dash"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/334379"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183931.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:46:09.282Z",
   "cover": "doodle-dash/cover.jpg",
   "gallery": [
     "doodle-dash/gallery-1.jpg",

@@ -4,17 +4,29 @@
   "originalTitle": "Concordia",
   "description": "Экономическая стратегия о расширении Римской империи. Игроки разыгрывают карты действий, развивают торговлю и производство, пополняют руку новыми картами и зарабатывают очки по их условиям в конце партии.",
   "authors": [
-    "Мак Гердтс"
+    "Мак Гердтс",
+    "Mac Gerdts"
   ],
   "minPlayers": 2,
   "maxPlayers": 5,
-  "playTime": 90,
+  "playTime": 100,
   "playTimeMax": 100,
-  "minAge": 12,
+  "minAge": 13,
   "year": 2013,
+  "complexity": 2.98,
   "categories": [
     "управление государством",
-    "древний мир"
+    "древний мир",
+    "Ancient",
+    "Economic",
+    "Nautical"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "Advantage Token",
+    "Auction: Dutch",
+    "Deck, Bag, and Pool Building",
+    "End Game Bonuses"
   ],
   "ratings": [
     {
@@ -26,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.08,
+      "value": 8.07,
       "scale": 10,
-      "votes": 43380,
+      "votes": 46872,
       "url": "https://boardgamegeek.com/boardgame/124361"
     }
   ],
@@ -36,12 +48,17 @@
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/concordia/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/124361"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183340.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:45:01.778Z",
   "cover": "concordia/cover.jpg",
   "gallery": []
 }

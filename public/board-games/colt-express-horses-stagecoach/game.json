@@ -12,8 +12,20 @@
   "playTimeMax": 60,
   "minAge": 10,
   "year": 2015,
+  "complexity": 2.19,
   "categories": [
-    "Дикий запад"
+    "Дикий запад",
+    "American West",
+    "Expansion for Base-game",
+    "Fighting",
+    "Trains"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Hand Management",
+    "Memory",
+    "Modular Board",
+    "Open Drafting"
   ],
   "ratings": [
     {
@@ -25,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7,
+      "value": 7.43,
       "scale": 10,
-      "votes": null,
+      "votes": 2848,
       "url": "https://boardgamegeek.com/boardgame/181158"
     },
     {
@@ -42,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/colt_express_horses_stagecoach"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/181158"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183347.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:44:16.536Z",
   "cover": "colt-express-horses-stagecoach/cover.jpg",
   "gallery": [
     "colt-express-horses-stagecoach/gallery-1.jpg"

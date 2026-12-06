@@ -13,10 +13,19 @@
   "playTimeMax": 45,
   "minAge": 10,
   "year": 2018,
+  "complexity": 1.74,
   "categories": [
     "Приключения",
     "Мифология",
-    "Переговоры"
+    "Переговоры",
+    "Adventure",
+    "Mythology",
+    "Negotiation"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Modular Board",
+    "Semi-Cooperative Game"
   ],
   "ratings": [
     {
@@ -28,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6.7,
+      "value": 6.63,
       "scale": 10,
-      "votes": null,
+      "votes": 1550,
       "url": "https://boardgamegeek.com/boardgame/256918"
     },
     {
@@ -45,6 +54,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/cerberus"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/256918"
     }
   ],
   "confidence": "high",
@@ -57,6 +70,7 @@
     "raw-images/IMG_20261206_172109.jpg",
     "raw-images/IMG_20261206_172112.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:42:01.062Z",
   "cover": "cerberus/cover.jpg",
   "gallery": [
     "cerberus/gallery-1.jpg"

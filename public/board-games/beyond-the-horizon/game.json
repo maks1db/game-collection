@@ -17,9 +17,19 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2024,
+  "complexity": 3.43,
   "categories": [
     "Цивилизации",
-    "Строительство"
+    "Строительство",
+    "Civilization",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Map Addition",
+    "Ownership",
+    "Point to Point Movement",
+    "Tech Trees / Tech Tracks"
   ],
   "ratings": [
     {
@@ -35,12 +45,23 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2371234"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": 1434,
+      "url": "https://boardgamegeek.com/boardgame/421310"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/beyond_the_horizon_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/421310"
     }
   ],
   "confidence": "high",
@@ -49,6 +70,7 @@
     "raw-images/IMG_20261206_172033.jpg",
     "raw-images/IMG_20261206_172112.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:33:33.074Z",
   "cover": "beyond-the-horizon/cover.jpg",
   "gallery": []
 }

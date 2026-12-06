@@ -58,8 +58,23 @@ for (const entryPath of index.games) {
   )
   assert(Array.isArray(game.gallery), `${slug}: gallery должен быть массивом`)
   assert(Array.isArray(game.categories), `${slug}: categories должен быть массивом`)
+  if (game.mechanics !== undefined) {
+    assert(Array.isArray(game.mechanics), `${slug}: mechanics должен быть массивом`)
+  }
   assert(Array.isArray(game.importedFrom), `${slug}: importedFrom должен быть массивом`)
   assert(['high', 'medium', 'low'].includes(game.confidence), `${slug}: некорректный confidence`)
+  if (game.complexity !== undefined && game.complexity !== null) {
+    assert(
+      Number.isFinite(game.complexity) && game.complexity >= 0 && game.complexity <= 5,
+      `${slug}: некорректное поле complexity`,
+    )
+  }
+  if (game.bggEnrichedAt !== undefined && game.bggEnrichedAt !== null) {
+    assert(
+      typeof game.bggEnrichedAt === 'string' && Number.isFinite(Date.parse(game.bggEnrichedAt)),
+      `${slug}: некорректное поле bggEnrichedAt`,
+    )
+  }
 
   for (const [field, minimum] of [
     ['minPlayers', 1],

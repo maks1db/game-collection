@@ -6,7 +6,8 @@
   "authors": [
     "Филипп Иванов",
     "Алексей Жданов",
-    "Анастасия Сенько"
+    "Анастасия Сенько",
+    "Philipp Ivanov"
   ],
   "minPlayers": 1,
   "maxPlayers": 5,
@@ -14,11 +15,22 @@
   "playTimeMax": 45,
   "minAge": 7,
   "year": 2021,
+  "complexity": 1.25,
   "categories": [
     "Карточная",
     "Кубики",
     "Спорт",
-    "Детская"
+    "Детская",
+    "Card Game",
+    "Children's Game",
+    "Dice",
+    "Sports"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Push Your Luck",
+    "Set Collection",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -30,9 +42,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7,
+      "value": 6.75,
       "scale": 10,
-      "votes": null,
+      "votes": 41,
       "url": "https://boardgamegeek.com/boardgame/322555"
     },
     {
@@ -47,6 +59,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/dice_fishing"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/322555"
     }
   ],
   "confidence": "high",
@@ -54,6 +70,7 @@
     "raw-images/IMG_20261206_183318.jpg",
     "raw-images/IMG_20261206_183948.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:45:46.746Z",
   "cover": "dice-fishing/cover.jpg",
   "gallery": [
     "dice-fishing/gallery-1.jpg"

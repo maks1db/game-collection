@@ -13,10 +13,20 @@
   "playTimeMax": 150,
   "minAge": 14,
   "year": 2021,
+  "complexity": 3.8,
   "categories": [
     "Животные",
     "Экономика",
-    "Экология"
+    "Экология",
+    "Animals",
+    "Environmental"
+  ],
+  "mechanics": [
+    "Auction: Dutch",
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Expiring Actions"
   ],
   "ratings": [
     {
@@ -28,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.5,
+      "value": 8.54,
       "scale": 10,
-      "votes": null,
+      "votes": 64411,
       "url": "https://boardgamegeek.com/boardgame/342942"
     },
     {
@@ -45,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/ark_nova"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/342942"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172106.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:17:07.157Z",
   "cover": "ark-nova/cover.jpg",
   "gallery": []
 }

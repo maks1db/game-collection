@@ -1,32 +1,54 @@
 {
   "slug": "3-witches",
   "title": "3 Witches",
-  "originalTitle": null,
+  "originalTitle": "3 Witches",
   "description": "Игра на взятки без козырей для трёх участников. Ведущая ведьма делает ставку и разыгрывает по две карты, а две соперницы объединяют свои карты в команде. Точный прогноз приносит жетоны судьбы, необходимые для победы.",
   "authors": [
-    "Кори Янг"
+    "Кори Янг",
+    "Corey Young"
   ],
   "minPlayers": 3,
   "maxPlayers": 3,
   "playTime": 20,
-  "playTimeMax": 30,
+  "playTimeMax": 20,
   "minAge": 10,
   "year": 2025,
+  "complexity": 2.23,
   "categories": [
     "Карточная",
-    "Магия"
+    "Магия",
+    "Card Game",
+    "Fantasy",
+    "Horror"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Team-Based Game",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.03,
+      "scale": 10,
+      "votes": 722,
+      "url": "https://boardgamegeek.com/boardgame/447707"
+    }
+  ],
   "sources": [
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/2549499/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/447707"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175343.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:27:55.709Z",
   "cover": "3-witches/cover.jpg",
   "gallery": []
 }

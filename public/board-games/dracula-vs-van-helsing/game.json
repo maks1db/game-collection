@@ -12,11 +12,22 @@
   "maxPlayers": 2,
   "playTime": 20,
   "playTimeMax": 45,
-  "minAge": 8,
+  "minAge": 10,
   "year": 2023,
+  "complexity": 1.74,
   "categories": [
     "Карточная",
-    "Поп-культура"
+    "Поп-культура",
+    "Card Game",
+    "Horror",
+    "Novel-based"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Card Play Conflict Resolution",
+    "Force Commitment",
+    "Hand Management",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -28,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.2,
+      "value": 7.42,
       "scale": 10,
-      "votes": null,
+      "votes": 3524,
       "url": "https://boardgamegeek.com/boardgame/381278"
     },
     {
@@ -45,12 +56,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/dracula_vs_van_helsing"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/381278"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175335.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:46:31.833Z",
   "cover": "dracula-vs-van-helsing/cover.jpg",
   "gallery": []
 }

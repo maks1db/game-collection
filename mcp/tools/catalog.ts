@@ -34,7 +34,9 @@ export const saveGameSchema = {
     playTimeMax: nullableInteger(1).optional(),
     minAge: nullableInteger(0).optional(),
     year: nullableInteger(1900).optional(),
+    complexity: z.number().min(0).max(5).nullable().optional(),
     categories: z.array(z.string()).optional(),
+    mechanics: z.array(z.string()).optional(),
     ratings: z.array(ratingSchema).optional(),
     sources: z.array(sourceSchema).optional(),
     confidence: z.enum(['high', 'medium', 'low']),
@@ -57,7 +59,7 @@ async function writeJson(path: string, value: unknown): Promise<void> {
   await rename(temporaryPath, path)
 }
 
-async function readExistingGame(slug: string): Promise<CatalogGame | null> {
+export async function readExistingGame(slug: string): Promise<CatalogGame | null> {
   try {
     return await readJson<CatalogGame>(resolve(CATALOG_ROOT, slug, 'game.json'))
   } catch (error) {
@@ -77,12 +79,22 @@ function uniqueStrings(...values: Array<string[] | undefined>): string[] {
   ]
 }
 
+function canonicalSourceUrl(value: string): string {
+  const bggId = value.match(
+    /^https:\/\/(?:www\.)?boardgamegeek\.com\/boardgame\/(\d+)(?:[/?#]|$)/,
+  )?.[1]
+  return bggId ? `https://boardgamegeek.com/boardgame/${bggId}` : value
+}
+
 function mergeByUrl<T extends { url: string }>(
   existing: T[] | undefined,
   incoming: T[] | undefined,
 ): T[] {
   const merged = new Map<string, T>()
-  for (const item of [...(existing ?? []), ...(incoming ?? [])]) merged.set(item.url, item)
+  for (const item of [...(existing ?? []), ...(incoming ?? [])]) {
+    const url = canonicalSourceUrl(item.url)
+    merged.set(url, { ...item, url })
+  }
   return [...merged.values()]
 }
 
@@ -107,7 +119,10 @@ export async function getCatalogGame({ slug }: { slug: string }) {
   }
 }
 
-export async function saveCatalogGame({ game: input }: { game: GameInput }) {
+export async function saveCatalogGame(
+  { game: input }: { game: GameInput },
+  enrichment?: { bggEnrichedAt: string },
+) {
   const warnings: string[] = []
   try {
     if (
@@ -170,11 +185,15 @@ export async function saveCatalogGame({ game: input }: { game: GameInput }) {
         input.playTimeMax === undefined ? (existing?.playTimeMax ?? null) : input.playTimeMax,
       minAge: input.minAge === undefined ? (existing?.minAge ?? null) : input.minAge,
       year: input.year === undefined ? (existing?.year ?? null) : input.year,
+      complexity:
+        input.complexity === undefined ? (existing?.complexity ?? null) : input.complexity,
       categories: uniqueStrings(existing?.categories, input.categories),
+      mechanics: uniqueStrings(existing?.mechanics, input.mechanics),
       ratings: mergeByUrl(existing?.ratings, input.ratings),
       sources: mergeByUrl(existing?.sources, input.sources),
       confidence: input.confidence,
       importedFrom: uniqueStrings(existing?.importedFrom, input.importedFrom),
+      bggEnrichedAt: enrichment?.bggEnrichedAt ?? existing?.bggEnrichedAt ?? null,
       cover,
       gallery,
     }

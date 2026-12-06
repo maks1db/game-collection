@@ -14,11 +14,21 @@
   "playTimeMax": 150,
   "minAge": 14,
   "year": 2026,
+  "complexity": 3.66,
   "categories": [
     "Экономика",
     "Научная фантастика",
     "Космос",
-    "Стратегия"
+    "Стратегия",
+    "Economic",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Multi-Use Cards",
+    "Race",
+    "Rondel",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -30,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.63,
       "scale": 10,
-      "votes": null,
+      "votes": 1326,
       "url": "https://boardgamegeek.com/boardgame/462941"
     }
   ],
@@ -44,10 +54,15 @@
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/entropy_2026/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/462941"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T19:47:16.988Z",
   "cover": "entropy/cover.jpg",
   "gallery": [
     "entropy/gallery-1.jpg"

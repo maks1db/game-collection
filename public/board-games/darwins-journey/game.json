@@ -14,9 +14,19 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2023,
+  "complexity": 3.91,
   "categories": [
     "Исследование",
-    "Путешествия"
+    "Путешествия",
+    "Exploration",
+    "Travel"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Ownership",
+    "Pick-up and Deliver",
+    "Point to Point Movement",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -28,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.08,
       "scale": 10,
-      "votes": null,
+      "votes": 13160,
       "url": "https://boardgamegeek.com/boardgame/322289"
     },
     {
@@ -45,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/darwins_journey"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/322289"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172058.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:45:24.217Z",
   "cover": "darwins-journey/cover.jpg",
   "gallery": []
 }

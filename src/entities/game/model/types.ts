@@ -27,11 +27,14 @@ export interface Game {
   playTimeMax: number | null
   minAge: number | null
   year: number | null
+  complexity?: number | null
   categories: string[]
+  mechanics?: string[]
   ratings: GameRating[]
   sources: GameSource[]
   confidence: RecognitionConfidence
   importedFrom: string[]
+  bggEnrichedAt?: string | null
 }
 
 export function getGameAssetUrl(path: string): string {

@@ -13,9 +13,20 @@
   "playTimeMax": 45,
   "minAge": 8,
   "year": 2017,
+  "complexity": 1.66,
   "categories": [
     "Животные",
-    "Пазл"
+    "Пазл",
+    "Animals",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Grid Coverage",
+    "Modular Board",
+    "Open Drafting",
+    "Set Collection",
+    "Square Grid",
+    "Tile Placement"
   ],
   "ratings": [
     {
@@ -27,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.3,
+      "value": 7.27,
       "scale": 10,
-      "votes": null,
+      "votes": 21351,
       "url": "https://boardgamegeek.com/boardgame/219513"
     },
     {
@@ -44,6 +55,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/barenpark"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/219513"
     }
   ],
   "confidence": "high",
@@ -51,6 +66,7 @@
     "raw-images/IMG_20261206_183310.jpg",
     "raw-images/IMG_20261206_183950.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:19:07.667Z",
   "cover": "barenpark/cover.jpg",
   "gallery": [
     "barenpark/gallery-1.jpg"

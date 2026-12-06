@@ -12,10 +12,22 @@
   "playTimeMax": 30,
   "minAge": 12,
   "year": 2017,
+  "complexity": 2.12,
   "categories": [
     "Дедукция",
     "Распечатай и играй",
-    "Ренессанс"
+    "Ренессанс",
+    "Deduction",
+    "Print & Play",
+    "Renaissance"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Deduction",
+    "Hidden Movement",
+    "Point to Point Movement",
+    "Push Your Luck",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -27,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.46,
       "scale": 10,
-      "votes": null,
+      "votes": 3911,
       "url": "https://boardgamegeek.com/boardgame/231218"
     },
     {
@@ -44,12 +56,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/black_sonata"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/231218"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_181512.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:19:30.355Z",
   "cover": "black-sonata/cover.jpg",
   "gallery": [
     "black-sonata/gallery-1.jpg",

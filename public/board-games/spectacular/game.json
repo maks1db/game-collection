@@ -4,7 +4,9 @@
   "originalTitle": "Spectacular",
   "description": "Игроки создают парки для уязвимых видов животных, выбирают тайлы и размещают кубики еды в подходящих средах обитания. Очки приносят связанные области, размножение животных, сторожевые башни и разнообразие видов.",
   "authors": [
-    "Эйлиф Свенссон"
+    "Эйлиф Свенссон",
+    "Eilif Svensson",
+    "Åsmund Svensson"
   ],
   "minPlayers": 1,
   "maxPlayers": 6,
@@ -12,8 +14,19 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2024,
+  "complexity": 2.26,
   "categories": [
-    "животные / природа"
+    "животные / природа",
+    "Animals",
+    "Dice",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Hexagon Grid",
+    "Pattern Building"
   ],
   "ratings": [
     {
@@ -25,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.29,
+      "value": 7.24,
       "scale": 10,
-      "votes": 1263,
+      "votes": 2304,
       "url": "https://boardgamegeek.com/boardgame/415147"
     }
   ],
@@ -35,10 +48,15 @@
     {
       "site": "Tesera",
       "url": "https://teseraru.com/game/spectacular/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/415147"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T19:07:05.373Z",
   "cover": "spectacular/cover.jpg",
   "gallery": []
 }

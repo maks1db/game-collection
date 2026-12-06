@@ -63,6 +63,13 @@ export function GameDetailsDialog({ game, onClose }: GameDetailsDialogProps) {
               <span>Год</span>
               <strong>{game.year ?? 'Не указан'}</strong>
             </div>
+            {typeof game.complexity === 'number' && (
+              <div>
+                <Star size={18} />
+                <span>Сложность BGG</span>
+                <strong>{game.complexity.toLocaleString('ru')} / 5</strong>
+              </div>
+            )}
           </div>
 
           {game.ratings.length > 0 && (
@@ -109,6 +116,17 @@ export function GameDetailsDialog({ game, onClose }: GameDetailsDialogProps) {
                 <span key={category}>{category}</span>
               ))}
             </div>
+          )}
+
+          {game.mechanics && game.mechanics.length > 0 && (
+            <section className="game-details__section">
+              <h3>Механики</h3>
+              <div className="category-list">
+                {game.mechanics.map((mechanic) => (
+                  <span key={mechanic}>{mechanic}</span>
+                ))}
+              </div>
+            </section>
           )}
         </div>
       </div>

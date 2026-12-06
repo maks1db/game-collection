@@ -13,8 +13,19 @@
   "playTimeMax": 90,
   "minAge": 14,
   "year": 2021,
+  "complexity": 2.57,
   "categories": [
-    "Средневековые"
+    "Средневековые",
+    "Card Game",
+    "Medieval",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Closed Drafting",
+    "Hand Management",
+    "King of the Hill",
+    "Multi-Use Cards"
   ],
   "ratings": [
     {
@@ -26,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.45,
       "scale": 10,
-      "votes": null,
+      "votes": 5236,
       "url": "https://boardgamegeek.com/boardgame/337765"
     }
   ],
@@ -36,12 +47,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/brian_boru_high_king_of_ireland"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/337765"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:19:53.020Z",
   "cover": "brian-boru/cover.jpg",
   "gallery": [
     "brian-boru/gallery-1.jpg"

@@ -13,8 +13,20 @@
   "playTimeMax": 45,
   "minAge": 11,
   "year": 2024,
+  "complexity": 2.59,
   "categories": [
-    "Научная фантастика"
+    "Научная фантастика",
+    "Number",
+    "Science Fiction",
+    "Word Game"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Induction",
+    "Pattern Recognition",
+    "Spelling",
+    "Team-Based Game"
   ],
   "ratings": [
     {
@@ -23,18 +35,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/a_message_from_the_stars/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.27,
+      "scale": 10,
+      "votes": 1343,
+      "url": "https://boardgamegeek.com/boardgame/399987"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/a_message_from_the_stars"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/399987"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183924.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:31:05.656Z",
   "cover": "a-message-from-the-stars/cover.jpg",
   "gallery": []
 }

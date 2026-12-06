@@ -1,19 +1,27 @@
 {
   "slug": "9-lives",
   "title": "9 Lives",
-  "originalTitle": null,
+  "originalTitle": "9 Lives",
   "description": "Игра Тайки Синдзавы с кошачьей тематикой для трёх или четырёх участников. Подробные характеристики и описание механики на странице источника не указаны.",
   "authors": [
-    "Taiki Shinzawa (新澤 大樹)"
+    "Taiki Shinzawa (新澤 大樹)",
+    "新澤 大樹 (Taiki Shinzawa)"
   ],
   "minPlayers": 3,
   "maxPlayers": 4,
-  "playTime": null,
-  "playTimeMax": null,
-  "minAge": null,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 10,
   "year": 2022,
+  "complexity": 1.52,
   "categories": [
-    "Животные"
+    "Животные",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Predictive Bid",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -22,18 +30,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/9_lives_2/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.05,
+      "scale": 10,
+      "votes": 1197,
+      "url": "https://boardgamegeek.com/boardgame/189190"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/9_lives_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/189190"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_175340.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:29:26.968Z",
   "cover": "9-lives/cover.jpg",
   "gallery": []
 }

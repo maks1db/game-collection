@@ -14,9 +14,18 @@
   "playTimeMax": 35,
   "minAge": 7,
   "year": 2017,
+  "complexity": 1.95,
   "categories": [
     "Строительство",
-    "Средневековые"
+    "Средневековые",
+    "City Building",
+    "Medieval",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Pattern Building",
+    "Tile Placement"
   ],
   "ratings": [
     {
@@ -28,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 8.05,
       "scale": 10,
-      "votes": null,
+      "votes": 5426,
       "url": "https://boardgamegeek.com/boardgame/230914"
     },
     {
@@ -45,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/carcassonne_big_box_6"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/230914"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183329.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:21:00.715Z",
   "cover": "carcassonne-big-box-6/cover.jpg",
   "gallery": [
     "carcassonne-big-box-6/gallery-1.jpg"

@@ -37,7 +37,9 @@
     "playTimeMax": { "type": ["integer", "null"], "minimum": 1 },
     "minAge": { "type": ["integer", "null"], "minimum": 0 },
     "year": { "type": ["integer", "null"], "minimum": 1900 },
+    "complexity": { "type": ["number", "null"], "minimum": 0, "maximum": 5 },
     "categories": { "type": "array", "items": { "type": "string" } },
+    "mechanics": { "type": "array", "items": { "type": "string" } },
     "ratings": {
       "type": "array",
       "items": {
@@ -66,7 +68,8 @@
       }
     },
     "confidence": { "enum": ["high", "medium", "low"] },
-    "importedFrom": { "type": "array", "items": { "type": "string" } }
+    "importedFrom": { "type": "array", "items": { "type": "string" } },
+    "bggEnrichedAt": { "type": ["string", "null"], "format": "date-time" }
   },
   "examples": [
     {

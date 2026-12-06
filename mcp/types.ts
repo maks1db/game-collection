@@ -16,6 +16,7 @@ export interface GameSourceInput {
 export interface SourceGame {
   title: string
   originalTitle: string | null
+  alternateTitles?: string[]
   description: string
   authors: string[]
   minPlayers: number | null
@@ -24,7 +25,9 @@ export interface SourceGame {
   playTimeMax: number | null
   minAge: number | null
   year: number | null
+  complexity: number | null
   categories: string[]
+  mechanics: string[]
   ratings: GameRatingInput[]
   sources: GameSourceInput[]
   coverUrl: string | null
@@ -37,6 +40,7 @@ export interface CatalogGame extends Omit<SourceGame, 'coverUrl' | 'galleryUrls'
   gallery: string[]
   confidence: 'high' | 'medium' | 'low'
   importedFrom: string[]
+  bggEnrichedAt: string | null
 }
 
 export interface SearchResult {

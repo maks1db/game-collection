@@ -45,6 +45,14 @@ export async function searchNastolio(query: string): Promise<SearchResult[]> {
   return [...results.values()].slice(0, 10)
 }
 
+export async function getNastolioBggUrl(url: string): Promise<string | null> {
+  const $ = cheerio.load(await fetchHtml(url, 'nastolio'))
+  const href =
+    $('.games-one-scores__other._bgg').first().closest('a').attr('href') ??
+    $('a[href*="boardgamegeek.com"]').first().attr('href')
+  return absoluteUrl(href, url)
+}
+
 export async function getNastolioGame(url: string): Promise<SourceGame> {
   const $ = cheerio.load(await fetchHtml(url, 'nastolio'))
   const heading = $('h1.games-one-info__title').first().text().replace(/\s+/g, ' ').trim()
@@ -106,10 +114,12 @@ export async function getNastolioGame(url: string): Promise<SourceGame> {
     playTimeMax: playTime.max,
     minAge: integer(field($, 'Возраст игроков')),
     year: integer(heading.match(/\((\d{4})\)/)?.[1] ?? ''),
+    complexity: null,
     categories: field($, 'Категории')
       .split(',')
       .map((name) => name.trim())
       .filter(Boolean),
+    mechanics: [],
     ratings,
     sources: [{ site: 'Nastolio', url }],
     coverUrl,

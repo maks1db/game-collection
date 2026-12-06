@@ -41,6 +41,7 @@ export function CollectionPage() {
           game.description,
           ...game.authors,
           ...game.categories,
+          ...(game.mechanics ?? []),
         ].some((value) => value?.toLocaleLowerCase('ru').includes(normalizedQuery)),
       )
       .sort((a, b) => {
@@ -104,7 +105,7 @@ export function CollectionPage() {
                 name="query"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Название, автор или категория…"
+                placeholder="Название, автор, категория или механика…"
                 aria-label="Поиск по коллекции"
               />
             </label>

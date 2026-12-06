@@ -11,11 +11,19 @@
   "maxPlayers": 4,
   "playTime": 90,
   "playTimeMax": 120,
-  "minAge": 12,
+  "minAge": 14,
   "year": 2022,
+  "complexity": 3.21,
   "categories": [
     "Научная фантастика",
-    "Космос"
+    "Космос",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Tech Trees / Tech Tracks",
+    "Worker Placement",
+    "Worker Placement, Different Worker Types"
   ],
   "ratings": [
     {
@@ -27,9 +35,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.7,
+      "value": 7.6,
       "scale": 10,
-      "votes": null,
+      "votes": 1001,
       "url": "https://boardgamegeek.com/boardgame/349948"
     },
     {
@@ -44,12 +52,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/ceres"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/349948"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:42:23.537Z",
   "cover": "ceres/cover.jpg",
   "gallery": []
 }

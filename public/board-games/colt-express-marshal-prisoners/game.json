@@ -12,8 +12,20 @@
   "playTimeMax": 40,
   "minAge": 10,
   "year": 2016,
+  "complexity": 2.52,
   "categories": [
-    "Дикий запад"
+    "Дикий запад",
+    "American West",
+    "Expansion for Base-game",
+    "Fighting",
+    "Trains"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Hand Management",
+    "Memory",
+    "Simultaneous Action Selection",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -25,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 7.55,
       "scale": 10,
-      "votes": null,
+      "votes": 1380,
       "url": "https://boardgamegeek.com/boardgame/191865"
     },
     {
@@ -42,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/colt_express_marshal_prisoners"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/191865"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183347.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:44:39.162Z",
   "cover": "colt-express-marshal-prisoners/cover.jpg",
   "gallery": [
     "colt-express-marshal-prisoners/gallery-1.jpg"

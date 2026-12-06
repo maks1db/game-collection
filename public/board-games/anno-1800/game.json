@@ -1,20 +1,33 @@
 {
   "slug": "anno-1800",
   "title": "Anno 1800",
-  "originalTitle": null,
+  "originalTitle": "Anno 1800: The Board Game",
   "description": "Экономическая стратегия по мотивам компьютерной игры Ubisoft. Игроки развивают острова, выстраивают производственные цепочки, торгуют и удовлетворяют растущие потребности разных слоёв населения.",
   "authors": [
     "Martin Wallace"
   ],
-  "minPlayers": 1,
+  "minPlayers": 2,
   "maxPlayers": 4,
   "playTime": 120,
   "playTimeMax": 120,
   "minAge": 12,
   "year": 2020,
+  "complexity": 3.13,
   "categories": [
     "Ренессанс",
-    "Компьютерная игра"
+    "Компьютерная игра",
+    "Card Game",
+    "City Building",
+    "Economic",
+    "Industry / Manufacturing",
+    "Napoleonic"
+  ],
+  "mechanics": [
+    "Contracts",
+    "End Game Bonuses",
+    "Hand Management",
+    "Hidden Victory Points",
+    "Income"
   ],
   "ratings": [
     {
@@ -26,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.7,
+      "value": 7.69,
       "scale": 10,
-      "votes": null,
+      "votes": 9308,
       "url": "https://boardgamegeek.com/boardgame/311193"
     },
     {
@@ -43,6 +56,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/anno_1800"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/311193"
     }
   ],
   "confidence": "high",
@@ -50,6 +67,7 @@
     "raw-images/IMG_20261206_183310.jpg",
     "raw-images/IMG_20261206_183950.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:16:21.832Z",
   "cover": "anno-1800/cover.jpg",
   "gallery": [
     "anno-1800/gallery-1.jpg"

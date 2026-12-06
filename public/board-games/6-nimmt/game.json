@@ -17,8 +17,19 @@
   "playTimeMax": 45,
   "minAge": 8,
   "year": 1994,
+  "complexity": 1.19,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game",
+    "Number",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Ordering",
+    "Push Your Luck",
+    "Score-and-Reset Game",
+    "Simultaneous Action Selection"
   ],
   "ratings": [
     {
@@ -30,9 +41,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7,
+      "value": 6.99,
       "scale": 10,
-      "votes": null,
+      "votes": 33438,
       "url": "https://boardgamegeek.com/boardgame/432"
     },
     {
@@ -47,12 +58,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/6_nimmt"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/432"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183357.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:13:49.678Z",
   "cover": "6-nimmt/cover.jpg",
   "gallery": [
     "6-nimmt/gallery-1.jpg"

@@ -5,7 +5,9 @@
   "description": "Игроки развивают популяции существ, наделяя их свойствами для добычи ограниченной пищи и защиты от хищников. Выживание и размножение видов определяют победителя.",
   "authors": [
     "Дмитрий Кнорре",
-    "Сергей Мачин"
+    "Сергей Мачин",
+    "Dmitry Knorre",
+    "Sergey Machin"
   ],
   "minPlayers": 2,
   "maxPlayers": 4,
@@ -13,10 +15,19 @@
   "playTimeMax": 60,
   "minAge": 12,
   "year": 2010,
+  "complexity": 2.06,
   "categories": [
     "Животные",
     "Карточная",
-    "Кубики"
+    "Кубики",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Hand Management",
+    "Melding and Splaying",
+    "Take That"
   ],
   "ratings": [
     {
@@ -28,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6.2,
+      "value": 6.24,
       "scale": 10,
-      "votes": null,
+      "votes": 2594,
       "url": "https://boardgamegeek.com/boardgame/71021"
     },
     {
@@ -45,6 +56,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/evolution_the_origin_of_species"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/71021"
     }
   ],
   "confidence": "high",
@@ -52,6 +67,7 @@
     "raw-images/IMG_20261206_141624.jpg",
     "raw-images/IMG_20261206_183324.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:48:02.749Z",
   "cover": "evolution-the-origin-of-species/cover.jpg",
   "gallery": [
     "evolution-the-origin-of-species/gallery-1.jpg"

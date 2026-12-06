@@ -8,14 +8,23 @@
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
-  "playTime": 45,
+  "playTime": 60,
   "playTimeMax": 90,
   "minAge": 14,
   "year": 2023,
+  "complexity": 3.59,
   "categories": [
     "Индустриальные",
     "Миниатюры",
-    "Научная фантастика"
+    "Научная фантастика",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Area Movement",
+    "Cooperative Game",
+    "Hidden Movement",
+    "Modular Board"
   ],
   "ratings": [
     {
@@ -27,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.9,
+      "value": 7.66,
       "scale": 10,
-      "votes": null,
+      "votes": 1447,
       "url": "https://boardgamegeek.com/boardgame/263895"
     }
   ],
@@ -37,12 +46,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_city_of_the_great_machine"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/263895"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172040.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:42:46.330Z",
   "cover": "city-of-the-great-machine/cover.jpg",
   "gallery": []
 }

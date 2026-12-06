@@ -9,6 +9,7 @@ import {
   saveGameSchema,
   validateCatalog,
 } from './tools/catalog.js'
+import { enrichBggGame, enrichBggGameSchema } from './tools/enrichment.js'
 import {
   listImagesSchema,
   listRawImages,
@@ -64,6 +65,16 @@ server.registerTool(
     inputSchema: getSourceGameSchema,
   },
   async (args) => getSourceGame(args),
+)
+
+server.registerTool(
+  'enrich_bgg_game',
+  {
+    description:
+      'Последовательно дополняет одну игру из BGG: механики, описание, рейтинг, время, возраст и сложность. При необходимости берёт ссылку BGG из Nastolio, ждёт ручной Cloudflare, не скачивает изображения и ставит bggEnrichedAt',
+    inputSchema: enrichBggGameSchema,
+  },
+  async (args) => enrichBggGame(args),
 )
 
 server.registerTool(

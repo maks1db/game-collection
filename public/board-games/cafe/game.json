@@ -13,9 +13,21 @@
   "playTimeMax": 45,
   "minAge": 8,
   "year": 2020,
+  "complexity": 2.06,
   "categories": [
     "Фермерские",
-    "Индустриальные"
+    "Индустриальные",
+    "Card Game",
+    "Economic",
+    "Farming",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Contracts",
+    "Grid Coverage",
+    "Highest-Lowest Scoring",
+    "Layering"
   ],
   "ratings": [
     {
@@ -27,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.3,
+      "value": 7.14,
       "scale": 10,
-      "votes": null,
+      "votes": 4557,
       "url": "https://boardgamegeek.com/boardgame/284936"
     },
     {
@@ -44,10 +56,15 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/cafe"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/284936"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T19:20:38.199Z",
   "cover": "cafe/cover.jpg",
   "gallery": [
     "cafe/gallery-1.jpg",

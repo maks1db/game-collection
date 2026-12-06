@@ -14,11 +14,24 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2015,
+  "complexity": 2.23,
   "categories": [
     "Древность",
     "Карточная",
     "Строительство",
-    "Цивилизации"
+    "Цивилизации",
+    "Ancient",
+    "Card Game",
+    "City Building",
+    "Civilization",
+    "Economic"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Income",
+    "Melding and Splaying",
+    "Modular Board",
+    "Multi-Use Cards"
   ],
   "ratings": [
     {
@@ -30,9 +43,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.1,
+      "value": 8.07,
       "scale": 10,
-      "votes": null,
+      "votes": 111699,
       "url": "https://boardgamegeek.com/boardgame/173346"
     },
     {
@@ -47,12 +60,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/7_wonders_duel"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/173346"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172053.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:14:34.795Z",
   "cover": "7-wonders-duel/cover.jpg",
   "gallery": []
 }

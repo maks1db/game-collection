@@ -4,7 +4,8 @@
   "originalTitle": "7 Wonders: Architects",
   "description": "Самостоятельная игра серии «7 чудес»: собирайте ресурсы, развивайте науку и военную мощь и первым завершите строительство своего чуда света.",
   "authors": [
-    "Антуан Боза"
+    "Антуан Боза",
+    "Antoine Bauza"
   ],
   "minPlayers": 2,
   "maxPlayers": 7,
@@ -12,10 +13,18 @@
   "playTimeMax": 25,
   "minAge": 8,
   "year": 2021,
+  "complexity": 1.38,
   "categories": [
     "со специальными колодами",
     "древний мир",
-    "строительство"
+    "строительство",
+    "Ancient"
+  ],
+  "mechanics": [
+    "Neighbor Scope",
+    "Open Drafting",
+    "Set Collection",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -27,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.04,
+      "value": 7.03,
       "scale": 10,
-      "votes": 12442,
+      "votes": 14530,
       "url": "https://boardgamegeek.com/boardgame/346703"
     }
   ],
@@ -37,12 +46,17 @@
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/7-wonders-architects/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/346703"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172053.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:14:12.246Z",
   "cover": "7-wonders-architects/cover.jpg",
   "gallery": []
 }

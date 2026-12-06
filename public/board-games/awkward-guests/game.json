@@ -8,18 +8,28 @@
     "Samuel Gonzalo García",
     "Laura Medina Solera"
   ],
-  "minPlayers": 2,
+  "minPlayers": 1,
   "maxPlayers": 8,
   "playTime": 45,
   "playTimeMax": 75,
   "minAge": 12,
   "year": 2016,
+  "complexity": 2.32,
   "categories": [
     "Карточная",
     "Дедукция",
     "Юмор",
     "Поп-культура",
-    "Детектив"
+    "Детектив",
+    "Card Game",
+    "Deduction",
+    "Movies / TV / Radio theme",
+    "Murder / Mystery"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Hand Management",
+    "Trading"
   ],
   "ratings": [
     {
@@ -31,9 +41,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.6,
+      "value": 7.51,
       "scale": 10,
-      "votes": null,
+      "votes": 9989,
       "url": "https://boardgamegeek.com/boardgame/188866"
     },
     {
@@ -48,12 +58,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/awkward_guests"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/188866"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183905.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:18:44.370Z",
   "cover": "awkward-guests/cover.jpg",
   "gallery": [
     "awkward-guests/gallery-1.jpg",

@@ -14,9 +14,19 @@
   "playTimeMax": 45,
   "minAge": 10,
   "year": 2019,
+  "complexity": 1.89,
   "categories": [
     "Фэнтези",
-    "Строительство"
+    "Строительство",
+    "Fantasy",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Enclosure",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Paper-and-Pencil"
   ],
   "ratings": [
     {
@@ -28,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.6,
+      "value": 7.54,
       "scale": 10,
-      "votes": null,
+      "votes": 37461,
       "url": "https://boardgamegeek.com/boardgame/263918"
     },
     {
@@ -45,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/cartographers_a_roll_player_tale"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/263918"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:21:23.287Z",
   "cover": "cartographers/cover.jpg",
   "gallery": [
     "cartographers/gallery-1.jpg",

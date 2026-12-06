@@ -11,12 +11,24 @@
   "maxPlayers": 4,
   "playTime": 40,
   "playTimeMax": 60,
-  "minAge": 10,
+  "minAge": 12,
   "year": 2017,
+  "complexity": 2.3,
   "categories": [
     "Животные",
     "Средневековые",
-    "Строительство"
+    "Строительство",
+    "Animals",
+    "Medieval",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Hand Management",
+    "Simultaneous Action Selection",
+    "Square Grid"
   ],
   "ratings": [
     {
@@ -30,7 +42,7 @@
       "source": "BoardGameGeek",
       "value": 7.4,
       "scale": 10,
-      "votes": null,
+      "votes": 15295,
       "url": "https://boardgamegeek.com/boardgame/184921"
     },
     {
@@ -45,12 +57,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/bunny_kingdom"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/184921"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172037.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:20:15.663Z",
   "cover": "bunny-kingdom/cover.jpg",
   "gallery": []
 }

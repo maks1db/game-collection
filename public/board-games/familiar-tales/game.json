@@ -17,9 +17,21 @@
   "playTimeMax": 120,
   "minAge": 8,
   "year": 2022,
+  "complexity": 2.51,
   "categories": [
     "Приключения",
-    "Карточная"
+    "Карточная",
+    "Adventure",
+    "Animals",
+    "Card Game",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Campaign / Battle Card Driven",
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Movement Points"
   ],
   "ratings": [
     {
@@ -31,9 +43,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.9,
+      "value": 7.65,
       "scale": 10,
-      "votes": null,
+      "votes": 1189,
       "url": "https://boardgamegeek.com/boardgame/350948"
     },
     {
@@ -48,12 +60,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/familiar_tales"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/350948"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172040.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T19:48:25.261Z",
   "cover": "familiar-tales/cover.jpg",
   "gallery": []
 }
