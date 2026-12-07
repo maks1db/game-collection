@@ -924,11 +924,160 @@ code {
   gap: 10px;
   overflow-x: auto;
 }
-.game-gallery img {
+.game-gallery > button {
+  position: relative;
+  flex: 0 0 auto;
   width: 140px;
   height: 105px;
+  padding: 0;
+  overflow: hidden;
+  border: 0;
   border-radius: 9px;
+  background: #edf0e9;
+  cursor: zoom-in;
+}
+.game-gallery > button > img {
+  width: 100%;
+  height: 100%;
   object-fit: cover;
+  transition: transform 180ms ease;
+}
+.game-gallery > button > span {
+  position: absolute;
+  right: 7px;
+  bottom: 7px;
+  display: grid;
+  place-items: center;
+  width: 29px;
+  height: 29px;
+  color: #fff;
+  border-radius: 7px;
+  background: rgba(28, 46, 35, 0.78);
+  opacity: 0;
+  transition: opacity 160ms ease;
+}
+.game-gallery > button:hover > img {
+  transform: scale(1.035);
+}
+.game-gallery > button:hover > span,
+.game-gallery > button:focus-visible > span {
+  opacity: 1;
+}
+.gallery-viewer {
+  position: fixed;
+  inset: 0;
+  z-index: 200;
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr) auto;
+  gap: 14px;
+  padding: 20px 24px;
+  color: #fff;
+  background: rgba(15, 24, 18, 0.96);
+  backdrop-filter: blur(14px);
+  animation: fade-in 160ms ease;
+}
+.gallery-viewer__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+.gallery-viewer__header h2 {
+  font-size: 17px;
+  font-weight: 700;
+}
+.gallery-viewer__header p {
+  margin-top: 4px;
+  color: #aeb9b0;
+  font-size: 10px;
+}
+.gallery-viewer__close,
+.gallery-viewer__arrow {
+  display: grid;
+  flex: 0 0 auto;
+  place-items: center;
+  width: 43px;
+  height: 43px;
+  padding: 0;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+}
+.gallery-viewer__close:hover,
+.gallery-viewer__arrow:hover {
+  background: rgba(255, 255, 255, 0.17);
+}
+.gallery-viewer__stage {
+  position: relative;
+  display: flex;
+  min-height: 0;
+  align-items: center;
+  justify-content: center;
+}
+.gallery-viewer__stage > img {
+  width: auto;
+  height: auto;
+  max-width: calc(100% - 140px);
+  max-height: 100%;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.35);
+  animation: gallery-image-in 180ms ease;
+}
+.gallery-viewer__arrow {
+  position: absolute;
+  top: 50%;
+  z-index: 1;
+  transform: translateY(-50%);
+}
+.gallery-viewer__arrow:active {
+  transform: translateY(-50%);
+}
+.gallery-viewer__arrow--previous {
+  left: 8px;
+}
+.gallery-viewer__arrow--next {
+  right: 8px;
+}
+.gallery-viewer__thumbnails {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  padding: 3px 55px 4px;
+  overflow-x: auto;
+  overscroll-behavior: contain;
+}
+.gallery-viewer__thumbnails > button {
+  flex: 0 0 auto;
+  width: 70px;
+  height: 53px;
+  padding: 2px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  background: transparent;
+  opacity: 0.55;
+  cursor: pointer;
+}
+.gallery-viewer__thumbnails > button:hover,
+.gallery-viewer__thumbnails > button.is-active {
+  opacity: 1;
+}
+.gallery-viewer__thumbnails > button.is-active {
+  border-color: #b6cc78;
+}
+.gallery-viewer__thumbnails img {
+  width: 100%;
+  height: 100%;
+  border-radius: 4px;
+  object-fit: cover;
+}
+@keyframes gallery-image-in {
+  from {
+    opacity: 0.4;
+    transform: scale(0.99);
+  }
 }
 .game-details__sources {
   justify-content: space-between;
@@ -1601,6 +1750,38 @@ code {
   }
   .game-gallery {
     padding: 0 19px 19px;
+  }
+  .game-gallery > button > span {
+    opacity: 1;
+  }
+  .gallery-viewer {
+    gap: 10px;
+    padding: 12px;
+  }
+  .gallery-viewer__header h2 {
+    font-size: 15px;
+  }
+  .gallery-viewer__stage > img {
+    max-width: 100%;
+  }
+  .gallery-viewer__arrow {
+    width: 39px;
+    height: 39px;
+    background: rgba(15, 24, 18, 0.68);
+  }
+  .gallery-viewer__arrow--previous {
+    left: 6px;
+  }
+  .gallery-viewer__arrow--next {
+    right: 6px;
+  }
+  .gallery-viewer__thumbnails {
+    justify-content: flex-start;
+    padding: 2px 0 3px;
+  }
+  .gallery-viewer__thumbnails > button {
+    width: 59px;
+    height: 45px;
   }
 }
 
