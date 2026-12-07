@@ -14,11 +14,23 @@
   "playTimeMax": 240,
   "minAge": 15,
   "year": 2023,
+  "complexity": 4.63,
   "categories": [
     "Цивилизации",
     "Экономика",
     "Научная фантастика",
-    "Космос"
+    "Космос",
+    "Civilization",
+    "Economic",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Command Cards",
+    "Cooperative Game",
+    "Events",
+    "Grid Movement",
+    "Hand Management"
   ],
   "ratings": [
     {
@@ -30,9 +42,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.6,
+      "value": 8.5,
       "scale": 10,
-      "votes": null,
+      "votes": 7689,
       "url": "https://boardgamegeek.com/boardgame/337627"
     },
     {
@@ -47,12 +59,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/voidfall"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/337627"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:36:01.864Z",
   "cover": "voidfall/cover.jpg",
   "gallery": [
     "voidfall/gallery-1.jpg"

@@ -14,12 +14,26 @@
   "playTimeMax": 90,
   "minAge": 13,
   "year": 2012,
+  "complexity": 3.66,
   "categories": [
     "Древность",
     "Цивилизации",
     "Экономика",
     "Фермерские",
-    "Мифология"
+    "Мифология",
+    "Ancient",
+    "Civilization",
+    "Economic",
+    "Farming",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Bias",
+    "End Game Bonuses",
+    "Once-Per-Game Abilities",
+    "Track Movement",
+    "Turn Order: Claim Action",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -31,9 +45,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.9,
+      "value": 7.84,
       "scale": 10,
-      "votes": null,
+      "votes": 43143,
       "url": "https://boardgamegeek.com/boardgame/126163"
     },
     {
@@ -48,6 +62,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/tzolkin_the_mayan_calendar"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/126163"
     }
   ],
   "confidence": "high",
@@ -55,6 +73,7 @@
     "raw-images/IMG_20261206_172048.jpg",
     "raw-images/IMG_20261206_172058.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:34:08.272Z",
   "cover": "tzolkin-the-mayan-calendar/cover.jpg",
   "gallery": []
 }

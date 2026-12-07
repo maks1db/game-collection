@@ -14,10 +14,21 @@
   "playTimeMax": 60,
   "minAge": 14,
   "year": 2019,
+  "complexity": 2.06,
   "categories": [
     "Абстрактные",
     "Строительство",
-    "Животные"
+    "Животные",
+    "Animals",
+    "City Building",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Follow",
+    "Grid Coverage",
+    "Pattern Building",
+    "Player Elimination"
   ],
   "ratings": [
     {
@@ -29,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.2,
+      "value": 7.17,
       "scale": 10,
-      "votes": null,
+      "votes": 22998,
       "url": "https://boardgamegeek.com/boardgame/265736"
     },
     {
@@ -46,12 +57,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/tiny_towns"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/265736"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172037.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:30:19.969Z",
   "cover": "tiny-towns/cover.jpg",
   "gallery": []
 }

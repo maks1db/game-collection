@@ -21,11 +21,21 @@
   "maxPlayers": 4,
   "playTime": 40,
   "playTimeMax": 160,
-  "minAge": 13,
+  "minAge": 14,
   "year": 2024,
+  "complexity": 3.85,
   "categories": [
     "Научная фантастика",
-    "Космос"
+    "Космос",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "End Game Bonuses",
+    "Income",
+    "Multi-Use Cards",
+    "Resource to Move"
   ],
   "ratings": [
     {
@@ -41,18 +51,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2356387"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.41,
+      "scale": 10,
+      "votes": 23551,
+      "url": "https://boardgamegeek.com/boardgame/418059"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/seti_search_for_extraterrestrial_intelligence"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/418059"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172106.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:56:39.753Z",
   "cover": "seti/cover.jpg",
   "gallery": []
 }

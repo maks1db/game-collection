@@ -4,17 +4,29 @@
   "originalTitle": "Nekojima",
   "description": "Игра на ловкость об электрификации острова, населённого кошками. Участники устанавливают деревянные столбы и натягивают провода, соблюдая ограничения и стараясь не обрушить конструкцию.",
   "authors": [
-    "Gilles Warmoes"
+    "Gilles Warmoes",
+    "David Carmona",
+    "Karen Nguyen"
   ],
   "minPlayers": 1,
   "maxPlayers": 5,
   "playTime": 15,
   "playTimeMax": 30,
-  "minAge": 5,
+  "minAge": 7,
   "year": 2022,
+  "complexity": 1.1,
   "categories": [
     "Ловкость",
-    "Вечеринка"
+    "Вечеринка",
+    "Action / Dexterity",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Cooperative Game",
+    "Dice Rolling",
+    "Single Loser Game",
+    "Solo / Solitaire Game",
+    "Stacking and Balancing"
   ],
   "ratings": [
     {
@@ -26,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.6,
+      "value": 7.11,
       "scale": 10,
-      "votes": null,
+      "votes": 2442,
       "url": "https://boardgamegeek.com/boardgame/359029"
     },
     {
@@ -43,6 +55,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/nekojima"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/359029"
     }
   ],
   "confidence": "high",
@@ -55,6 +71,7 @@
     "raw-images/IMG_20261206_172109.jpg",
     "raw-images/IMG_20261206_172112.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:19:05.731Z",
   "cover": "nekojima/cover.jpg",
   "gallery": [
     "nekojima/gallery-1.jpg"

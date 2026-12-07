@@ -11,14 +11,29 @@
   "minPlayers": 3,
   "maxPlayers": 5,
   "playTime": 30,
-  "playTimeMax": 60,
+  "playTimeMax": 30,
   "minAge": 12,
   "year": 2022,
+  "complexity": 2,
   "categories": [
     "Карточная",
-    "Животные"
+    "Животные",
+    "Animals",
+    "Card Game",
+    "Humor"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.11,
+      "scale": 10,
+      "votes": 80,
+      "url": "https://boardgamegeek.com/boardgame/361483"
+    }
+  ],
   "sources": [
     {
       "site": "New Mill Industries",
@@ -26,13 +41,14 @@
     },
     {
       "site": "BoardGameGeek",
-      "url": "https://boardgamegeek.com/boardgame/361483/worst-in-show"
+      "url": "https://boardgamegeek.com/boardgame/361483"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175343.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:39:58.208Z",
   "cover": "worst-in-show/cover.jpg",
   "gallery": []
 }

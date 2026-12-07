@@ -15,7 +15,8 @@
     "Mateusz Lenart",
     "Maciej Mutwil",
     "Zhao Run Quan",
-    "Michał J. Zieliński"
+    "Michał J. Zieliński",
+    "Joanna Kijanka"
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
@@ -23,11 +24,24 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2012,
+  "complexity": 3.83,
   "categories": [
     "Приключения",
     "Исследование",
     "Сражения",
-    "Поп-культура"
+    "Поп-культура",
+    "Adventure",
+    "Exploration",
+    "Fighting",
+    "Novel-based",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Area Movement",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Die Icon Resolution"
   ],
   "ratings": [
     {
@@ -39,9 +53,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.8,
+      "value": 7.72,
       "scale": 10,
-      "votes": null,
+      "votes": 47391,
       "url": "https://boardgamegeek.com/boardgame/121921"
     },
     {
@@ -56,6 +70,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/robinson_crusoe_adventures_on_the_cursed_island"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/121921"
     }
   ],
   "confidence": "high",
@@ -63,6 +81,7 @@
     "raw-images/IMG_20261206_172051.jpg",
     "raw-images/IMG_20261206_172101.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:32:24.171Z",
   "cover": "robinson-crusoe/cover.jpg",
   "gallery": []
 }

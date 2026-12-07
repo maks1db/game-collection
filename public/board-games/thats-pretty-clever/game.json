@@ -13,8 +13,18 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2018,
+  "complexity": 1.85,
   "categories": [
-    "Кубики"
+    "Кубики",
+    "Dice",
+    "Number"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Highest-Lowest Scoring",
+    "Paper-and-Pencil",
+    "Re-rolling and Locking",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -26,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.6,
+      "value": 7.55,
       "scale": 10,
-      "votes": null,
+      "votes": 28736,
       "url": "https://boardgamegeek.com/boardgame/244522"
     },
     {
@@ -43,12 +53,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/thats_pretty_clever"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/244522"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T21:02:25.082Z",
   "cover": "thats-pretty-clever/cover.jpg",
   "gallery": [
     "thats-pretty-clever/gallery-1.jpg",

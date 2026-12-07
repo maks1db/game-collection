@@ -14,10 +14,21 @@
   "playTimeMax": 90,
   "minAge": 12,
   "year": 2011,
+  "complexity": 2.97,
   "categories": [
     "Кубики",
     "Средневековые",
-    "Строительство"
+    "Строительство",
+    "Animals",
+    "Medieval",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Delayed Purchase",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Hexagon Grid"
   ],
   "ratings": [
     {
@@ -29,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.1,
+      "value": 8.16,
       "scale": 10,
-      "votes": null,
+      "votes": 71197,
       "url": "https://boardgamegeek.com/boardgame/84876"
     },
     {
@@ -46,12 +57,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_castles_of_burgundy"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/84876"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:25:50.778Z",
   "cover": "the-castles-of-burgundy/cover.jpg",
   "gallery": [
     "the-castles-of-burgundy/gallery-1.jpg"

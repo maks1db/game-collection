@@ -12,13 +12,20 @@
   "maxPlayers": 6,
   "playTime": 45,
   "playTimeMax": 60,
-  "minAge": 12,
+  "minAge": 8,
   "year": 2014,
+  "complexity": 2.05,
   "categories": [
     "Карточная",
     "Фэнтези",
     "Юмор",
-    "Сражения"
+    "Сражения",
+    "Card Game",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Semi-Cooperative Game"
   ],
   "ratings": [
     {
@@ -30,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6,
+      "value": 6.06,
       "scale": 10,
-      "votes": null,
+      "votes": 900,
       "url": "https://boardgamegeek.com/boardgame/156786"
     },
     {
@@ -47,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/munchkin_panic"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/156786"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183354.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:18:43.001Z",
   "cover": "munchkin-panic/cover.jpg",
   "gallery": [
     "munchkin-panic/gallery-1.jpg"

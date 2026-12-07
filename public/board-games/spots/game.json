@@ -14,8 +14,18 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2022,
+  "complexity": 1.28,
   "categories": [
-    "Кубики"
+    "Кубики",
+    "Animals",
+    "Dice"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Contracts",
+    "Dice Rolling",
+    "Increase Value of Unchosen Resources",
+    "Push Your Luck"
   ],
   "ratings": [
     {
@@ -27,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.2,
+      "value": 7.12,
       "scale": 10,
-      "votes": null,
+      "votes": 8521,
       "url": "https://boardgamegeek.com/boardgame/372559"
     },
     {
@@ -44,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/spots_4"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/372559"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183402.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:59:21.068Z",
   "cover": "spots/cover.jpg",
   "gallery": [
     "spots/gallery-1.jpg"

@@ -6,18 +6,27 @@
   "authors": [
     "Biboun",
     "Clémentine Beauvais",
-    "David A. Neale"
+    "David A. Neale",
+    "Dave Neale"
   ],
-  "minPlayers": 2,
+  "minPlayers": 1,
   "maxPlayers": 4,
-  "playTime": 30,
-  "playTimeMax": 90,
+  "playTime": 45,
+  "playTimeMax": 45,
   "minAge": 10,
   "year": 2022,
+  "complexity": 1.81,
   "categories": [
     "Приключения",
     "Животные",
-    "Дедукция"
+    "Дедукция",
+    "Adventure",
+    "Animals",
+    "Deduction"
+  ],
+  "mechanics": [
+    "Cooperative Game",
+    "Deduction"
   ],
   "ratings": [
     {
@@ -29,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.8,
+      "value": 7.49,
       "scale": 10,
-      "votes": null,
+      "votes": 947,
       "url": "https://boardgamegeek.com/boardgame/359124"
     },
     {
@@ -46,6 +55,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_animals_of_baker_street"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/359124"
     }
   ],
   "confidence": "high",
@@ -54,6 +67,7 @@
     "raw-images/IMG_20261206_172033.jpg",
     "raw-images/IMG_20261206_172112.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:25:28.345Z",
   "cover": "the-animals-of-baker-street/cover.jpg",
   "gallery": []
 }

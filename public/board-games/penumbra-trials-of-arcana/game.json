@@ -13,11 +13,21 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2024,
+  "complexity": 3.93,
   "categories": [
     "Приключения",
     "Карточная",
     "Кубики",
-    "Фэнтези"
+    "Фэнтези",
+    "Adventure",
+    "Card Game",
+    "Dice",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Set Collection",
+    "Worker Placement with Dice Workers"
   ],
   "ratings": [
     {
@@ -33,18 +43,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2364037"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.99,
+      "scale": 10,
+      "votes": 96,
+      "url": "https://boardgamegeek.com/boardgame/420027"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/penumbra_trials_of_arcana"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/420027"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172101.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:26:41.840Z",
   "cover": "penumbra-trials-of-arcana/cover.jpg",
   "gallery": []
 }

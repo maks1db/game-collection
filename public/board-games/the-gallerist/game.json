@@ -11,10 +11,19 @@
   "maxPlayers": 4,
   "playTime": 60,
   "playTimeMax": 150,
-  "minAge": 14,
+  "minAge": 13,
   "year": 2015,
+  "complexity": 4.21,
   "categories": [
-    "Экономика"
+    "Экономика",
+    "Economic"
+  ],
+  "mechanics": [
+    "Commodity Speculation",
+    "Contracts",
+    "Investment",
+    "Open Drafting",
+    "Point to Point Movement"
   ],
   "ratings": [
     {
@@ -28,7 +37,7 @@
       "source": "BoardGameGeek",
       "value": 8,
       "scale": 10,
-      "votes": null,
+      "votes": 16883,
       "url": "https://boardgamegeek.com/boardgame/125153"
     },
     {
@@ -43,12 +52,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_gallerist"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/125153"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:27:43.127Z",
   "cover": "the-gallerist/cover.jpg",
   "gallery": []
 }

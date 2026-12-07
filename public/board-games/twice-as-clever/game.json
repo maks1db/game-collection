@@ -13,8 +13,18 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2019,
+  "complexity": 2.27,
   "categories": [
-    "Кубики"
+    "Кубики",
+    "Dice",
+    "Number"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Highest-Lowest Scoring",
+    "Paper-and-Pencil",
+    "Re-rolling and Locking",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -26,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.41,
       "scale": 10,
-      "votes": null,
+      "votes": 10493,
       "url": "https://boardgamegeek.com/boardgame/269210"
     },
     {
@@ -43,12 +53,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/twice_as_clever"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/269210"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:33:45.742Z",
   "cover": "twice-as-clever/cover.jpg",
   "gallery": []
 }

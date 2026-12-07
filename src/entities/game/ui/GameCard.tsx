@@ -32,7 +32,7 @@ export function GameCard({ game, onSelect }: GameCardProps) {
           )}
         </button>
         {rating !== null && (
-          <span className="game-card__rating" title="Наивысший рейтинг среди указанных источников">
+          <span className="game-card__rating" title="Рейтинг BoardGameGeek или наивысший из доступных источников">
             <Star size={14} fill="currentColor" /> {rating.toFixed(1)}
           </span>
         )}

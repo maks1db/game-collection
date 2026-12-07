@@ -13,10 +13,22 @@
   "playTimeMax": 45,
   "minAge": 14,
   "year": 2023,
+  "complexity": 2.41,
   "categories": [
     "Кубики",
     "Экономика",
-    "Научная фантастика"
+    "Научная фантастика",
+    "Dice",
+    "Economic",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "End Game Bonuses"
   ],
   "ratings": [
     {
@@ -28,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.3,
+      "value": 7.28,
       "scale": 10,
-      "votes": null,
+      "votes": 5121,
       "url": "https://boardgamegeek.com/boardgame/296108"
     },
     {
@@ -45,12 +57,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/terraforming_mars_the_dice_game"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/296108"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172104.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T21:01:17.194Z",
   "cover": "terraforming-mars-the-dice-game/cover.jpg",
   "gallery": []
 }

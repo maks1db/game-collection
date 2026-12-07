@@ -11,12 +11,22 @@
   "minPlayers": 1,
   "maxPlayers": 5,
   "playTime": 45,
-  "playTimeMax": 60,
+  "playTimeMax": 45,
   "minAge": 14,
   "year": 2023,
+  "complexity": 2.91,
   "categories": [
     "Кубики",
-    "Индустриальные"
+    "Индустриальные",
+    "Dice",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Paper-and-Pencil",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -28,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.3,
+      "value": 7.11,
       "scale": 10,
-      "votes": null,
+      "votes": 1203,
       "url": "https://boardgamegeek.com/boardgame/335116"
     }
   ],
@@ -38,6 +48,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/motor_city"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/335116"
     }
   ],
   "confidence": "high",
@@ -45,6 +59,7 @@
     "raw-images/IMG_20261206_181506.jpg",
     "raw-images/IMG_20261206_181509.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:17:11.137Z",
   "cover": "motor-city/cover.jpg",
   "gallery": [
     "motor-city/gallery-1.jpg",

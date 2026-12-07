@@ -1,7 +1,7 @@
 {
   "slug": "skull-queen",
   "title": "Skull Queen",
-  "originalTitle": null,
+  "originalTitle": "Skull Queen",
   "description": "Карточная игра Стефана Дорры в пиратской стилистике. Партия рассчитана на небольшую компанию и длится около получаса.",
   "authors": [
     "Stefan Dorra"
@@ -12,21 +12,44 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2024,
+  "complexity": 1.69,
   "categories": [
     "Карточная",
-    "Пираты"
+    "Пираты",
+    "Card Game",
+    "Pirates"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Betting and Bluffing",
+    "Hand Management",
+    "Predictive Bid",
+    "Take That",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.27,
+      "scale": 10,
+      "votes": 695,
+      "url": "https://boardgamegeek.com/boardgame/423432"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/skull_queen"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/423432"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_175321.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:57:49.518Z",
   "cover": "skull-queen/cover.jpg",
   "gallery": []
 }

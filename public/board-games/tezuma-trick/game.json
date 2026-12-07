@@ -12,28 +12,38 @@
   "playTimeMax": 40,
   "minAge": 10,
   "year": 2015,
+  "complexity": 2,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Trick-taking"
   ],
   "ratings": [
     {
       "source": "BoardGameGeek",
-      "value": 7,
+      "value": 6.99,
       "scale": 10,
-      "votes": null,
-      "url": "https://boardgamegeek.com/boardgame/187607/tezuma-trick"
+      "votes": 81,
+      "url": "https://boardgamegeek.com/boardgame/187607"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/tezuma_master"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/187607"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175340.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T21:02:02.442Z",
   "cover": "tezuma-trick/cover.jpg",
   "gallery": []
 }

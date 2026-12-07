@@ -5,7 +5,8 @@
   "description": "Абстрактная дуэль о застройке Парижа: размещайте тайлы мостовых, возводите здания и старайтесь осветить их как можно большим числом уличных фонарей.",
   "authors": [
     "Jose Antonio Abascal Acebo",
-    "Oriol Hernández"
+    "Oriol Hernández",
+    "José Antonio Abascal Acebo"
   ],
   "minPlayers": 2,
   "maxPlayers": 2,
@@ -13,10 +14,22 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2019,
+  "complexity": 2.03,
   "categories": [
     "Строительство",
     "Пазл",
-    "Абстрактные"
+    "Абстрактные",
+    "Abstract Strategy",
+    "Puzzle",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Grid Coverage",
+    "Modular Board",
+    "Open Drafting",
+    "Square Grid",
+    "Tile Placement"
   ],
   "ratings": [
     {
@@ -28,9 +41,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.3,
+      "value": 7.2,
       "scale": 10,
-      "votes": null,
+      "votes": 6378,
       "url": "https://boardgamegeek.com/boardgame/276498"
     },
     {
@@ -45,12 +58,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/paris_la_cite_de_la_lumiere"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/276498"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172053.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:24:42.423Z",
   "cover": "paris-la-cite-de-la-lumiere/cover.jpg",
   "gallery": []
 }

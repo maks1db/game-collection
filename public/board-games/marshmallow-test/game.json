@@ -1,7 +1,7 @@
 {
   "slug": "marshmallow-test",
   "title": "Marshmallow Test",
-  "originalTitle": null,
+  "originalTitle": "Marshmallow Test",
   "description": "Карточная игра Райнера Книции о терпении и своевременном выходе из раунда. Побеждая во взятках и откладывая выход, можно заработать больше очков, но чрезмерное промедление оставит игрока без награды.",
   "authors": [
     "Reiner Knizia"
@@ -12,8 +12,13 @@
   "playTimeMax": 20,
   "minAge": 10,
   "year": 2020,
+  "complexity": 1.37,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -27,7 +32,7 @@
       "source": "BoardGameGeek",
       "value": 7,
       "scale": 10,
-      "votes": null,
+      "votes": 807,
       "url": "https://boardgamegeek.com/boardgame/302270"
     }
   ],
@@ -35,12 +40,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/marshmallow_test"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/302270"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175326.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:12:59.339Z",
   "cover": "marshmallow-test/cover.jpg",
   "gallery": []
 }

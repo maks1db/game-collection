@@ -13,10 +13,20 @@
   "maxPlayers": 4,
   "playTime": 90,
   "playTimeMax": 90,
-  "minAge": 14,
+  "minAge": 13,
   "year": 2023,
+  "complexity": 3.4,
   "categories": [
-    "Животные"
+    "Животные",
+    "Animals"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Events",
+    "Hand Management",
+    "Turn Order: Claim Action",
+    "Variable Set-up",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -28,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.6,
+      "value": 7.45,
       "scale": 10,
-      "votes": null,
+      "votes": 4178,
       "url": "https://boardgamegeek.com/boardgame/387780"
     },
     {
@@ -45,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/rats_of_wistar"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/387780"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172058.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:30:52.814Z",
   "cover": "rats-of-wistar/cover.jpg",
   "gallery": []
 }

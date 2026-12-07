@@ -12,16 +12,23 @@
   ],
   "minPlayers": 3,
   "maxPlayers": 6,
-  "playTime": null,
-  "playTimeMax": null,
+  "playTime": 30,
+  "playTimeMax": 40,
   "minAge": 8,
   "year": 2023,
+  "complexity": 1.86,
   "categories": [
     "Карточная",
     "Дедукция",
     "Юмор",
     "Память",
-    "Вечеринка"
+    "Вечеринка",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Events",
+    "Trick-taking",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -33,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.4,
+      "value": 7.4,
       "scale": 10,
-      "votes": null,
+      "votes": 4119,
       "url": "https://boardgamegeek.com/boardgame/381249"
     },
     {
@@ -50,12 +57,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/rebel_princess"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/381249"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175333.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:31:15.440Z",
   "cover": "rebel-princess/cover.jpg",
   "gallery": []
 }

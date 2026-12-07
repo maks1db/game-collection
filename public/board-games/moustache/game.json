@@ -14,11 +14,23 @@
   "playTimeMax": 20,
   "minAge": 10,
   "year": 2025,
+  "complexity": 1.58,
   "categories": [
     "Животные",
     "Карточная",
     "Дедукция",
-    "Юмор"
+    "Юмор",
+    "Animals",
+    "Card Game",
+    "Deduction",
+    "Humor"
+  ],
+  "mechanics": [
+    "Alliances",
+    "Deduction",
+    "Hand Management",
+    "Trick-taking",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -27,18 +39,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/moustache/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.05,
+      "scale": 10,
+      "votes": 608,
+      "url": "https://boardgamegeek.com/boardgame/448428"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/moustache"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/448428"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183908.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:17:57.821Z",
   "cover": "moustache/cover.jpg",
   "gallery": []
 }

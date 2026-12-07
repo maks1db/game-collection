@@ -7,15 +7,25 @@
     "Kevin Delger",
     "Jacob Schacht"
   ],
-  "minPlayers": 3,
+  "minPlayers": 1,
   "maxPlayers": 5,
-  "playTime": 150,
+  "playTime": 60,
   "playTimeMax": 300,
   "minAge": 10,
   "year": 2024,
+  "complexity": 3.91,
   "categories": [
     "Экономика",
-    "Поезда"
+    "Поезда",
+    "Economic",
+    "Trains"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Investment",
+    "Modular Board",
+    "Network and Route Building",
+    "Ownership"
   ],
   "ratings": [
     {
@@ -31,18 +41,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2341072"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.24,
+      "scale": 10,
+      "votes": 845,
+      "url": "https://boardgamegeek.com/boardgame/365357"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/railways_of_the_lost_atlas"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/365357"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183915.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:30:30.176Z",
   "cover": "railways-of-the-lost-atlas/cover.jpg",
   "gallery": [
     "railways-of-the-lost-atlas/gallery-1.jpg",

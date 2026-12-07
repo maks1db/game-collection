@@ -13,9 +13,19 @@
   "playTimeMax": 180,
   "minAge": 14,
   "year": 2020,
+  "complexity": 4.29,
   "categories": [
     "Экономика",
-    "Индустриальные"
+    "Индустриальные",
+    "Economic",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Hand Management",
+    "Solo / Solitaire Game",
+    "Variable Phase Order",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -27,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.4,
+      "value": 8.37,
       "scale": 10,
-      "votes": null,
+      "votes": 10856,
       "url": "https://boardgamegeek.com/boardgame/284378"
     },
     {
@@ -44,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/kanban_ev"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/284378"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:05:40.046Z",
   "cover": "kanban-ev/cover.jpg",
   "gallery": []
 }

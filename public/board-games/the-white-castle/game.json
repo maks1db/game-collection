@@ -9,13 +9,24 @@
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
-  "playTime": 70,
-  "playTimeMax": 90,
+  "playTime": 80,
+  "playTimeMax": 80,
   "minAge": 12,
   "year": 2023,
+  "complexity": 3.08,
   "categories": [
     "Кубики",
-    "Экономика"
+    "Экономика",
+    "Dice",
+    "Economic",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Area Movement",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Income"
   ],
   "ratings": [
     {
@@ -27,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 7.98,
       "scale": 10,
-      "votes": null,
+      "votes": 25376,
       "url": "https://boardgamegeek.com/boardgame/371942"
     },
     {
@@ -44,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_white_castle"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/371942"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:29:35.218Z",
   "cover": "the-white-castle/cover.jpg",
   "gallery": [
     "the-white-castle/gallery-1.jpg",

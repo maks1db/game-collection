@@ -14,8 +14,17 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2022,
+  "complexity": 2.59,
   "categories": [
-    "Животные"
+    "Животные",
+    "Animals"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "End Game Bonuses",
+    "Open Drafting",
+    "Pattern Building",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -27,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7,
+      "value": 6.98,
       "scale": 10,
-      "votes": null,
+      "votes": 2115,
       "url": "https://boardgamegeek.com/boardgame/335427"
     }
   ],
@@ -37,6 +46,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/wild_serengeti"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/335427"
     }
   ],
   "confidence": "high",
@@ -44,6 +57,7 @@
     "raw-images/IMG_20261206_172053.jpg",
     "raw-images/IMG_20261206_172104.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:37:21.130Z",
   "cover": "wild-serengeti/cover.jpg",
   "gallery": []
 }

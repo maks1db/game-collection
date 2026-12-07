@@ -14,8 +14,14 @@
   "playTimeMax": 15,
   "minAge": 7,
   "year": 2024,
+  "complexity": 1.22,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Ladder Climbing"
   ],
   "ratings": [
     {
@@ -24,18 +30,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/odin/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.84,
+      "scale": 10,
+      "votes": 4331,
+      "url": "https://boardgamegeek.com/boardgame/406854"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/odin"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/406854"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175338.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:22:25.033Z",
   "cover": "odin/cover.jpg",
   "gallery": []
 }

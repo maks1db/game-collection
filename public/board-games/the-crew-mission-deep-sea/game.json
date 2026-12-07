@@ -6,14 +6,26 @@
   "authors": [
     "Thomas Sing"
   ],
-  "minPlayers": 2,
+  "minPlayers": 3,
   "maxPlayers": 5,
   "playTime": 20,
   "playTimeMax": 20,
   "minAge": 10,
   "year": 2021,
+  "complexity": 2.06,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Adventure",
+    "Card Game",
+    "Mythology",
+    "Nautical"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Deduction",
+    "Scenario / Mission / Campaign Game",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -25,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.03,
       "scale": 10,
-      "votes": null,
+      "votes": 27261,
       "url": "https://boardgamegeek.com/boardgame/324856"
     },
     {
@@ -42,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/die_crew_mission_tiefsee"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/324856"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175340.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:26:13.222Z",
   "cover": "the-crew-mission-deep-sea/cover.jpg",
   "gallery": []
 }

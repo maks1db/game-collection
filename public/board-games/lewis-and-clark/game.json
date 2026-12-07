@@ -13,9 +13,21 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2013,
+  "complexity": 3.32,
   "categories": [
     "Дикий запад",
-    "Гонка"
+    "Гонка",
+    "Age of Reason",
+    "American West",
+    "Exploration",
+    "Travel"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Hand Management",
+    "Multi-Use Cards"
   ],
   "ratings": [
     {
@@ -27,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.43,
       "scale": 10,
-      "votes": null,
+      "votes": 16755,
       "url": "https://boardgamegeek.com/boardgame/140620"
     },
     {
@@ -44,12 +56,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/lewis_clark"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/140620"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172045.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:07:53.582Z",
   "cover": "lewis-and-clark/cover.jpg",
   "gallery": []
 }

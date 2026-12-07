@@ -14,9 +14,23 @@
   "playTimeMax": 30,
   "minAge": 6,
   "year": 2025,
+  "complexity": 1.17,
   "categories": [
     "Кубики",
-    "Гонка"
+    "Гонка",
+    "Animals",
+    "Dice",
+    "Humor",
+    "Party Game",
+    "Racing"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Open Drafting",
+    "Race",
+    "Roll / Spin and Move",
+    "Track Movement",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -32,16 +46,28 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2525160"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.72,
+      "scale": 10,
+      "votes": 12087,
+      "url": "https://boardgamegeek.com/boardgame/454103"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/magical_athlete_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/454103"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T20:12:13.284Z",
   "cover": "magical-athlete/cover.jpg",
   "gallery": [
     "magical-athlete/gallery-1.jpg",

@@ -11,13 +11,25 @@
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
-  "playTime": 60,
-  "playTimeMax": 150,
+  "playTime": 30,
+  "playTimeMax": 120,
   "minAge": 12,
   "year": 2019,
+  "complexity": 3.92,
   "categories": [
     "Экономика",
-    "Исследование"
+    "Исследование",
+    "Economic",
+    "Exploration",
+    "Nautical",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Contracts",
+    "End Game Bonuses",
+    "Events",
+    "Hand Management",
+    "Income"
   ],
   "ratings": [
     {
@@ -29,9 +41,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.1,
+      "value": 7.93,
       "scale": 10,
-      "votes": null,
+      "votes": 19106,
       "url": "https://boardgamegeek.com/boardgame/276025"
     },
     {
@@ -46,12 +58,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/maracaibo"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/276025"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:12:35.891Z",
   "cover": "maracaibo/cover.jpg",
   "gallery": [
     "maracaibo/gallery-1.jpg",

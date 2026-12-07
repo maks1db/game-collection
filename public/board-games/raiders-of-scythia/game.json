@@ -12,8 +12,17 @@
   "playTimeMax": 80,
   "minAge": 12,
   "year": 2020,
+  "complexity": 2.77,
   "categories": [
-    "Древность"
+    "Древность",
+    "Ancient"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Hand Management",
+    "Open Drafting"
   ],
   "ratings": [
     {
@@ -25,9 +34,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.8,
+      "value": 7.69,
       "scale": 10,
-      "votes": null,
+      "votes": 7291,
       "url": "https://boardgamegeek.com/boardgame/301880"
     },
     {
@@ -42,6 +51,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/raiders_of_scythia"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/301880"
     }
   ],
   "confidence": "high",
@@ -50,6 +63,7 @@
     "raw-images/IMG_20261206_181525.jpg",
     "raw-images/IMG_20261206_181530.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:30:06.323Z",
   "cover": "raiders-of-scythia/cover.jpg",
   "gallery": []
 }

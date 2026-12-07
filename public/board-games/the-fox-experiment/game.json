@@ -13,9 +13,20 @@
   "playTimeMax": 60,
   "minAge": 14,
   "year": 2023,
+  "complexity": 2.59,
   "categories": [
     "Животные",
-    "Кубики"
+    "Кубики",
+    "Animals",
+    "Dice"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Open Drafting",
+    "Paper-and-Pencil",
+    "Solo / Solitaire Game",
+    "Turn Order: Claim Action"
   ],
   "ratings": [
     {
@@ -29,7 +40,7 @@
       "source": "BoardGameGeek",
       "value": 7.3,
       "scale": 10,
-      "votes": null,
+      "votes": 3642,
       "url": "https://boardgamegeek.com/boardgame/368432"
     }
   ],
@@ -37,12 +48,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_fox_experiment"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/368432"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172055.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:26:58.169Z",
   "cover": "the-fox-experiment/cover.jpg",
   "gallery": []
 }

@@ -9,14 +9,26 @@
     "James Masino",
     "Michael Pedro"
   ],
-  "minPlayers": 2,
+  "minPlayers": 1,
   "maxPlayers": 4,
   "playTime": 60,
-  "playTimeMax": 60,
+  "playTimeMax": 75,
   "minAge": 13,
   "year": 2020,
+  "complexity": 2.43,
   "categories": [
-    "Дедукция"
+    "Дедукция",
+    "Deduction",
+    "Puzzle",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Deduction",
+    "End Game Bonuses",
+    "Paper-and-Pencil",
+    "Solo / Solitaire Game",
+    "Turn Order: Time Track"
   ],
   "ratings": [
     {
@@ -28,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 7.88,
       "scale": 10,
-      "votes": null,
+      "votes": 16323,
       "url": "https://boardgamegeek.com/boardgame/279537"
     },
     {
@@ -45,12 +57,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_search_for_planet_x"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/279537"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172048.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:29:12.837Z",
   "cover": "the-search-for-planet-x/cover.jpg",
   "gallery": []
 }

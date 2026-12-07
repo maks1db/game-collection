@@ -13,12 +13,25 @@
   "playTimeMax": 45,
   "minAge": 10,
   "year": 2018,
+  "complexity": 2.2,
   "categories": [
     "Блеф",
     "Дедукция",
     "Исследование",
     "Поп-культура",
-    "Пираты"
+    "Пираты",
+    "Bluffing",
+    "Deduction",
+    "Exploration",
+    "Novel-based",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Hand Management",
+    "Line Drawing",
+    "Measurement Movement",
+    "Secret Unit Deployment"
   ],
   "ratings": [
     {
@@ -32,7 +45,7 @@
       "source": "BoardGameGeek",
       "value": 7.2,
       "scale": 10,
-      "votes": null,
+      "votes": 7270,
       "url": "https://boardgamegeek.com/boardgame/242639"
     },
     {
@@ -47,6 +60,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/treasure_island"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/242639"
     }
   ],
   "confidence": "high",
@@ -54,6 +71,7 @@
     "raw-images/IMG_20261206_172040.jpg",
     "raw-images/IMG_20261206_172104.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:31:27.911Z",
   "cover": "treasure-island/cover.jpg",
   "gallery": []
 }

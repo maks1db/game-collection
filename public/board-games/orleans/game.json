@@ -8,15 +8,26 @@
     "Klemens Franz"
   ],
   "minPlayers": 2,
-  "maxPlayers": 4,
+  "maxPlayers": 5,
   "playTime": 90,
   "playTimeMax": 90,
   "minAge": 12,
   "year": 2014,
+  "complexity": 3.01,
   "categories": [
     "Средневековые",
     "Религия",
-    "Путешествия"
+    "Путешествия",
+    "Medieval",
+    "Religious",
+    "Travel"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Deck, Bag, and Pool Building",
+    "End Game Bonuses",
+    "Events",
+    "Kill Steal"
   ],
   "ratings": [
     {
@@ -28,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.1,
+      "value": 8.04,
       "scale": 10,
-      "votes": null,
+      "votes": 36517,
       "url": "https://boardgamegeek.com/boardgame/164928"
     },
     {
@@ -45,12 +56,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/orleans"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/164928"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:23:33.224Z",
   "cover": "orleans/cover.jpg",
   "gallery": [
     "orleans/gallery-1.jpg"

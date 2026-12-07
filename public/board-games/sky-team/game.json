@@ -5,7 +5,8 @@
   "description": "Два пилота кооперируются для посадки пассажирского самолёта. Не обсуждая решения, они размещают кубики в кабине, контролируя крен, скорость, закрылки, шасси и связь с диспетчером.",
   "authors": [
     "Luc Remond",
-    "Sébastien Bizos"
+    "Sébastien Bizos",
+    "Luc Rémond"
   ],
   "minPlayers": 2,
   "maxPlayers": 2,
@@ -13,8 +14,18 @@
   "playTimeMax": 20,
   "minAge": 10,
   "year": 2023,
+  "complexity": 2.05,
   "categories": [
-    "Авиация"
+    "Авиация",
+    "Aviation / Flight",
+    "Dice"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Scenario / Mission / Campaign Game",
+    "Turn Order: Progressive"
   ],
   "ratings": [
     {
@@ -26,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.1,
       "scale": 10,
-      "votes": null,
+      "votes": 36337,
       "url": "https://boardgamegeek.com/boardgame/373106"
     },
     {
@@ -43,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/sky_team"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/373106"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:58:12.150Z",
   "cover": "sky-team/cover.jpg",
   "gallery": [
     "sky-team/gallery-1.jpg"

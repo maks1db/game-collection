@@ -9,13 +9,25 @@
   "minPlayers": 1,
   "maxPlayers": 5,
   "playTime": 30,
-  "playTimeMax": 45,
+  "playTimeMax": 60,
   "minAge": 10,
   "year": 2020,
+  "complexity": 1.96,
   "categories": [
     "Абстрактные",
     "Животные",
-    "Пазл"
+    "Пазл",
+    "Abstract Strategy",
+    "Animals",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Automatic Resource Growth",
+    "Grid Coverage",
+    "Modular Board",
+    "Race",
+    "Rondel",
+    "Tile Placement"
   ],
   "ratings": [
     {
@@ -27,9 +39,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.1,
+      "value": 6.99,
       "scale": 10,
-      "votes": null,
+      "votes": 10482,
       "url": "https://boardgamegeek.com/boardgame/300877"
     },
     {
@@ -44,6 +56,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/new_york_zoo"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/300877"
     }
   ],
   "confidence": "high",
@@ -51,6 +67,7 @@
     "raw-images/IMG_20261206_183310.jpg",
     "raw-images/IMG_20261206_183950.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:19:28.362Z",
   "cover": "new-york-zoo/cover.jpg",
   "gallery": [
     "new-york-zoo/gallery-1.jpg"

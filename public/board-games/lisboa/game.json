@@ -13,11 +13,24 @@
   "playTimeMax": 120,
   "minAge": 12,
   "year": 2017,
+  "complexity": 4.56,
   "categories": [
     "Строительство",
     "Экономика",
     "Политика",
-    "Индустриальные"
+    "Индустриальные",
+    "Age of Reason",
+    "City Building",
+    "Economic",
+    "Industry / Manufacturing",
+    "Political"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Hand Management",
+    "Multi-Use Cards",
+    "Open Drafting",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -29,9 +42,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.16,
       "scale": 10,
-      "votes": null,
+      "votes": 13275,
       "url": "https://boardgamegeek.com/boardgame/161533"
     },
     {
@@ -46,12 +59,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/lisboa"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/161533"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:08:16.086Z",
   "cover": "lisboa/cover.jpg",
   "gallery": []
 }

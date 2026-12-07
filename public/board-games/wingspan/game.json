@@ -15,11 +15,23 @@
   "playTimeMax": 70,
   "minAge": 10,
   "year": 2019,
+  "complexity": 2.48,
   "categories": [
     "Животные",
     "Карточная",
     "Экономика",
-    "Обучающие"
+    "Обучающие",
+    "Animals",
+    "Card Game",
+    "Educational",
+    "Environmental"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Hand Management",
+    "Open Drafting"
   ],
   "ratings": [
     {
@@ -31,9 +43,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.1,
+      "value": 7.99,
       "scale": 10,
-      "votes": null,
+      "votes": 117110,
       "url": "https://boardgamegeek.com/boardgame/266192"
     },
     {
@@ -48,6 +60,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/wingspan"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/266192"
     }
   ],
   "confidence": "high",
@@ -55,6 +71,7 @@
     "raw-images/IMG_20261206_141624.jpg",
     "raw-images/IMG_20261206_172101.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:39:34.641Z",
   "cover": "wingspan/cover.jpg",
   "gallery": [
     "wingspan/gallery-1.jpg"

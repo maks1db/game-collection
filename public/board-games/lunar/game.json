@@ -1,7 +1,7 @@
 {
   "slug": "lunar",
   "title": "Lunar",
-  "originalTitle": null,
+  "originalTitle": "Lunar",
   "description": "Быстрая игра на взятки Масато Уэсуги с иллюстрациями Алиши Жиру. Карты сочетают фазы луны и ночных животных, а их совместное влияние на розыгрыш требует внимательно планировать каждую взятку.",
   "authors": [
     "Masato Uesugi",
@@ -13,9 +13,16 @@
   "playTimeMax": 20,
   "minAge": 11,
   "year": 2023,
+  "complexity": 1.94,
   "categories": [
     "Карточная",
-    "Животные"
+    "Животные",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Team-Based Game",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -27,9 +34,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6.95,
+      "value": 6.81,
       "scale": 10,
-      "votes": 487,
+      "votes": 611,
       "url": "https://boardgamegeek.com/boardgame/383452"
     }
   ],
@@ -37,12 +44,17 @@
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/lunar/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/383452"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175333.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:09:51.921Z",
   "cover": "lunar/cover.jpg",
   "gallery": []
 }

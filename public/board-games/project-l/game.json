@@ -8,7 +8,8 @@
     "Michal Mikeš",
     "Adam Spanel",
     "Jaroslav Jurica",
-    "Pavel Richter"
+    "Pavel Richter",
+    "Adam Španěl"
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
@@ -16,10 +17,22 @@
   "playTimeMax": 40,
   "minAge": 8,
   "year": 2019,
+  "complexity": 1.56,
   "categories": [
     "Абстрактные",
     "Пазл",
-    "Компьютерная игра"
+    "Компьютерная игра",
+    "Abstract Strategy",
+    "Puzzle",
+    "Video Game Theme"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Contracts",
+    "Open Drafting",
+    "Pattern Building",
+    "Solo / Solitaire Game",
+    "Tile Placement"
   ],
   "ratings": [
     {
@@ -31,9 +44,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.43,
       "scale": 10,
-      "votes": null,
+      "votes": 13868,
       "url": "https://boardgamegeek.com/boardgame/260180"
     },
     {
@@ -48,12 +61,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/project_l"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/260180"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_181536.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:28:58.743Z",
   "cover": "project-l/cover.jpg",
   "gallery": [
     "project-l/gallery-1.jpg",

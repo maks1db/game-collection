@@ -5,7 +5,9 @@
   "description": "Семейная игра об организации японской ярмарки для дракона Дзёбана. Игроки строят разноцветные лавки, учитывают пожелания торговцев, используют бонусы и выполняют личные задания ради очков влияния.",
   "authors": [
     "Юрий Ямщиков",
-    "Надежда Пенкрат"
+    "Надежда Пенкрат",
+    "Nadezhda Penkrat",
+    "Yury Yamshchikov"
   ],
   "minPlayers": 2,
   "maxPlayers": 4,
@@ -13,7 +15,16 @@
   "playTimeMax": 60,
   "minAge": 7,
   "year": 2023,
-  "categories": [],
+  "complexity": 1,
+  "categories": [
+    "Abstract Strategy",
+    "Animals",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Multi-Use Cards",
+    "Tile Placement"
+  ],
   "ratings": [
     {
       "source": "Nastolio",
@@ -21,18 +32,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/traveling_fair_2/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.14,
+      "scale": 10,
+      "votes": 9,
+      "url": "https://boardgamegeek.com/boardgame/412681"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/traveling_fair_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/412681"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_181533.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:31:05.348Z",
   "cover": "traveling-fair/cover.jpg",
   "gallery": []
 }

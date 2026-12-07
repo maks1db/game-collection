@@ -11,13 +11,24 @@
   "maxPlayers": 4,
   "playTime": 50,
   "playTimeMax": 180,
-  "minAge": 18,
+  "minAge": 14,
   "year": 2025,
+  "complexity": 4.44,
   "categories": [
     "Экономика",
     "Индустриальные",
     "Мафия",
-    "Строительство"
+    "Строительство",
+    "Economic",
+    "Industry / Manufacturing",
+    "Mafia",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Hand Management",
+    "Pick-up and Deliver",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -33,18 +44,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2261064"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.4,
+      "scale": 10,
+      "votes": 4954,
+      "url": "https://boardgamegeek.com/boardgame/375459"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/speakeasy_4"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/375459"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:58:36.110Z",
   "cover": "speakeasy/cover.jpg",
   "gallery": []
 }

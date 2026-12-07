@@ -13,13 +13,26 @@
   "playTimeMax": 120,
   "minAge": 12,
   "year": 2016,
+  "complexity": 3.27,
   "categories": [
     "Экономика",
     "Экология",
     "Индустриальные",
     "Научная фантастика",
     "Космос",
-    "Строительство"
+    "Строительство",
+    "Civilization",
+    "Economic",
+    "Environmental",
+    "Industry / Manufacturing",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "Contracts",
+    "End Game Bonuses",
+    "Expiring Actions",
+    "Hand Management"
   ],
   "ratings": [
     {
@@ -31,9 +44,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.4,
+      "value": 8.33,
       "scale": 10,
-      "votes": null,
+      "votes": 116140,
       "url": "https://boardgamegeek.com/boardgame/167791"
     },
     {
@@ -48,12 +61,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/terraforming_mars"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/167791"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183354.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T21:01:39.782Z",
   "cover": "terraforming-mars/cover.jpg",
   "gallery": [
     "terraforming-mars/gallery-1.jpg"

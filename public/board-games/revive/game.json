@@ -14,14 +14,26 @@
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
-  "playTime": 60,
-  "playTimeMax": 90,
+  "playTime": 90,
+  "playTimeMax": 120,
   "minAge": 14,
   "year": 2022,
+  "complexity": 3.47,
   "categories": [
     "Цивилизации",
     "Индустриальные",
-    "Научная фантастика"
+    "Научная фантастика",
+    "Civilization",
+    "Exploration",
+    "Industry / Manufacturing",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Deck, Bag, and Pool Building",
+    "Hexagon Grid",
+    "Map Addition",
+    "Network and Route Building",
+    "Open Drafting"
   ],
   "ratings": [
     {
@@ -33,9 +45,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.04,
       "scale": 10,
-      "votes": null,
+      "votes": 13702,
       "url": "https://boardgamegeek.com/boardgame/332772"
     }
   ],
@@ -43,6 +55,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/revive"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/332772"
     }
   ],
   "confidence": "high",
@@ -50,6 +66,7 @@
     "raw-images/IMG_20261206_141624.jpg",
     "raw-images/IMG_20261206_172106.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:32:01.532Z",
   "cover": "revive/cover.jpg",
   "gallery": [
     "revive/gallery-1.jpg"

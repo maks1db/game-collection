@@ -13,8 +13,18 @@
   "playTimeMax": 45,
   "minAge": 8,
   "year": 2022,
+  "complexity": 1.5,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Melding and Splaying",
+    "Open Drafting",
+    "Push Your Luck",
+    "Score-and-Reset Game"
   ],
   "ratings": [
     {
@@ -26,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.51,
       "scale": 10,
-      "votes": null,
+      "votes": 25476,
       "url": "https://boardgamegeek.com/boardgame/367220"
     },
     {
@@ -43,12 +53,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/sea_salt_paper"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/367220"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183946.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:54:54.431Z",
   "cover": "sea-salt-paper/cover.jpg",
   "gallery": [
     "sea-salt-paper/gallery-1.jpg",

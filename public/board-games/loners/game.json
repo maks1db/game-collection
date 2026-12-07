@@ -1,7 +1,7 @@
 {
   "slug": "loners",
   "title": "Loners",
-  "originalTitle": null,
+  "originalTitle": "Loners",
   "description": "Карточная игра о противостоянии уличных банд. Игроки разыгрывают нарастающие комбинации, вербуют общих Loners для усиления своей команды и стараются первыми избавиться от карт, не позволив соперникам сорвать планы.",
   "authors": [
     "Dan Cassaro",
@@ -14,11 +14,26 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2026,
+  "complexity": 1.5,
   "categories": [
     "Карточная",
-    "Математика"
+    "Математика",
+    "Card Game",
+    "Number"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Hand Management",
+    "Ladder Climbing"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.55,
+      "scale": 10,
+      "votes": 76,
+      "url": "https://boardgamegeek.com/boardgame/464200"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
@@ -27,12 +42,17 @@
     {
       "site": "Weast Coast",
       "url": "https://weastcoast.games/products/loners-card-game"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/464200"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_181514.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:09:05.459Z",
   "cover": null,
   "gallery": []
 }

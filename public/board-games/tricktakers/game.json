@@ -1,7 +1,7 @@
 {
   "slug": "tricktakers",
   "title": "Tricktakers",
-  "originalTitle": null,
+  "originalTitle": "TRICKTAKERs",
   "description": "Игра на взятки с выбором персонажей, каждый из которых меняет цели и возможности игрока. Победить можно, набирая взятки, выполняя особые условия персонажа или собирая очки за три раунда.",
   "authors": [
     "Hiroken",
@@ -14,8 +14,16 @@
   "playTimeMax": 40,
   "minAge": 10,
   "year": 2021,
+  "complexity": 2.79,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Trick-taking",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -27,9 +35,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.39,
       "scale": 10,
-      "votes": null,
+      "votes": 715,
       "url": "https://boardgamegeek.com/boardgame/343566"
     }
   ],
@@ -37,12 +45,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/tricktakers"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/343566"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183929.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:32:12.958Z",
   "cover": "tricktakers/cover.jpg",
   "gallery": []
 }

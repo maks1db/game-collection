@@ -15,9 +15,20 @@
   "playTimeMax": 150,
   "minAge": 12,
   "year": 2022,
+  "complexity": 3.14,
   "categories": [
     "Фермерские",
-    "Средневековые"
+    "Средневековые",
+    "Farming",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Contracts",
+    "Set Collection",
+    "Turn Order: Claim Action",
+    "Worker Placement",
+    "Worker Placement, Different Worker Types"
   ],
   "ratings": [
     {
@@ -29,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 4,
+      "value": 7.76,
       "scale": 10,
-      "votes": null,
+      "votes": 1350,
       "url": "https://boardgamegeek.com/boardgame/365056"
     }
   ],
@@ -39,12 +50,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/village_big_box"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/365056"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183329.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:34:53.199Z",
   "cover": "village-big-box/cover.jpg",
   "gallery": [
     "village-big-box/gallery-1.jpg"

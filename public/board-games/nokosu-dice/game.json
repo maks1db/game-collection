@@ -1,7 +1,7 @@
 {
   "slug": "nokosu-dice",
   "title": "Nokosu Dice",
-  "originalTitle": null,
+  "originalTitle": "Nokosu Dice",
   "description": "Игра на взятки, в которой наряду с картами используются кубики. Победы приносят очки, а в конце раунда можно получить бонус, если число взятых взяток совпало со значением последнего оставшегося кубика или удалось выполнить обещание не взять ни одной взятки.",
   "authors": [
     "別府さい (Sai Beppu)",
@@ -9,13 +9,24 @@
   ],
   "minPlayers": 3,
   "maxPlayers": 5,
-  "playTime": 30,
-  "playTimeMax": 45,
+  "playTime": 45,
+  "playTimeMax": 60,
   "minAge": 10,
   "year": 2016,
+  "complexity": 2.13,
   "categories": [
     "Карточная",
-    "Кубики"
+    "Кубики",
+    "Card Game",
+    "Dice"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Dice Rolling",
+    "Hand Management",
+    "Open Drafting",
+    "Predictive Bid",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -27,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.6,
+      "value": 7.62,
       "scale": 10,
-      "votes": null,
+      "votes": 2597,
       "url": "https://boardgamegeek.com/boardgame/294693"
     }
   ],
@@ -37,12 +48,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/nokosu_dice"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/294693"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175333.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:20:15.566Z",
   "cover": "nokosu-dice/cover.jpg",
   "gallery": []
 }

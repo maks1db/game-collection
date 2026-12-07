@@ -13,11 +13,22 @@
   "playTimeMax": 30,
   "minAge": 9,
   "year": 2022,
+  "complexity": 1.27,
   "categories": [
     "Ловкость",
     "Животные",
     "Авиация",
-    "Вечеринка"
+    "Вечеринка",
+    "Action / Dexterity",
+    "Animals",
+    "Aviation / Flight",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Elapsed Real Time Ending",
+    "Real-Time",
+    "Team-Based Game"
   ],
   "ratings": [
     {
@@ -29,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.9,
+      "value": 6.9,
       "scale": 10,
-      "votes": null,
+      "votes": 609,
       "url": "https://boardgamegeek.com/boardgame/369388"
     }
   ],
@@ -39,12 +50,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/penguin_airlines"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/369388"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183357.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:25:05.052Z",
   "cover": "penguin-airlines/cover.jpg",
   "gallery": [
     "penguin-airlines/gallery-1.jpg"

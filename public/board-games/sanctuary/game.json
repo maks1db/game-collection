@@ -15,11 +15,22 @@
   "playTimeMax": 100,
   "minAge": 12,
   "year": 2025,
+  "complexity": 2.85,
   "categories": [
     "Животные",
     "Экология",
     "Строительство",
-    "животные / природа"
+    "животные / природа",
+    "Animals",
+    "Environmental",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Hand Management",
+    "Hexagon Grid",
+    "Open Drafting",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -35,6 +46,13 @@
       "scale": 10,
       "votes": 27,
       "url": "https://tesera.ru/game/sanctuary/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.64,
+      "scale": 10,
+      "votes": 4417,
+      "url": "https://boardgamegeek.com/boardgame/441696"
     }
   ],
   "sources": [
@@ -44,7 +62,7 @@
     },
     {
       "site": "BoardGameGeek",
-      "url": "https://boardgamegeek.com/boardgame/441696/sanctuary"
+      "url": "https://boardgamegeek.com/boardgame/441696"
     },
     {
       "site": "Tesera",
@@ -55,6 +73,7 @@
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:53:24.057Z",
   "cover": "sanctuary/cover.jpg",
   "gallery": []
 }

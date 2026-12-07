@@ -7,7 +7,8 @@
     "David Amorin",
     "Jesús Fuentes",
     "Jorge J Barroso",
-    "Fran P. Lobato"
+    "Fran P. Lobato",
+    "Jorge J. Barroso"
   ],
   "minPlayers": 3,
   "maxPlayers": 6,
@@ -15,10 +16,20 @@
   "playTimeMax": 30,
   "minAge": 14,
   "year": 2025,
+  "complexity": 1,
   "categories": [
     "Блеф",
     "Карточная",
-    "Вечеринка"
+    "Вечеринка",
+    "Animals",
+    "Bluffing",
+    "Card Game",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Betting and Bluffing",
+    "Simultaneous Action Selection",
+    "Trading"
   ],
   "ratings": [
     {
@@ -27,18 +38,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/poker_a_voces/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.96,
+      "scale": 10,
+      "votes": 100,
+      "url": "https://boardgamegeek.com/boardgame/445039"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/poker_a_voces"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/445039"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183938.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:27:28.058Z",
   "cover": "poker-a-voces/cover.jpg",
   "gallery": []
 }

@@ -14,8 +14,17 @@
   "playTimeMax": 90,
   "minAge": 12,
   "year": 2022,
+  "complexity": 3.56,
   "categories": [
-    "Средневековые"
+    "Средневековые",
+    "Expansion for Base-game"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Deck, Bag, and Pool Building",
+    "End Game Bonuses",
+    "Hand Management",
+    "Modular Board"
   ],
   "ratings": [
     {
@@ -27,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 7.96,
       "scale": 10,
-      "votes": null,
+      "votes": 670,
       "url": "https://boardgamegeek.com/boardgame/343470"
     },
     {
@@ -44,12 +53,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/viscounts_of_the_west_kingdom_keeper_of_keys"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/343470"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183337.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:35:15.769Z",
   "cover": "viscounts-of-the-west-kingdom-keeper-of-keys/cover.jpg",
   "gallery": [
     "viscounts-of-the-west-kingdom-keeper-of-keys/gallery-1.jpg"

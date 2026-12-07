@@ -42,6 +42,8 @@ export function getGameAssetUrl(path: string): string {
 }
 
 export function getRatingScore(game: Game): number | null {
+  const bggRating = game.ratings.find((rating) => rating.source === 'BoardGameGeek')
+  if (bggRating) return (bggRating.value / bggRating.scale) * 10
   if (game.ratings.length === 0) return null
   return Math.max(...game.ratings.map((rating) => (rating.value / rating.scale) * 10))
 }

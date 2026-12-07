@@ -14,8 +14,18 @@
   "playTimeMax": 120,
   "minAge": 14,
   "year": 2024,
+  "complexity": 3.94,
   "categories": [
-    "Космос"
+    "Космос",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Contracts",
+    "Income",
+    "Solo / Solitaire Game",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -31,18 +41,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2305497"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.01,
+      "scale": 10,
+      "votes": 4992,
+      "url": "https://boardgamegeek.com/boardgame/408180"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/shackleton_base_a_journey_to_the_moon"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/408180"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172101.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:57:03.144Z",
   "cover": "shackleton-base/cover.jpg",
   "gallery": []
 }

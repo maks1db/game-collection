@@ -13,8 +13,17 @@
   "playTimeMax": 45,
   "minAge": 10,
   "year": 2018,
+  "complexity": 1.95,
   "categories": [
-    "Средневековые"
+    "Средневековые",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Catch the Leader",
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "Dice Rolling",
+    "Die Icon Resolution"
   ],
   "ratings": [
     {
@@ -28,7 +37,7 @@
       "source": "BoardGameGeek",
       "value": 7.8,
       "scale": 10,
-      "votes": null,
+      "votes": 60947,
       "url": "https://boardgamegeek.com/boardgame/244521"
     },
     {
@@ -43,12 +52,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/the_quacks_of_quedlinburg"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/244521"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:28:28.102Z",
   "cover": "the-quacks-of-quedlinburg/cover.jpg",
   "gallery": [
     "the-quacks-of-quedlinburg/gallery-1.jpg"

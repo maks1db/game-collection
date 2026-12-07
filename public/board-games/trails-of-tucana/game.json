@@ -14,8 +14,17 @@
   "playTimeMax": 15,
   "minAge": 8,
   "year": 2019,
+  "complexity": 1.28,
   "categories": [
-    "Исследование"
+    "Исследование",
+    "Exploration"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Connections",
+    "Hexagon Grid",
+    "Line Drawing",
+    "Move Through Deck"
   ],
   "ratings": [
     {
@@ -27,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.4,
+      "value": 7.35,
       "scale": 10,
-      "votes": null,
+      "votes": 5471,
       "url": "https://boardgamegeek.com/boardgame/283864"
     },
     {
@@ -44,6 +53,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/trails_of_tucana"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/283864"
     }
   ],
   "confidence": "high",
@@ -52,6 +65,7 @@
     "raw-images/IMG_20261206_181525.jpg",
     "raw-images/IMG_20261206_181530.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:30:42.544Z",
   "cover": "trails-of-tucana/cover.jpg",
   "gallery": [
     "trails-of-tucana/gallery-1.jpg",

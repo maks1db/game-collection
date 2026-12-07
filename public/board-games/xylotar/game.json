@@ -10,11 +10,18 @@
   "maxPlayers": 5,
   "playTime": 30,
   "playTimeMax": 30,
-  "minAge": 14,
+  "minAge": 12,
   "year": 2024,
+  "complexity": 1.83,
   "categories": [
     "Карточная",
-    "Музыка"
+    "Музыка",
+    "Card Game",
+    "Music"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -23,18 +30,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/xylotar/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.89,
+      "scale": 10,
+      "votes": 786,
+      "url": "https://boardgamegeek.com/boardgame/414302"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/xylotar"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/414302"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_183918.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:40:22.362Z",
   "cover": "xylotar/cover.jpg",
   "gallery": [
     "xylotar/gallery-1.jpg",

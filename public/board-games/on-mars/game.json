@@ -13,12 +13,26 @@
   "playTimeMax": 150,
   "minAge": 14,
   "year": 2019,
+  "complexity": 4.62,
   "categories": [
     "Строительство",
     "Экономика",
     "Исследование",
     "Научная фантастика",
-    "Космос"
+    "Космос",
+    "City Building",
+    "Economic",
+    "Exploration",
+    "Science Fiction",
+    "Space Exploration",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Delayed Purchase",
+    "End Game Bonuses",
+    "Hexagon Grid",
+    "Income"
   ],
   "ratings": [
     {
@@ -30,9 +44,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.16,
       "scale": 10,
-      "votes": null,
+      "votes": 15488,
       "url": "https://boardgamegeek.com/boardgame/184267"
     },
     {
@@ -47,12 +61,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/on_mars"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/184267"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:23:10.382Z",
   "cover": "on-mars/cover.jpg",
   "gallery": []
 }

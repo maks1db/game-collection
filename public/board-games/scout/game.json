@@ -4,16 +4,24 @@
   "originalTitle": "Scout!",
   "description": "Карточная игра с двусторонними картами, порядок которых на руке менять нельзя. Игроки выкладывают соседние карты в сеты и последовательности, перебивают предыдущую комбинацию или разведывают крайнюю карту, чтобы улучшить свою руку и заработать очки.",
   "authors": [
-    "Kei Kajino"
+    "Kei Kajino",
+    "Kei Kajino (梶野 桂)"
   ],
-  "minPlayers": 3,
+  "minPlayers": 2,
   "maxPlayers": 5,
-  "playTime": 15,
-  "playTimeMax": 15,
+  "playTime": 20,
+  "playTimeMax": 20,
   "minAge": 9,
   "year": 2019,
+  "complexity": 1.4,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Ladder Climbing",
+    "Score-and-Reset Game"
   ],
   "ratings": [
     {
@@ -25,9 +33,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.81,
+      "value": 7.77,
       "scale": 10,
-      "votes": 23673,
+      "votes": 30353,
       "url": "https://boardgamegeek.com/boardgame/291453"
     }
   ],
@@ -35,12 +43,17 @@
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/Scout/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/291453"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175333.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:54:09.281Z",
   "cover": "scout/cover.jpg",
   "gallery": []
 }

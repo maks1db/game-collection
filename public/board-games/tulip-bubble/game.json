@@ -13,9 +13,19 @@
   "playTimeMax": 70,
   "minAge": 15,
   "year": 2017,
+  "complexity": 2.44,
   "categories": [
     "Экономика",
-    "Ренессанс"
+    "Ренессанс",
+    "Economic",
+    "Renaissance"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Commodity Speculation",
+    "Contracts",
+    "Open Drafting",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -27,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.1,
+      "value": 7.06,
       "scale": 10,
-      "votes": null,
+      "votes": 1467,
       "url": "https://boardgamegeek.com/boardgame/229414"
     },
     {
@@ -44,12 +54,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/tulip_bubble"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/229414"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172045.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:33:21.900Z",
   "cover": "tulip-bubble/cover.jpg",
   "gallery": []
 }

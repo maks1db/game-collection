@@ -9,11 +9,21 @@
   "minPlayers": 1,
   "maxPlayers": 6,
   "playTime": 30,
-  "playTimeMax": 45,
-  "minAge": 8,
+  "playTimeMax": 30,
+  "minAge": 14,
   "year": 2021,
+  "complexity": 2,
   "categories": [
-    "Распечатай и играй"
+    "Распечатай и играй",
+    "Number",
+    "Print & Play"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Dice Rolling",
+    "Paper-and-Pencil",
+    "Simultaneous Action Selection",
+    "Solo / Solitaire Game"
   ],
   "ratings": [
     {
@@ -25,9 +35,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.2,
+      "value": 7.1,
       "scale": 10,
-      "votes": null,
+      "votes": 5223,
       "url": "https://boardgamegeek.com/boardgame/305682"
     },
     {
@@ -42,6 +52,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/rolling_realms"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/305682"
     }
   ],
   "confidence": "high",
@@ -50,6 +64,7 @@
     "raw-images/IMG_20261206_181525.jpg",
     "raw-images/IMG_20261206_181530.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:32:46.669Z",
   "cover": "rolling-realms/cover.jpg",
   "gallery": [
     "rolling-realms/gallery-1.jpg",

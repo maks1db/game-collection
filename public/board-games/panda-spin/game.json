@@ -14,8 +14,18 @@
   "playTimeMax": 40,
   "minAge": 14,
   "year": 2024,
+  "complexity": 2.04,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Ladder Climbing",
+    "Melding and Splaying",
+    "Set Collection",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -31,18 +41,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2381207"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": 2053,
+      "url": "https://boardgamegeek.com/boardgame/417323"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/panda_spin"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/417323"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175333.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:24:19.790Z",
   "cover": "panda-spin/cover.jpg",
   "gallery": []
 }

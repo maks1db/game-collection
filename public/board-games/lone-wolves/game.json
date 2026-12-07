@@ -12,13 +12,20 @@
   "maxPlayers": 2,
   "playTime": 15,
   "playTimeMax": 15,
-  "minAge": 8,
+  "minAge": 14,
   "year": 2024,
+  "complexity": 2.06,
   "categories": [
     "Карточная",
     "Животные",
     "Блеф",
-    "Математика"
+    "Математика",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Lane Battler",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -34,18 +41,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2408533"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.57,
+      "scale": 10,
+      "votes": 1130,
+      "url": "https://boardgamegeek.com/boardgame/422374"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/lone_wolves"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/422374"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175343.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:08:41.076Z",
   "cover": "lone-wolves/cover.jpg",
   "gallery": []
 }

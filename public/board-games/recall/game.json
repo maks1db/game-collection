@@ -17,10 +17,21 @@
   "playTimeMax": 90,
   "minAge": 14,
   "year": 2025,
+  "complexity": 3.63,
   "categories": [
     "Цивилизации",
     "Исследование",
-    "Индустриальные"
+    "Индустриальные",
+    "Civilization",
+    "Exploration",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "End Game Bonuses",
+    "Income",
+    "Map Addition",
+    "Modular Board"
   ],
   "ratings": [
     {
@@ -36,16 +47,28 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2486466"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.06,
+      "scale": 10,
+      "votes": 1844,
+      "url": "https://boardgamegeek.com/boardgame/446493"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/recall_3"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/446493"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T20:31:38.884Z",
   "cover": "recall/cover.jpg",
   "gallery": [
     "recall/gallery-1.jpg"

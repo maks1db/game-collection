@@ -14,10 +14,21 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2021,
+  "complexity": 2.46,
   "categories": [
     "Строительство",
     "Научная фантастика",
-    "Космос"
+    "Космос",
+    "City Building",
+    "Science Fiction",
+    "Space Exploration"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Bingo",
+    "Narrative Choice / Paragraph",
+    "Paper-and-Pencil",
+    "Pattern Building"
   ],
   "ratings": [
     {
@@ -29,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8,
+      "value": 7.83,
       "scale": 10,
-      "votes": null,
+      "votes": 10040,
       "url": "https://boardgamegeek.com/boardgame/339789"
     }
   ],
@@ -39,6 +50,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/welcome_to_the_moon"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/339789"
     }
   ],
   "confidence": "high",
@@ -46,6 +61,7 @@
     "raw-images/IMG_20261206_181506.jpg",
     "raw-images/IMG_20261206_181509.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:37:09.446Z",
   "cover": "welcome-to-the-moon/cover.jpg",
   "gallery": [
     "welcome-to-the-moon/gallery-1.jpg",

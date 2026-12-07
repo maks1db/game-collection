@@ -5,7 +5,8 @@
   "description": "Евростратегия о борьбе за власть в королевстве сладостей. Игроки развивают город, заручаются поддержкой горожан и строят карточный движок, используя способности четырнадцати персонажей.",
   "authors": [
     "totsuca chuo",
-    "Tatsuki Asano"
+    "Tatsuki Asano",
+    "Totsuca Chuo"
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
@@ -13,8 +14,20 @@
   "playTimeMax": 200,
   "minAge": 14,
   "year": 2025,
+  "complexity": 4.2,
   "categories": [
-    "Фэнтези"
+    "Фэнтези",
+    "City Building",
+    "Economic",
+    "Fantasy",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Hexagon Grid",
+    "Solo / Solitaire Game",
+    "Tile Placement",
+    "Variable Player Powers",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -30,12 +43,23 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2392327"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.2,
+      "scale": 10,
+      "votes": 2301,
+      "url": "https://boardgamegeek.com/boardgame/425445"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/sweet_lands"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/425445"
     }
   ],
   "confidence": "high",
@@ -43,6 +67,7 @@
     "raw-images/IMG_20261206_141624.jpg",
     "raw-images/IMG_20261206_172104.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T21:00:54.660Z",
   "cover": "sweet-lands/cover.jpg",
   "gallery": [
     "sweet-lands/gallery-1.jpg"

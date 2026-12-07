@@ -1,7 +1,7 @@
 {
   "slug": "seas-of-strife",
   "title": "Seas of Strife",
-  "originalTitle": null,
+  "originalTitle": "Seas of Strife",
   "description": "Карточная игра на взятки, в которой выгоднее избегать взяток. Масть может меняться прямо во время розыгрыша, а побеждает карта масти, представленной наибольшим числом карт; после серии раундов выигрывает набравший меньше всего взяток.",
   "authors": [
     "Mark Major",
@@ -14,9 +14,17 @@
   "playTimeMax": 45,
   "minAge": 10,
   "year": 2015,
+  "complexity": 1.31,
   "categories": [
     "Карточная",
-    "Морские"
+    "Морские",
+    "American West",
+    "Card Game",
+    "Nautical"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -32,18 +40,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2262061"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.37,
+      "scale": 10,
+      "votes": 2768,
+      "url": "https://boardgamegeek.com/boardgame/225482"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/seas_of_strife"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/225482"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183934.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:55:51.999Z",
   "cover": "seas-of-strife/cover.jpg",
   "gallery": [
     "seas-of-strife/gallery-1.jpg",

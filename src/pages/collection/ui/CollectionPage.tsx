@@ -6,15 +6,26 @@ import {
   Dices,
   FolderOpen,
   FolderPlus,
+  Grid3X3,
   ImagePlus,
+  LayoutGrid,
   LoaderCircle,
   RefreshCw,
   Search,
   Sparkles,
+  Table2,
   UsersRound,
 } from 'lucide-react'
 
-import { GameCard, getRatingScore, useGameCatalog, type Game } from '@/entities/game'
+import {
+  GameCard,
+  GameTable,
+  getRatingScore,
+  useGameCatalog,
+  type Game,
+  type GameSortDirection,
+  type GameSortMode,
+} from '@/entities/game'
 import { downloadJson } from '@/shared/lib/download'
 import { formatGameCount, formatGameWord } from '@/shared/lib/format'
 import { Button } from '@/shared/ui/Button'
@@ -22,12 +33,15 @@ import { AppHeader } from '@/widgets/app-header/ui/AppHeader'
 import { GameDetailsDialog } from '@/widgets/game-details/ui/GameDetailsDialog'
 import { ImportGuideDialog } from '@/widgets/import-guide/ui/ImportGuideDialog'
 
-type SortMode = 'title' | 'rating' | 'year' | 'players'
+type SortMode = GameSortMode
+type ViewMode = 'grid' | 'compact' | 'table'
 
 export function CollectionPage() {
   const { games, status, error, reload } = useGameCatalog()
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<SortMode>('title')
+  const [sortDirection, setSortDirection] = useState<GameSortDirection>('asc')
+  const [view, setView] = useState<ViewMode>('grid')
   const [selectedGame, setSelectedGame] = useState<Game | null>(null)
   const [isGuideOpen, setIsGuideOpen] = useState(false)
 
@@ -45,12 +59,33 @@ export function CollectionPage() {
         ].some((value) => value?.toLocaleLowerCase('ru').includes(normalizedQuery)),
       )
       .sort((a, b) => {
-        if (sort === 'rating') return (getRatingScore(b) ?? -1) - (getRatingScore(a) ?? -1)
-        if (sort === 'year') return (b.year ?? 0) - (a.year ?? 0)
-        if (sort === 'players') return (a.minPlayers ?? 99) - (b.minPlayers ?? 99)
-        return a.title.localeCompare(b.title, 'ru')
+        let result = 0
+        if (sort === 'rating') result = (getRatingScore(a) ?? -1) - (getRatingScore(b) ?? -1)
+        if (sort === 'year') result = (a.year ?? 0) - (b.year ?? 0)
+        if (sort === 'players') result = (a.minPlayers ?? 99) - (b.minPlayers ?? 99)
+        if (sort === 'authors')
+          result = a.authors.join(', ').localeCompare(b.authors.join(', '), 'ru')
+        if (sort === 'playTime') result = (a.playTime ?? 0) - (b.playTime ?? 0)
+        if (sort === 'minAge') result = (a.minAge ?? 0) - (b.minAge ?? 0)
+        if (sort === 'complexity') result = (a.complexity ?? -1) - (b.complexity ?? -1)
+        if (sort === 'title') result = a.title.localeCompare(b.title, 'ru')
+        if (result === 0) return a.title.localeCompare(b.title, 'ru')
+        return sortDirection === 'asc' ? result : -result
       })
-  }, [games, query, sort])
+  }, [games, query, sort, sortDirection])
+
+  function changeSort(nextSort: SortMode) {
+    setSort(nextSort)
+    setSortDirection(['rating', 'year', 'complexity'].includes(nextSort) ? 'desc' : 'asc')
+  }
+
+  function sortByColumn(nextSort: SortMode) {
+    if (sort === nextSort) {
+      setSortDirection((direction) => (direction === 'asc' ? 'desc' : 'asc'))
+      return
+    }
+    changeSort(nextSort)
+  }
 
   const uniqueAuthors = new Set(games.flatMap((game) => game.authors)).size
 
@@ -113,14 +148,50 @@ export function CollectionPage() {
               className="sort-select"
               name="sort"
               value={sort}
-              onChange={(event) => setSort(event.target.value as SortMode)}
+              onChange={(event) => changeSort(event.target.value as SortMode)}
               aria-label="Сортировка"
             >
               <option value="title">По названию</option>
+              <option value="authors">По авторам</option>
               <option value="rating">По рейтингу</option>
               <option value="year">По году выхода</option>
               <option value="players">По числу игроков</option>
+              <option value="playTime">По времени</option>
+              <option value="minAge">По возрасту</option>
+              <option value="complexity">По сложности</option>
             </select>
+            <div className="view-switch" role="group" aria-label="Режим отображения">
+              <button
+                type="button"
+                className={`icon-button ${view === 'grid' ? 'view-switch__button--active' : ''}`}
+                title="Обычная плитка"
+                aria-label="Обычная плитка"
+                aria-pressed={view === 'grid'}
+                onClick={() => setView('grid')}
+              >
+                <LayoutGrid size={17} />
+              </button>
+              <button
+                type="button"
+                className={`icon-button ${view === 'compact' ? 'view-switch__button--active' : ''}`}
+                title="Маленькая плитка"
+                aria-label="Маленькая плитка"
+                aria-pressed={view === 'compact'}
+                onClick={() => setView('compact')}
+              >
+                <Grid3X3 size={17} />
+              </button>
+              <button
+                type="button"
+                className={`icon-button ${view === 'table' ? 'view-switch__button--active' : ''}`}
+                title="Таблица"
+                aria-label="Таблица"
+                aria-pressed={view === 'table'}
+                onClick={() => setView('table')}
+              >
+                <Table2 size={17} />
+              </button>
+            </div>
             <button
               type="button"
               className="icon-button"
@@ -159,11 +230,21 @@ export function CollectionPage() {
               </Button>
             </div>
           ) : visibleGames.length > 0 ? (
-            <div className="games-grid">
-              {visibleGames.map((game) => (
-                <GameCard key={game.slug} game={game} onSelect={setSelectedGame} />
-              ))}
-            </div>
+            view === 'table' ? (
+              <GameTable
+                games={visibleGames}
+                sort={sort}
+                direction={sortDirection}
+                onSort={sortByColumn}
+                onSelect={setSelectedGame}
+              />
+            ) : (
+              <div className={`games-grid ${view === 'compact' ? 'games-grid--compact' : ''}`}>
+                {visibleGames.map((game) => (
+                  <GameCard key={game.slug} game={game} onSelect={setSelectedGame} />
+                ))}
+              </div>
+            )
           ) : query ? (
             <div className="catalog-state catalog-state--search">
               <Search size={30} />

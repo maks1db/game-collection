@@ -1,11 +1,12 @@
 {
   "slug": "milkuro",
   "title": "Milkuro",
-  "originalTitle": null,
+  "originalTitle": "milkuro",
   "description": "Карточная игра Цутому Дэдзимы с иллюстрациями Сатоси Такахаты. Рассчитана на компанию от двух до четырёх человек; партия длится около 20–30 минут.",
   "authors": [
     "Tsutomu DEJIMA (出嶋 勉)",
-    "Satoshi Takahata (高畑 慧)"
+    "Satoshi Takahata (高畑 慧)",
+    "Tsutomu Dejima (出嶋 勉)"
   ],
   "minPlayers": 2,
   "maxPlayers": 4,
@@ -13,10 +14,23 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2024,
+  "complexity": 1,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.44,
+      "scale": 10,
+      "votes": 180,
+      "url": "https://boardgamegeek.com/boardgame/424957"
+    }
+  ],
   "sources": [
     {
       "site": "Tesera",
@@ -25,12 +39,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/milkuro"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/424957"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_175343.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:14:31.080Z",
   "cover": "milkuro/cover.jpg",
   "gallery": []
 }

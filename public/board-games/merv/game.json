@@ -10,13 +10,25 @@
   "minPlayers": 1,
   "maxPlayers": 4,
   "playTime": 90,
-  "playTimeMax": 120,
+  "playTimeMax": 90,
   "minAge": 14,
   "year": 2020,
+  "complexity": 3.44,
   "categories": [
     "Арабские",
     "Строительство",
-    "Экономика"
+    "Экономика",
+    "Arabian",
+    "City Building",
+    "Economic",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Auction: Turn Order Until Pass",
+    "Contracts",
+    "Modular Board",
+    "Ownership",
+    "Rondel"
   ],
   "ratings": [
     {
@@ -28,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.5,
+      "value": 7.46,
       "scale": 10,
-      "votes": null,
+      "votes": 4837,
       "url": "https://boardgamegeek.com/boardgame/306040"
     },
     {
@@ -45,6 +57,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/merv_the_heart_of_the_silk_road"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/306040"
     }
   ],
   "confidence": "high",
@@ -52,6 +68,7 @@
     "raw-images/IMG_20261206_141624.jpg",
     "raw-images/IMG_20261206_172104.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:13:44.501Z",
   "cover": "merv/cover.jpg",
   "gallery": [
     "merv/gallery-1.jpg"

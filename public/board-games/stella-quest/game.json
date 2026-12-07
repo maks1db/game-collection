@@ -13,8 +13,15 @@
   "playTimeMax": 25,
   "minAge": 10,
   "year": 2024,
+  "complexity": 2.29,
   "categories": [
-    "Карточная"
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Set Collection",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -23,18 +30,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://nastolio.ru/stella_quest/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.63,
+      "scale": 10,
+      "votes": 178,
+      "url": "https://boardgamegeek.com/boardgame/424567"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/stella_quest"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/424567"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175321.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T21:00:31.204Z",
   "cover": "stella-quest/cover.jpg",
   "gallery": []
 }

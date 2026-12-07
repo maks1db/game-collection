@@ -9,15 +9,27 @@
   ],
   "minPlayers": 1,
   "maxPlayers": 5,
-  "playTime": 90,
+  "playTime": 115,
   "playTimeMax": 115,
   "minAge": 14,
   "year": 2016,
+  "complexity": 3.45,
   "categories": [
     "Экономика",
     "Сражения",
     "Научная фантастика",
-    "Строительство"
+    "Строительство",
+    "Economic",
+    "Fighting",
+    "Science Fiction",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Card Play Conflict Resolution",
+    "Contracts",
+    "End Game Bonuses",
+    "Force Commitment"
   ],
   "ratings": [
     {
@@ -29,9 +41,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.09,
       "scale": 10,
-      "votes": null,
+      "votes": 95403,
       "url": "https://boardgamegeek.com/boardgame/169786"
     },
     {
@@ -46,12 +58,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/scythe"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/169786"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172051.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:54:31.791Z",
   "cover": "scythe/cover.jpg",
   "gallery": []
 }

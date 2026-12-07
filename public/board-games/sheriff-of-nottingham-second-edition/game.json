@@ -13,6 +13,7 @@
   "playTimeMax": 60,
   "minAge": 14,
   "year": 2020,
+  "complexity": 1.72,
   "categories": [
     "Блеф",
     "Карточная",
@@ -20,7 +21,19 @@
     "Средневековые",
     "Переговоры",
     "Поп-культура",
-    "Вечеринка"
+    "Вечеринка",
+    "Bluffing",
+    "Card Game",
+    "Humor",
+    "Medieval",
+    "Negotiation"
+  ],
+  "mechanics": [
+    "Bribery",
+    "Hand Management",
+    "Open Drafting",
+    "Role Playing",
+    "Set Collection"
   ],
   "ratings": [
     {
@@ -32,9 +45,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.3,
+      "value": 7.2,
       "scale": 10,
-      "votes": null,
+      "votes": 4420,
       "url": "https://boardgamegeek.com/boardgame/298638"
     }
   ],
@@ -42,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/sheriff_of_nottingham_second_edition"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/298638"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172045.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:57:25.764Z",
   "cover": "sheriff-of-nottingham-second-edition/cover.jpg",
   "gallery": []
 }

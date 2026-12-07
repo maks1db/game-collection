@@ -13,9 +13,20 @@
   "playTimeMax": 30,
   "minAge": 13,
   "year": 2015,
+  "complexity": 3.17,
   "categories": [
     "Карточная",
-    "Распечатай и играй"
+    "Распечатай и играй",
+    "Card Game",
+    "Print & Play"
+  ],
+  "mechanics": [
+    "Follow",
+    "Hand Management",
+    "Multi-Use Cards",
+    "Set Collection",
+    "Team-Based Game",
+    "Variable Phase Order"
   ],
   "ratings": [
     {
@@ -27,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7,
+      "value": 7.04,
       "scale": 10,
-      "votes": null,
+      "votes": 4731,
       "url": "https://boardgamegeek.com/boardgame/175199"
     },
     {
@@ -44,12 +55,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/mottainai"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/175199"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183918.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:17:33.775Z",
   "cover": "mottainai/cover.jpg",
   "gallery": []
 }

@@ -5,7 +5,8 @@
   "description": "Кооперативная игра на основе Техасского холдема. Участники без обсуждения выбирают фишки оценки своих рук и уточняют прогноз по мере открытия общих карт, пытаясь вскрыть три банковских хранилища до трёх срабатываний сигнализации.",
   "authors": [
     "Джон Купер",
-    "Kory Heath"
+    "Kory Heath",
+    "John Cooper"
   ],
   "minPlayers": 3,
   "maxPlayers": 6,
@@ -13,7 +14,17 @@
   "playTimeMax": 20,
   "minAge": 10,
   "year": 2024,
-  "categories": [],
+  "complexity": 1.57,
+  "categories": [
+    "Card Game",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Deduction",
+    "Predictive Bid"
+  ],
   "ratings": [
     {
       "source": "Tesera",
@@ -24,9 +35,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.6,
+      "value": 7.54,
       "scale": 10,
-      "votes": 4699,
+      "votes": 11417,
       "url": "https://boardgamegeek.com/boardgame/411567"
     }
   ],
@@ -34,6 +45,10 @@
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/the-gang/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/411567"
     }
   ],
   "confidence": "high",
@@ -46,6 +61,7 @@
     "raw-images/IMG_20261206_172109.jpg",
     "raw-images/IMG_20261206_172112.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:28:05.562Z",
   "cover": "the-gang/cover.jpg",
   "gallery": []
 }

@@ -3,16 +3,29 @@
   "title": "Поэзия неандертальцев",
   "originalTitle": "Poetry for Neanderthals",
   "description": "Командная игра на объяснение слов, в которой разрешено использовать только односложные слова, а ошибка грозит ударом игрушечной дубинки и потерей очков.",
-  "authors": [],
+  "authors": [
+    "Elan Lee"
+  ],
   "minPlayers": 2,
   "maxPlayers": 12,
   "playTime": 15,
   "playTimeMax": 15,
   "minAge": 7,
   "year": 2020,
+  "complexity": 1.11,
   "categories": [
     "Вечеринка",
-    "Разговорные"
+    "Разговорные",
+    "Humor",
+    "Party Game",
+    "Prehistoric",
+    "Real-time",
+    "Word Game"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Real-Time",
+    "Team-Based Game"
   ],
   "ratings": [
     {
@@ -24,9 +37,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6.7,
+      "value": 6.62,
       "scale": 10,
-      "votes": null,
+      "votes": 4179,
       "url": "https://boardgamegeek.com/boardgame/312786"
     }
   ],
@@ -34,12 +47,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/poetry_for_neanderthals"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/312786"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172040.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:27:04.272Z",
   "cover": "poetry-for-neanderthals/cover.jpg",
   "gallery": []
 }

@@ -12,11 +12,21 @@
   "minPlayers": 1,
   "maxPlayers": 4,
   "playTime": 90,
-  "playTimeMax": 120,
+  "playTimeMax": 90,
   "minAge": 14,
   "year": 2022,
+  "complexity": 3.18,
   "categories": [
-    "Музыка"
+    "Музыка",
+    "Music"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Deck, Bag, and Pool Building",
+    "End Game Bonuses",
+    "Movement Points",
+    "Multi-Use Cards",
+    "Open Drafting"
   ],
   "ratings": [
     {
@@ -28,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.7,
+      "value": 7.6,
       "scale": 10,
-      "votes": null,
+      "votes": 5288,
       "url": "https://boardgamegeek.com/boardgame/348450"
     }
   ],
@@ -38,12 +48,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/lacrimosa"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/348450"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_135707.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:07:30.864Z",
   "cover": "lacrimosa/cover.jpg",
   "gallery": []
 }

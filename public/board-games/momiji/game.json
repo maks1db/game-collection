@@ -14,10 +14,21 @@
   "playTimeMax": 30,
   "minAge": 8,
   "year": 2021,
+  "complexity": 1.83,
   "categories": [
     "Карточная",
     "Память",
-    "Математика"
+    "Математика",
+    "Card Game",
+    "Number"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Memory",
+    "Open Drafting",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Variable Player Powers"
   ],
   "ratings": [
     {
@@ -29,9 +40,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 6.9,
+      "value": 6.71,
       "scale": 10,
-      "votes": null,
+      "votes": 740,
       "url": "https://boardgamegeek.com/boardgame/322282"
     }
   ],
@@ -39,12 +50,17 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/momiji"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/322282"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_181517.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:15:38.691Z",
   "cover": "momiji/cover.jpg",
   "gallery": [
     "momiji/gallery-1.jpg"

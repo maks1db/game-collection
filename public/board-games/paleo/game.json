@@ -6,16 +6,27 @@
   "authors": [
     "Peter Rustemeyer"
   ],
-  "minPlayers": 1,
+  "minPlayers": 2,
   "maxPlayers": 4,
-  "playTime": 60,
-  "playTimeMax": 90,
+  "playTime": 45,
+  "playTimeMax": 60,
   "minAge": 10,
   "year": 2020,
+  "complexity": 2.66,
   "categories": [
     "Доисторические",
     "Карточная",
-    "Исследование"
+    "Исследование",
+    "Card Game",
+    "Exploration",
+    "Prehistoric"
+  ],
+  "mechanics": [
+    "Action / Event",
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Memory",
+    "Scenario / Mission / Campaign Game"
   ],
   "ratings": [
     {
@@ -27,9 +38,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 7.7,
+      "value": 7.64,
       "scale": 10,
-      "votes": null,
+      "votes": 16830,
       "url": "https://boardgamegeek.com/boardgame/300531"
     },
     {
@@ -44,10 +55,15 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/paleo_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/300531"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
+  "bggEnrichedAt": "2026-12-06T20:23:55.832Z",
   "cover": "paleo/cover.jpg",
   "gallery": [
     "paleo/gallery-1.jpg",

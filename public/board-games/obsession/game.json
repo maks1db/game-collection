@@ -10,11 +10,21 @@
   "maxPlayers": 4,
   "playTime": 30,
   "playTimeMax": 90,
-  "minAge": 13,
+  "minAge": 14,
   "year": 2018,
+  "complexity": 3.12,
   "categories": [
     "Экономика",
-    "Индустриальные"
+    "Индустриальные",
+    "Post-Napoleonic"
+  ],
+  "mechanics": [
+    "Action Retrieval",
+    "Closed Drafting",
+    "Deck, Bag, and Pool Building",
+    "Hand Management",
+    "Solo / Solitaire Game",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -26,9 +36,9 @@
     },
     {
       "source": "BoardGameGeek",
-      "value": 8.2,
+      "value": 8.06,
       "scale": 10,
-      "votes": null,
+      "votes": 19226,
       "url": "https://boardgamegeek.com/boardgame/231733"
     },
     {
@@ -43,6 +53,10 @@
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/obsession"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/231733"
     }
   ],
   "confidence": "high",
@@ -52,6 +66,7 @@
     "raw-images/IMG_20261206_172030.jpg",
     "raw-images/IMG_20261206_172109.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:22:00.963Z",
   "cover": "obsession/cover.jpg",
   "gallery": [
     "obsession/gallery-1.jpg"

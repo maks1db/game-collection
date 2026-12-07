@@ -4,21 +4,30 @@
   "originalTitle": "Monster Stunt",
   "description": "Менеджеры собирают команды монстров-пилотов, подбирают машины и изучают трюки, а затем проверяют успех зрелищных выступлений бросками кубиков.",
   "authors": [
-    "Юрий Ямщиков"
+    "Юрий Ямщиков",
+    "Yury Yamshchikov"
   ],
   "minPlayers": 2,
   "maxPlayers": 4,
   "playTime": 45,
   "playTimeMax": 60,
-  "minAge": 10,
+  "minAge": 6,
   "year": 2023,
+  "complexity": 2,
   "categories": [
     "Кубики",
     "Гонка",
     "Карточная",
     "Спорт",
     "Юмор",
-    "Животные"
+    "Животные",
+    "Animals",
+    "Humor",
+    "Sports"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Worker Placement"
   ],
   "ratings": [
     {
@@ -34,18 +43,30 @@
       "scale": 10,
       "votes": null,
       "url": "https://tesera.ru/game/2144184"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.91,
+      "scale": 10,
+      "votes": 17,
+      "url": "https://boardgamegeek.com/boardgame/405565"
     }
   ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/monstr_triuk"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/405565"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172055.jpg"
   ],
+  "bggEnrichedAt": "2026-12-06T20:16:03.335Z",
   "cover": "monster-stunt/cover.jpg",
   "gallery": []
 }
