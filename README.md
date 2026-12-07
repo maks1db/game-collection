@@ -1,66 +1,40 @@
-# Game Collection
+# Полка
 
-## Распознавание фотографий через LM Studio
+Личная коллекция настольных игр с обложками, описаниями, авторами, рейтингами BoardGameGeek, механиками и другими сведениями об играх.
 
-Запустите Local Server в LM Studio и загрузите vision-модель. Затем передайте команде изображение из `raw-images`:
+## Возможности
 
-```bash
-npm run image:read -- raw-images/IMG_20261206_135707.jpg
-```
+- поиск по названию, автору, категории и механике;
+- сортировка по основным характеристикам;
+- обычная и компактная плитка, а также табличное представление;
+- подробная карточка игры с изображениями и ссылками на источники;
+- скачивание коллекции в PDF для каждого представления.
 
-По умолчанию используется API `http://127.0.0.1:1234/v1` и первая не embedding-модель из списка LM Studio. Модель лучше указать явно:
-
-```bash
-npm run image:read -- raw-images/IMG_20261206_135707.jpg --model qwen/qwen3.5-9b
-```
-
-Другой сервер и модель можно задать переменными `LM_STUDIO_URL` и `LM_STUDIO_MODEL`. Команда выводит названия, которые модель смогла прочитать на коробках; результат слабой модели нужно проверять по фотографии.
-
-### Импорт распознанных игр в каталог
-
-Команда `image:import` последовательно ищет каждую игру на Nastolio и при необходимости на Tesera, получает сведения и изображения, создаёт краткое русское описание через ту же модель и сохраняет результат в `public/board-games`:
+## Запуск
 
 ```bash
-npm run image:import -- raw-images/IMG_20261206_135707.jpg --model qwen/qwen3.5-9b
+npm install
+npm run dev
 ```
 
-Сначала рекомендуется выполнить проверку без изменения каталога:
+## Сборка
 
 ```bash
-npm run image:import -- raw-images/IMG_20261206_135707.jpg --dry-run
+npm run build
 ```
 
-Импорт отсекает результаты, похожие на дополнения, пропускает неоднозначные совпадения, не объединяет издания с разными годами и сохраняет существующие описания при повторном запуске. BGG отдельно не запрашивается: используются рейтинги и ссылки BGG, уже опубликованные на Nastolio или Tesera. После импорта автоматически запускается проверка каталога, а итоговый JSON содержит сохранённые игры, пропущенные названия и предупреждения.
+Статический сайт сохраняется в `dist`. Там же создаются три PDF-файла: обычная плитка, компактная плитка и таблица. Для формирования PDF используется установленный Chrome; путь к нему можно задать переменной `CHROME_BIN`.
 
-## React + TypeScript + Vite
+## GitHub Pages
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `tsrs` and editing `.oxlintrc.json`:
-
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
+```bash
+npm run build:pages
 ```
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+Команда собирает сайт и копирует содержимое `dist` в соседний репозиторий `../bgcollection`, сохраняя его служебные файлы.
+
+Для публикации без формирования и копирования PDF:
+
+```bash
+npm run build:pages:no-pdf
+```

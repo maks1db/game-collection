@@ -1,10 +1,10 @@
-import { FolderPlus, Layers3 } from 'lucide-react'
+import { Layers3 } from 'lucide-react'
 
 interface AppHeaderProps {
-  onOpenGuide: () => void
+  activePage: 'collection' | 'game-night'
 }
 
-export function AppHeader({ onOpenGuide }: AppHeaderProps) {
+export function AppHeader({ activePage }: AppHeaderProps) {
   return (
     <header className="app-header">
       <div className="app-header__inner">
@@ -17,22 +17,21 @@ export function AppHeader({ onOpenGuide }: AppHeaderProps) {
           </span>
         </a>
         <nav className="app-nav" aria-label="Основная навигация">
-          <a className="is-active" href="#collection">
+          <a
+            className={activePage === 'collection' ? 'is-active' : ''}
+            href="#collection"
+            aria-current={activePage === 'collection' ? 'page' : undefined}
+          >
             Моя коллекция
           </a>
-          <button type="button" onClick={onOpenGuide}>
-            Как добавить игры
-          </button>
+          <a
+            className={activePage === 'game-night' ? 'is-active' : ''}
+            href="#game-night"
+            aria-current={activePage === 'game-night' ? 'page' : undefined}
+          >
+            Игра на вечер
+          </a>
         </nav>
-        <button
-          type="button"
-          className="header-import"
-          onClick={onOpenGuide}
-          aria-label="Импорт из фото"
-        >
-          <FolderPlus size={17} />
-          <span>Импорт из фото</span>
-        </button>
       </div>
     </header>
   )

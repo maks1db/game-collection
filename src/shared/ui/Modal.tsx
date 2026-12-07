@@ -46,7 +46,7 @@ export function Modal({ title, description, children, onClose, wide = false }: M
             <X size={20} />
           </button>
         </header>
-        {children}
+        <div className="modal__content">{children}</div>
       </section>
     </div>,
     document.body,

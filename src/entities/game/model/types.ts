@@ -38,7 +38,7 @@ export interface Game {
 }
 
 export function getGameAssetUrl(path: string): string {
-  return `/board-games/${path}`
+  return `./board-games/${path}`
 }
 
 export function getRatingScore(game: Game): number | null {

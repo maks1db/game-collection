@@ -38,6 +38,7 @@ function serveGeneratedPdfs(): Plugin {
 }
 
 export default defineConfig({
+  base: './',
   plugins: [serveGeneratedPdfs(), react()],
   build: {
     rollupOptions: {

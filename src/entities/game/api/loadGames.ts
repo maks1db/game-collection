@@ -35,7 +35,7 @@ function parseGame(value: unknown, path: string): Game {
 }
 
 export async function loadGames(signal: AbortSignal): Promise<Game[]> {
-  const value = await fetchJson('/board-games/index.json', signal)
+  const value = await fetchJson('./board-games/index.json', signal)
   if (
     typeof value !== 'object' ||
     value === null ||
@@ -53,7 +53,7 @@ export async function loadGames(signal: AbortSignal): Promise<Game[]> {
       if (typeof path !== 'string' || !/^[a-z0-9-]+\/game\.json$/.test(path)) {
         throw new Error(`index.json: некорректный путь ${String(path)}`)
       }
-      return parseGame(await fetchJson(`/board-games/${path}`, signal), path)
+      return parseGame(await fetchJson(`./board-games/${path}`, signal), path)
     }),
   )
 }

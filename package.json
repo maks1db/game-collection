@@ -6,7 +6,10 @@
   "scripts": {
     "dev": "vite",
     "predev": "npm run build",
-    "build": "npm run build:mcp && tsc -b && vite build && npm run build:pdf",
+    "build": "npm run build:web && npm run build:pdf",
+    "build:web": "npm run build:mcp && tsc -b && vite build",
+    "build:pages": "npm run build && node scripts/copy-pages.mjs",
+    "build:pages:no-pdf": "npm run build:web && node scripts/copy-pages.mjs --no-pdf",
     "build:pdf": "node scripts/build-pdf.mjs",
     "build:mcp": "tsc -p tsconfig.mcp.json",
     "mcp": "npm run build:mcp && node dist-mcp/server.js",

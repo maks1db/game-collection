@@ -2,19 +2,12 @@ import { useMemo, useState } from 'react'
 import {
   AlertCircle,
   ArrowDownToLine,
-  ArrowUpRight,
-  Dices,
-  FolderOpen,
-  FolderPlus,
   Grid3X3,
-  ImagePlus,
   LayoutGrid,
   LoaderCircle,
   RefreshCw,
   Search,
-  Sparkles,
   Table2,
-  UsersRound,
 } from 'lucide-react'
 
 import {
@@ -27,11 +20,10 @@ import {
   type GameSortMode,
 } from '@/entities/game'
 import { downloadCollectionPdf } from '@/shared/lib/download'
-import { formatGameCount, formatGameWord } from '@/shared/lib/format'
+import { formatGameCount } from '@/shared/lib/format'
 import { Button } from '@/shared/ui/Button'
 import { AppHeader } from '@/widgets/app-header/ui/AppHeader'
 import { GameDetailsDialog } from '@/widgets/game-details/ui/GameDetailsDialog'
-import { ImportGuideDialog } from '@/widgets/import-guide/ui/ImportGuideDialog'
 
 type SortMode = GameSortMode
 type ViewMode = 'grid' | 'compact' | 'table'
@@ -43,7 +35,6 @@ export function CollectionPage() {
   const [sortDirection, setSortDirection] = useState<GameSortDirection>('asc')
   const [view, setView] = useState<ViewMode>('grid')
   const [selectedGame, setSelectedGame] = useState<Game | null>(null)
-  const [isGuideOpen, setIsGuideOpen] = useState(false)
 
   const visibleGames = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase('ru')
@@ -89,27 +80,16 @@ export function CollectionPage() {
 
   return (
     <>
-      <AppHeader onOpenGuide={() => setIsGuideOpen(true)} />
+      <AppHeader activePage="collection" />
       <main className="page-shell" id="top">
         <section className="hero">
           <div>
             <p className="eyebrow">
-              <span /> Личная библиотека настолок
+              <span /> Личная коллекция настольных игр
             </p>
             <h1>
               Моя коллекция<span>.</span>
             </h1>
-          </div>
-          <div className="hero__side">
-            <div className="hero__stats">
-              <div>
-                <strong>{games.length}</strong>
-                <span>{formatGameWord(games.length)}</span>
-              </div>
-            </div>
-            <Button icon={<FolderPlus size={18} />} onClick={() => setIsGuideOpen(true)}>
-              Добавить по фото <ArrowUpRight size={16} />
-            </Button>
           </div>
         </section>
 
@@ -119,9 +99,6 @@ export function CollectionPage() {
               <h2>На полке</h2>
               <span>{formatGameCount(games.length)}</span>
             </div>
-            <span className="catalog-path">
-              <FolderOpen size={14} /> public/board-games
-            </span>
           </div>
 
           <div className="collection-toolbar">
@@ -247,28 +224,8 @@ export function CollectionPage() {
               </Button>
             </div>
           ) : (
-            <div className="empty-state">
-              <div className="empty-state__art" aria-hidden="true">
-                <div className="empty-box empty-box--back">
-                  <Dices size={31} />
-                </div>
-                <div className="empty-box empty-box--middle">
-                  <UsersRound size={28} />
-                </div>
-                <div className="empty-box empty-box--front">
-                  <ImagePlus size={34} />
-                </div>
-                <span className="empty-spark empty-spark--one">✦</span>
-                <span className="empty-spark empty-spark--two">✦</span>
-              </div>
-              <h3>Пополним вашу полку?</h3>
-              <p>
-                Добавьте фотографии в <code>raw-images</code>,<br className="desktop-only" /> а
-                остальное сделает project-skill.
-              </p>
-              <Button icon={<Sparkles size={17} />} onClick={() => setIsGuideOpen(true)}>
-                Как импортировать игры
-              </Button>
+            <div className="catalog-state">
+              <h3>Коллекция пуста</h3>
             </div>
           )}
         </section>
@@ -282,7 +239,6 @@ export function CollectionPage() {
       {selectedGame && (
         <GameDetailsDialog game={selectedGame} onClose={() => setSelectedGame(null)} />
       )}
-      {isGuideOpen && <ImportGuideDialog onClose={() => setIsGuideOpen(false)} />}
     </>
   )
 }

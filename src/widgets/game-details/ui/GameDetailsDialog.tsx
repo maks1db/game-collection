@@ -38,7 +38,7 @@ export function GameDetailsDialog({ game, onClose }: GameDetailsDialogProps) {
             </div>
           )}
           {game.confidence === 'low' && (
-            <p>Название на фотографии читалось неуверенно — проверьте карточку.</p>
+            <p>Название и сведения об игре стоит проверить.</p>
           )}
         </div>
         <div className="game-details__content">

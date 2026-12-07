@@ -82,7 +82,7 @@ export function PdfPage() {
           <section className="pdf-sheet" key={pageIndex}>
             <header className="pdf-page__header">
               <div>
-                <p className="pdf-page__eyebrow">Личная библиотека настолок</p>
+                <p className="pdf-page__eyebrow">Личная коллекция настольных игр</p>
                 <h1>
                   Моя коллекция<span>.</span>
                 </h1>
