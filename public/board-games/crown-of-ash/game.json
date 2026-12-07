@@ -1,0 +1,69 @@
+{
+  "slug": "crown-of-ash",
+  "title": "Корона из пепла",
+  "originalTitle": "Crown of Ash",
+  "description": "Лорды-некроманты направляют приспешников добывать ресурсы и золото, восстанавливать сооружения и сражаться за территории. Их цель — контроль над регионами и цитаделью, где обезумевший король охраняет свою корону.",
+  "authors": [
+    "Richard Lawton"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2022,
+  "complexity": 2.5,
+  "categories": [
+    "Фэнтези",
+    "Сражения",
+    "Средневековые",
+    "Мифология",
+    "Строительство",
+    "Fantasy",
+    "Fighting",
+    "Medieval",
+    "Mythology",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Card Play Conflict Resolution",
+    "Deck, Bag, and Pool Building",
+    "Turn Order: Stat-Based",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.35,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/crown_of_ash/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": 537,
+      "url": "https://boardgamegeek.com/boardgame/354307"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/crown_of_ash"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/354307"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:39:28.865Z",
+  "cover": "crown-of-ash/cover.jpg",
+  "gallery": [
+    "crown-of-ash/gallery-1.jpg",
+    "crown-of-ash/gallery-2.jpg"
+  ]
+}

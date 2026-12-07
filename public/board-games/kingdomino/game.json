@@ -1,0 +1,82 @@
+{
+  "slug": "kingdomino",
+  "title": "Лоскутное королевство",
+  "originalTitle": "Kingdomino",
+  "description": "Игроки расширяют королевства прямоугольными участками с разными ландшафтами. Нужно сформировать территорию 5×5 и получить очки за связанные области, соперничая за лучшие доминошки.",
+  "authors": [
+    "Bruno Cathala",
+    "Cyril Bouquet"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 15,
+  "playTimeMax": 25,
+  "minAge": 8,
+  "year": 2016,
+  "complexity": 1.24,
+  "categories": [
+    "Строительство",
+    "Фэнтези",
+    "Средневековые",
+    "Abstract Strategy",
+    "Medieval",
+    "Puzzle",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Enclosure",
+    "Matching",
+    "Open Drafting",
+    "Tile Placement",
+    "Turn Order: Claim Action"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.35,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/kingdomino/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.29,
+      "scale": 10,
+      "votes": 54204,
+      "url": "https://boardgamegeek.com/boardgame/204583"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.49,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/824784"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/kingdomino"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/204583"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171024.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:35:24.023Z",
+  "cover": "kingdomino/cover.jpg",
+  "gallery": [
+    "kingdomino/gallery-1.jpg",
+    "kingdomino/gallery-2.jpg",
+    "kingdomino/gallery-3.jpg",
+    "kingdomino/gallery-4.jpg",
+    "kingdomino/gallery-5.jpg",
+    "kingdomino/gallery-6.jpg",
+    "kingdomino/gallery-7.jpg",
+    "kingdomino/gallery-8.jpg"
+  ]
+}

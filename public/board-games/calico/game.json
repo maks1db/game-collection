@@ -1,0 +1,79 @@
+{
+  "slug": "calico",
+  "title": "Котики",
+  "originalTitle": "Calico",
+  "description": "Игроки собирают лоскутные одеяла из цветных узоров. Комбинации привлекают котиков, группы одного цвета позволяют добавить пуговицы, а особые эскизы задают дополнительные цели и приносят победные очки.",
+  "authors": [
+    "Kevin Russ",
+    "Beth Sobel"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2020,
+  "complexity": 2.2,
+  "categories": [
+    "Абстрактные",
+    "Животные",
+    "Пазл",
+    "Abstract Strategy",
+    "Animals",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Enclosure",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Hexagon Grid",
+    "Open Drafting"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.37,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/calico/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.47,
+      "scale": 10,
+      "votes": 24381,
+      "url": "https://boardgamegeek.com/boardgame/283155"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.57,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1542298"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/calico"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/283155"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:46:54.239Z",
+  "cover": "calico/cover.jpg",
+  "gallery": [
+    "calico/gallery-1.jpg",
+    "calico/gallery-2.jpg",
+    "calico/gallery-3.jpg",
+    "calico/gallery-4.jpg",
+    "calico/gallery-5.jpg",
+    "calico/gallery-6.jpg",
+    "calico/gallery-7.jpg",
+    "calico/gallery-8.jpg"
+  ]
+}

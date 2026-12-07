@@ -1,0 +1,78 @@
+{
+  "slug": "john-company-second-edition",
+  "title": "Джон Компани. Второе издание",
+  "originalTitle": "John Company: Second Edition",
+  "description": "Амбициозные семьи совместно управляют Британской Ост-Индской компанией, используя её должности и ресурсы в личных интересах. Переговоры, займы, карьера и репутация важнее простого обогащения. Версия тщательно переработана для второго издания.",
+  "authors": [
+    "Cole Wehrle",
+    "Jan Lipinski",
+    "Amita Pai",
+    "Drew Wehrle"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 90,
+  "playTimeMax": 240,
+  "minAge": 13,
+  "year": 2022,
+  "complexity": 4.46,
+  "categories": [
+    "Экономика",
+    "Обучающие",
+    "Переговоры",
+    "Политика",
+    "Economic",
+    "Educational",
+    "Negotiation",
+    "Political"
+  ],
+  "mechanics": [
+    "Bribery",
+    "Dice Rolling",
+    "Negotiation",
+    "Push Your Luck",
+    "Simulation"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.08,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/john_company_second_edition/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.22,
+      "scale": 10,
+      "votes": 5946,
+      "url": "https://boardgamegeek.com/boardgame/332686"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/john_company_second_edition"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/332686"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171008.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:26:37.274Z",
+  "cover": "john-company-second-edition/cover.jpg",
+  "gallery": [
+    "john-company-second-edition/gallery-1.jpg",
+    "john-company-second-edition/gallery-2.jpg",
+    "john-company-second-edition/gallery-3.jpg",
+    "john-company-second-edition/gallery-4.jpg",
+    "john-company-second-edition/gallery-5.jpg",
+    "john-company-second-edition/gallery-6.jpg",
+    "john-company-second-edition/gallery-7.jpg",
+    "john-company-second-edition/gallery-8.jpg"
+  ]
+}

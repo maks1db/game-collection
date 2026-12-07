@@ -1,0 +1,78 @@
+{
+  "slug": "dog-park",
+  "title": "Прогулки с собаками",
+  "originalTitle": "Dog Park",
+  "description": "Игроки становятся выгульщиками собак, выбирают питомцев с разными потребностями и маршруты прогулок. Удачный уход приносит репутацию и победные очки.",
+  "authors": [
+    "Dann May",
+    "Lottie Hazell",
+    "Jack Hazell"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 80,
+  "minAge": 10,
+  "year": 2022,
+  "complexity": 2.16,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Point to Point Movement",
+    "Set Collection",
+    "Solo / Solitaire Game",
+    "Track Movement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.21,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/dog_park/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.85,
+      "scale": 10,
+      "votes": 4155,
+      "url": "https://boardgamegeek.com/boardgame/331401"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.91,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1905416"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/dog_park"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/331401"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171008.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:27:20.900Z",
+  "cover": "dog-park/cover.jpg",
+  "gallery": [
+    "dog-park/gallery-1.jpg",
+    "dog-park/gallery-2.jpg",
+    "dog-park/gallery-3.jpg",
+    "dog-park/gallery-4.jpg",
+    "dog-park/gallery-5.jpg",
+    "dog-park/gallery-6.jpg"
+  ]
+}

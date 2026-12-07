@@ -1,0 +1,83 @@
+{
+  "slug": "forest-shuffle",
+  "title": "Смешанный лес",
+  "originalTitle": "Forest Shuffle",
+  "description": "Игроки создают сбалансированную лесную экосистему, высаживают деревья и размещают вокруг них животных, растения и грибы. Выбор карт и учёт предпочтений обитателей приносят победные очки.",
+  "authors": [
+    "Kosch",
+    "Toni Llobet",
+    "Жюдит Пиелла",
+    "Клеменс Франц"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 60,
+  "minAge": 10,
+  "year": 2023,
+  "complexity": 2.23,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Коллекционирование",
+    "Обучающие",
+    "Экология",
+    "Исследование",
+    "Строительство",
+    "Animals",
+    "Card Game",
+    "Educational",
+    "Environmental"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Hand Management",
+    "Layering",
+    "Melding and Splaying",
+    "Multi-Use Cards"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.41,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/forest_shuffle/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.73,
+      "scale": 10,
+      "votes": 24055,
+      "url": "https://boardgamegeek.com/boardgame/391163"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.18,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2242887"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/forest_shuffle"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/391163"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:42:21.350Z",
+  "cover": "forest-shuffle/cover.jpg",
+  "gallery": [
+    "forest-shuffle/gallery-1.jpg",
+    "forest-shuffle/gallery-2.jpg",
+    "forest-shuffle/gallery-3.jpg",
+    "forest-shuffle/gallery-4.jpg",
+    "forest-shuffle/gallery-5.jpg"
+  ]
+}

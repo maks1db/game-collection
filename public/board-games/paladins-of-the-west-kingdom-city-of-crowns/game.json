@@ -1,0 +1,76 @@
+{
+  "slug": "paladins-of-the-west-kingdom-city-of-crowns",
+  "title": "Паладины западного королевства. Город корон",
+  "originalTitle": "Paladins of the West Kingdom: City of Crowns",
+  "description": "Дополнение к «Паладинам западного королевства» о переговорах с герцогами, баронами и графами. Оно расширяет общее поле и планшеты игроков, добавляет новый ресурс и действия для защиты города.",
+  "authors": [
+    "Shem Phillips",
+    "S J Macdonald",
+    "Mihajlo Dimitrievski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2021,
+  "complexity": 4.12,
+  "categories": [
+    "Средневековые",
+    "Expansion for Base-game"
+  ],
+  "mechanics": [
+    "Market",
+    "Open Drafting",
+    "Set Collection",
+    "Worker Placement",
+    "Worker Placement, Different Worker Types"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.57,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/paladins_of_the_west_kingdom_city_of_crowns/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.14,
+      "scale": 10,
+      "votes": 1361,
+      "url": "https://boardgamegeek.com/boardgame/317980"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1733504"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/paladins_of_the_west_kingdom_city_of_crowns"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/317980"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171008.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:25:08.495Z",
+  "cover": "paladins-of-the-west-kingdom-city-of-crowns/cover.jpg",
+  "gallery": [
+    "paladins-of-the-west-kingdom-city-of-crowns/gallery-1.jpg",
+    "paladins-of-the-west-kingdom-city-of-crowns/gallery-2.jpg",
+    "paladins-of-the-west-kingdom-city-of-crowns/gallery-3.jpg",
+    "paladins-of-the-west-kingdom-city-of-crowns/gallery-4.jpg",
+    "paladins-of-the-west-kingdom-city-of-crowns/gallery-5.jpg",
+    "paladins-of-the-west-kingdom-city-of-crowns/gallery-6.jpg"
+  ]
+}

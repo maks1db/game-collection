@@ -1,0 +1,64 @@
+{
+  "slug": "trickerion-legends-of-illusion-bundle-edition",
+  "title": "Трикерион. Искусство иллюзии. Полное издание",
+  "originalTitle": "Trickerion: Legends of Illusion. Bundle edition",
+  "description": "Полное издание стратегии об иллюзионистах, которые нанимают помощников, осваивают трюки и готовят выступления ради славы. Включает базовую игру, дополнения «Академия Далгарда», «Расцвет технологий» и «Дары Далгарда», одиночный режим и ранее выпущенные модули.",
+  "authors": [
+    "Виктор Петер",
+    "Ричард Аманн",
+    "Richard Ámann",
+    "Viktor Péter"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 180,
+  "minAge": 14,
+  "year": 2019,
+  "complexity": 4.48,
+  "categories": [
+    "Производство",
+    "Изобретения",
+    "Культура / искусство",
+    "Магия",
+    "Post-Napoleonic"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Action Queue",
+    "Catch the Leader",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 8.32,
+      "scale": 10,
+      "votes": 129,
+      "url": "https://tesera.ru/game/trickerion-legends-of-illusion-bundle-edition/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.71,
+      "scale": 10,
+      "votes": 3220,
+      "url": "https://boardgamegeek.com/boardgame/255668"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/trickerion-legends-of-illusion-bundle-edition/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/255668"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:15:15.680Z",
+  "cover": "trickerion-legends-of-illusion-bundle-edition/cover.jpg",
+  "gallery": []
+}

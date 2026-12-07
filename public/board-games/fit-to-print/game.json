@@ -1,0 +1,80 @@
+{
+  "slug": "fit-to-print",
+  "title": "Срочно в номер",
+  "originalTitle": "Fit to Print",
+  "description": "Редакторы газет в реальном времени выбирают статьи, фотографии и рекламу, а затем верстают полосы из жетонов. За три игровых дня нужно выпускать новости, умещать материалы в макет и зарабатывать репутацию.",
+  "authors": [
+    "Peter McPherson",
+    "Ian O'Toole"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2023,
+  "complexity": 2.12,
+  "categories": [
+    "Абстрактные",
+    "Животные",
+    "Пазл",
+    "В реальном времени",
+    "Animals",
+    "Puzzle",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "End Game Bonuses",
+    "Grid Coverage",
+    "Pattern Building",
+    "Real-Time"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.35,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/fit_to_print/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.29,
+      "scale": 10,
+      "votes": 4490,
+      "url": "https://boardgamegeek.com/boardgame/352574"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.59,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1993157"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/fit_to_print"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/352574"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171021.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:34:38.248Z",
+  "cover": "fit-to-print/cover.jpg",
+  "gallery": [
+    "fit-to-print/gallery-1.jpg",
+    "fit-to-print/gallery-2.jpg",
+    "fit-to-print/gallery-3.jpg",
+    "fit-to-print/gallery-4.jpg",
+    "fit-to-print/gallery-5.jpg",
+    "fit-to-print/gallery-6.jpg"
+  ]
+}

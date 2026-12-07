@@ -1,0 +1,90 @@
+{
+  "slug": "tainted-grail-the-fall-of-avalon",
+  "title": "Осквернённый Грааль. Падение Авалона",
+  "originalTitle": "Tainted Grail: The Fall of Avalon",
+  "description": "Кооперативная приключенческая игра об исследовании мистического Авалона. Герои путешествуют по открытому миру, принимают решения, развивают характеристики и ведут схватки и переговоры с помощью карт.",
+  "authors": [
+    "Krzysztof Piskorski",
+    "Marcin Świerkot",
+    "Piotr Foksowicz",
+    "Ewa Labak",
+    "Piotr Gacek"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2019,
+  "complexity": 3.38,
+  "categories": [
+    "Приключения",
+    "Исследование",
+    "Фэнтези",
+    "Средневековые",
+    "Мифология",
+    "Путешествия",
+    "Книга",
+    "Миниатюры",
+    "Ужас",
+    "Adventure",
+    "Exploration",
+    "Fantasy",
+    "Fighting",
+    "Mature / Adult"
+  ],
+  "mechanics": [
+    "Area Movement",
+    "Campaign / Battle Card Driven",
+    "Cooperative Game",
+    "Deck, Bag, and Pool Building",
+    "Dice Rolling"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.27,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/tainted_grail_the_fall_of_avalon/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.02,
+      "scale": 10,
+      "votes": 14372,
+      "url": "https://boardgamegeek.com/boardgame/264220"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1341302"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tainted_grail_the_fall_of_avalon"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/264220"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:13:59.734Z",
+  "cover": "tainted-grail-the-fall-of-avalon/cover.jpg",
+  "gallery": [
+    "tainted-grail-the-fall-of-avalon/gallery-1.jpg",
+    "tainted-grail-the-fall-of-avalon/gallery-2.jpg",
+    "tainted-grail-the-fall-of-avalon/gallery-3.jpg",
+    "tainted-grail-the-fall-of-avalon/gallery-4.jpg",
+    "tainted-grail-the-fall-of-avalon/gallery-5.jpg",
+    "tainted-grail-the-fall-of-avalon/gallery-6.jpg",
+    "tainted-grail-the-fall-of-avalon/gallery-7.jpg",
+    "tainted-grail-the-fall-of-avalon/gallery-8.jpg"
+  ]
+}

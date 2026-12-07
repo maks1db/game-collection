@@ -1,0 +1,70 @@
+{
+  "slug": "hadrians-wall",
+  "title": "Вал Адриана",
+  "originalTitle": "Hadrian's Wall",
+  "description": "Игроки руководят римскими полководцами, строящими форт и пограничную стену. За шесть раундов они развивают поселение, организуют оборону и быт, стараясь заслужить известность и признание императора.",
+  "authors": [
+    "Bobby Hill"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2020,
+  "complexity": 3.17,
+  "categories": [
+    "Древность",
+    "Строительство",
+    "Ancient",
+    "City Building"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Paper-and-Pencil",
+    "Solo / Solitaire Game",
+    "Tech Trees / Tech Tracks"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.52,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/hadrians_wall/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.86,
+      "scale": 10,
+      "votes": 11087,
+      "url": "https://boardgamegeek.com/boardgame/304783"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1729186"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/hadrians_wall"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/304783"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171002.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:23:12.572Z",
+  "cover": "hadrians-wall/cover.jpg",
+  "gallery": [
+    "hadrians-wall/gallery-1.jpg"
+  ]
+}

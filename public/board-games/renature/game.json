@@ -1,0 +1,77 @@
+{
+  "slug": "renature",
+  "title": "Расцвет",
+  "originalTitle": "Renature",
+  "description": "Игроки восстанавливают лесную долину, высаживают растения и размещают животных возле ручьёв. Простые действия с деревянными доминошками складываются в соревнование за плодородные территории.",
+  "authors": [
+    "Wolfgang Kramer",
+    "Michael Kiesling",
+    "Dennis Lohausen"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 60,
+  "minAge": 8,
+  "year": 2020,
+  "complexity": 2.21,
+  "categories": [
+    "Животные",
+    "Environmental"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Enclosure",
+    "Hand Management",
+    "Tile Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.78,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/renature/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.08,
+      "scale": 10,
+      "votes": 3205,
+      "url": "https://boardgamegeek.com/boardgame/300001"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.03,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1747038"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/renature"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/300001"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171014.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:30:22.752Z",
+  "cover": "renature/cover.jpg",
+  "gallery": [
+    "renature/gallery-1.jpg",
+    "renature/gallery-2.jpg",
+    "renature/gallery-3.jpg",
+    "renature/gallery-4.jpg",
+    "renature/gallery-5.jpg",
+    "renature/gallery-6.jpg",
+    "renature/gallery-7.jpg",
+    "renature/gallery-8.jpg"
+  ]
+}

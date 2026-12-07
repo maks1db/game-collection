@@ -1,0 +1,78 @@
+{
+  "slug": "fuse-countdown",
+  "title": "Fuse. Обратный Отсчёт",
+  "originalTitle": "Fuse Countdown",
+  "description": "Кооперативная игра в реальном времени о бортовых инженерах, спасающих космический корабль. За десять минут игроки используют кубики для выполнения заданий на картах, обмениваются ресурсами и стараются действовать слаженно.",
+  "authors": [
+    "Kane Klenko"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 10,
+  "playTimeMax": 10,
+  "minAge": 14,
+  "year": 2022,
+  "complexity": 2,
+  "categories": [
+    "Кубики",
+    "В реальном времени",
+    "Action / Dexterity",
+    "Dice",
+    "Real-time",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Cooperative Game",
+    "Dice Rolling",
+    "Die Icon Resolution",
+    "Elapsed Real Time Ending",
+    "Open Drafting"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.23,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/fuse_countdown/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.44,
+      "scale": 10,
+      "votes": 546,
+      "url": "https://boardgamegeek.com/boardgame/369993"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.42,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2130323"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/fuse_countdown"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/369993"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:38:48.204Z",
+  "cover": "fuse-countdown/cover.jpg",
+  "gallery": [
+    "fuse-countdown/gallery-1.jpg",
+    "fuse-countdown/gallery-2.jpg",
+    "fuse-countdown/gallery-3.jpg",
+    "fuse-countdown/gallery-4.jpg",
+    "fuse-countdown/gallery-5.jpg",
+    "fuse-countdown/gallery-6.jpg",
+    "fuse-countdown/gallery-7.jpg",
+    "fuse-countdown/gallery-8.jpg"
+  ]
+}

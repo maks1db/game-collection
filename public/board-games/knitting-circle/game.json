@@ -1,0 +1,73 @@
+{
+  "slug": "knitting-circle",
+  "title": "Клубочки",
+  "originalTitle": "Knitting Circle",
+  "description": "Самостоятельное продолжение «Котиков» о вязании уютной одежды. Игроки выбирают пряжу из общей корзины, подбирают выкройки и пуговицы, выполняют цели и могут позвать на помощь кошку.",
+  "authors": [
+    "Shawn Stankewich",
+    "Beth Sobel",
+    "Emily Vincent"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2025,
+  "complexity": 2.11,
+  "categories": [
+    "Абстрактные",
+    "Животные",
+    "Пазл",
+    "Abstract Strategy",
+    "Animals",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Chaining",
+    "Contracts",
+    "End Game Bonuses",
+    "Market",
+    "Matching"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.19,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/knitting_circle/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.38,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2372556"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.27,
+      "scale": 10,
+      "votes": 1187,
+      "url": "https://boardgamegeek.com/boardgame/421606"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/knitting_circle"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/421606"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:43:44.157Z",
+  "cover": "knitting-circle/cover.jpg",
+  "gallery": [
+    "knitting-circle/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "joan-of-arc-the-orleans-draw-and-write",
+  "title": "Орлеан. Жанна д’Арк",
+  "originalTitle": "Joan of Arc: The Orleans Draw and Write",
+  "description": "Игроки набирают подданных и используют их свойства, чтобы путешествовать по Франции, собирать товары, строить здания и развивать торговлю. Это draw-and-write-версия «Орлеана» с одиночным режимом.",
+  "authors": [
+    "Reiner Stockhausen",
+    "Klemens Franz",
+    "Ryan Hendrickson"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 12,
+  "year": 2022,
+  "complexity": 2.41,
+  "categories": [
+    "Ренессанс",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Action Drafting",
+    "Paper-and-Pencil"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.81,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/joan_of_arc_the_orleans_draw_and_write/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.17,
+      "scale": 10,
+      "votes": 1815,
+      "url": "https://boardgamegeek.com/boardgame/364641"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.45,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2093589"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/joan_of_arc_the_orleans_draw_and_write"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/364641"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171021.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:33:08.241Z",
+  "cover": "joan-of-arc-the-orleans-draw-and-write/cover.jpg",
+  "gallery": [
+    "joan-of-arc-the-orleans-draw-and-write/gallery-1.jpg",
+    "joan-of-arc-the-orleans-draw-and-write/gallery-2.jpg",
+    "joan-of-arc-the-orleans-draw-and-write/gallery-3.jpg",
+    "joan-of-arc-the-orleans-draw-and-write/gallery-4.jpg",
+    "joan-of-arc-the-orleans-draw-and-write/gallery-5.jpg",
+    "joan-of-arc-the-orleans-draw-and-write/gallery-6.jpg",
+    "joan-of-arc-the-orleans-draw-and-write/gallery-7.jpg",
+    "joan-of-arc-the-orleans-draw-and-write/gallery-8.jpg"
+  ]
+}

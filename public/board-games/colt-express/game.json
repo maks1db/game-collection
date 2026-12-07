@@ -1,0 +1,83 @@
+{
+  "slug": "colt-express",
+  "title": "Кольт Экспресс",
+  "originalTitle": "Colt Express",
+  "description": "Бандиты заранее программируют действия, перемещаются по вагонам и крышам поезда, стреляют друг в друга и собирают добычу. Побеждает тот, кто лучше справится с хаосом ограбления.",
+  "authors": [
+    "Christophe Raimbault",
+    "Ian Parovel",
+    "Jordi Valbuena"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2014,
+  "complexity": 1.83,
+  "categories": [
+    "Дикий запад",
+    "Сражения",
+    "Поезда",
+    "American West",
+    "Bluffing",
+    "Fighting",
+    "Trains"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Hand Management",
+    "Memory",
+    "Programmed Movement",
+    "Take That"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.28,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/colt_express/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": 36120,
+      "url": "https://boardgamegeek.com/boardgame/158899"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.71,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/422064"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/colt_express"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/158899"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171014.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:29:36.175Z",
+  "cover": "colt-express/cover.jpg",
+  "gallery": [
+    "colt-express/gallery-1.jpg",
+    "colt-express/gallery-2.jpg",
+    "colt-express/gallery-3.jpg",
+    "colt-express/gallery-4.jpg",
+    "colt-express/gallery-5.jpg",
+    "colt-express/gallery-6.jpg",
+    "colt-express/gallery-7.jpg",
+    "colt-express/gallery-8.jpg"
+  ]
+}

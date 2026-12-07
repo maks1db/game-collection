@@ -1,0 +1,83 @@
+{
+  "slug": "civolution",
+  "title": "Civolution",
+  "originalTitle": "Civolution",
+  "description": "Игроки выступают местными божествами и ведут цивилизации через четыре эры, развивая культуру, технологии и эволюционные адаптации. Выбор кубиков запускает действия в разветвлённой системе развития, предлагая множество стратегий.",
+  "authors": [
+    "Stefan Feld",
+    "Dennis Lohausen"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 180,
+  "minAge": 14,
+  "year": 2024,
+  "complexity": 4.27,
+  "categories": [
+    "Цивилизации",
+    "Кубики",
+    "Экономика",
+    "Исследование",
+    "Научная фантастика",
+    "Civilization",
+    "Dice",
+    "Economic",
+    "Exploration",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Area Movement",
+    "Dice Rolling",
+    "Events",
+    "Income",
+    "Modular Board"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.13,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/civolution/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.18,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2271266"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.16,
+      "scale": 10,
+      "votes": 7101,
+      "url": "https://boardgamegeek.com/boardgame/400602"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/civolution"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/400602"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:40:15.756Z",
+  "cover": "civolution/cover.jpg",
+  "gallery": [
+    "civolution/gallery-1.jpg",
+    "civolution/gallery-2.jpg",
+    "civolution/gallery-3.jpg",
+    "civolution/gallery-4.jpg",
+    "civolution/gallery-5.jpg",
+    "civolution/gallery-6.jpg",
+    "civolution/gallery-7.jpg",
+    "civolution/gallery-8.jpg"
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "slug": "durian",
+  "title": "DURIAN",
+  "originalTitle": "Durian",
+  "description": "Сотрудники фруктовой лавки принимают заказы, не проверив новые запасы. Игрокам нужно замечать чужие ошибки и следить за избытком заказов, не привлекая внимание гориллы-управляющего и её задиристых братьев.",
+  "authors": [
+    "Masato Uesugi"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 7,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 7,
+  "year": 2020,
+  "complexity": 1.12,
+  "categories": [
+    "Блеф",
+    "Карточная",
+    "Вечеринка",
+    "Дедукция",
+    "Животные",
+    "Animals",
+    "Bluffing",
+    "Card Game",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Hand Management",
+    "Push Your Luck"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.14,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/durian/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.88,
+      "scale": 10,
+      "votes": 2063,
+      "url": "https://boardgamegeek.com/boardgame/307963"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.66,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1878732"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/durian"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/307963"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:37:37.090Z",
+  "cover": "durian/cover.jpg",
+  "gallery": [
+    "durian/gallery-1.jpg",
+    "durian/gallery-2.jpg",
+    "durian/gallery-3.jpg",
+    "durian/gallery-4.jpg"
+  ]
+}

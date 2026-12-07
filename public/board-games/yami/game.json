@@ -1,0 +1,73 @@
+{
+  "slug": "yami",
+  "title": "Ями",
+  "originalTitle": "Yami",
+  "description": "Игроки с помощью лесных духов освобождают королевство Какапо от лиан и тумана. 22 миссии сочетают взятки и размещение полимино, а фазы луны меняют ограничения и усложняют задания.",
+  "authors": [
+    "Anthony Perone",
+    "Makoto Takami (たかみまこと)",
+    "Hiroki Ohba",
+    "Ryoji Suzuki",
+    "Hiraku Tezuka"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2026,
+  "complexity": 2.25,
+  "categories": [
+    "Приключения",
+    "Дедукция",
+    "Исследование",
+    "Фэнтези",
+    "Компьютерная игра",
+    "Adventure",
+    "Deduction",
+    "Exploration",
+    "Fantasy",
+    "Video Game Theme"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Deduction",
+    "Real-Time",
+    "Scenario / Mission / Campaign Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.58,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/yami_2/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.41,
+      "scale": 10,
+      "votes": 146,
+      "url": "https://boardgamegeek.com/boardgame/452684"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/yami_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/452684"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:43:03.323Z",
+  "cover": "yami/cover.jpg",
+  "gallery": [
+    "yami/gallery-1.jpg",
+    "yami/gallery-2.jpg"
+  ]
+}

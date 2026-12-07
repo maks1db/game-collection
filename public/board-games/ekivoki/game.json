@@ -1,0 +1,80 @@
+{
+  "slug": "ekivoki",
+  "title": "Экивоки",
+  "originalTitle": "Экивоки",
+  "description": "Командная разговорная игра, в которой слова нужно объяснять, рисовать, показывать жестами, петь или лепить. Чем быстрее другие игроки поймут задание, тем больше очков получит участник.",
+  "authors": [
+    "Olga Yakimuk"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 16,
+  "playTime": 40,
+  "playTimeMax": 60,
+  "minAge": 16,
+  "year": 2013,
+  "complexity": 1.4,
+  "categories": [
+    "Вечеринка",
+    "Гонка",
+    "Поп-культура",
+    "Разговорные",
+    "Party Game",
+    "Racing",
+    "Trivia",
+    "Word Game"
+  ],
+  "mechanics": [
+    "Acting",
+    "Point to Point Movement",
+    "Team-Based Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.23,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/ekivoki/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.36,
+      "scale": 10,
+      "votes": 349,
+      "url": "https://boardgamegeek.com/boardgame/297864"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.26,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/336962"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/ekivoki"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/297864"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171008.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:28:50.693Z",
+  "cover": "ekivoki/cover.jpg",
+  "gallery": [
+    "ekivoki/gallery-1.jpg",
+    "ekivoki/gallery-2.jpg",
+    "ekivoki/gallery-3.jpg",
+    "ekivoki/gallery-4.jpg",
+    "ekivoki/gallery-5.jpg",
+    "ekivoki/gallery-6.jpg",
+    "ekivoki/gallery-7.jpg",
+    "ekivoki/gallery-8.jpg"
+  ]
+}

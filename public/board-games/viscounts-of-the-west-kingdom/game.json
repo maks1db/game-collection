@@ -1,0 +1,78 @@
+{
+  "slug": "viscounts-of-the-west-kingdom",
+  "title": "Виконты Западного Королевства",
+  "originalTitle": "Viscounts of the West Kingdom",
+  "description": "Виконты путешествуют по королевству на закате правления короля, расширяют влияние и собирают горожан с полезными способностями. Победные очки приносят здания, манускрипты, работы в замке и новые земли.",
+  "authors": [
+    "Shem Phillips",
+    "S J Macdonald",
+    "Mihajlo Dimitrievski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 12,
+  "year": 2020,
+  "complexity": 3.46,
+  "categories": [
+    "Средневековые",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Deck, Bag, and Pool Building",
+    "End Game Bonuses",
+    "Hand Management",
+    "King of the Hill"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.54,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/viscounts_of_the_west_kingdom/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.79,
+      "scale": 10,
+      "votes": 11904,
+      "url": "https://boardgamegeek.com/boardgame/296151"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.84,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1580231"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/viscounts_of_the_west_kingdom"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/296151"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171002.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:24:03.388Z",
+  "cover": "viscounts-of-the-west-kingdom/cover.jpg",
+  "gallery": [
+    "viscounts-of-the-west-kingdom/gallery-1.jpg",
+    "viscounts-of-the-west-kingdom/gallery-2.jpg",
+    "viscounts-of-the-west-kingdom/gallery-3.jpg",
+    "viscounts-of-the-west-kingdom/gallery-4.jpg",
+    "viscounts-of-the-west-kingdom/gallery-5.jpg",
+    "viscounts-of-the-west-kingdom/gallery-6.jpg",
+    "viscounts-of-the-west-kingdom/gallery-7.jpg",
+    "viscounts-of-the-west-kingdom/gallery-8.jpg"
+  ]
+}

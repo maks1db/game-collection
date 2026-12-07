@@ -1,0 +1,83 @@
+{
+  "slug": "fast-sloths",
+  "title": "Форсаж ленивцев",
+  "originalTitle": "Fast Sloths",
+  "description": "Ленивцы хотят добраться до сочных листьев, но не желают тратить силы на передвижение. Игроки используют других животных как транспорт и стараются первыми объесть деревья в этой необычной гонке.",
+  "authors": [
+    "Friedemann Friese",
+    "Harald Lieske"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 8,
+  "year": 2019,
+  "complexity": 2.23,
+  "categories": [
+    "Животные",
+    "Гонка",
+    "Перевозки",
+    "Путешествия",
+    "Animals",
+    "Transportation",
+    "Travel"
+  ],
+  "mechanics": [
+    "Grid Movement",
+    "Hand Management",
+    "Hexagon Grid",
+    "Modular Board",
+    "Pick-up and Deliver",
+    "Race"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.77,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/fast_sloths/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.12,
+      "scale": 10,
+      "votes": 2060,
+      "url": "https://boardgamegeek.com/boardgame/277597"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.43,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1549517"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/fast_sloths"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/277597"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171014.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:31:08.743Z",
+  "cover": "fast-sloths/cover.jpg",
+  "gallery": [
+    "fast-sloths/gallery-1.jpg",
+    "fast-sloths/gallery-2.jpg",
+    "fast-sloths/gallery-3.jpg",
+    "fast-sloths/gallery-4.jpg",
+    "fast-sloths/gallery-5.jpg",
+    "fast-sloths/gallery-6.jpg",
+    "fast-sloths/gallery-7.jpg",
+    "fast-sloths/gallery-8.jpg"
+  ]
+}

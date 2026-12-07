@@ -1,0 +1,69 @@
+{
+  "slug": "the-isle-of-cats",
+  "title": "Остров кошек",
+  "originalTitle": "The Isle of Cats",
+  "description": "Игроки спасают котов с острова, покупают корзины и карты за запасы рыбы и размещают на корабле фигурки-полимино. Личные и общие цели приносят очки, а конкуренция за карты и питомцев влияет на планы.",
+  "authors": [
+    "Frank West"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 8,
+  "year": 2020,
+  "complexity": 2.37,
+  "categories": [
+    "Фигуры",
+    "Головоломки",
+    "Животные / природа",
+    "Абстрактная",
+    "Animals",
+    "Fantasy",
+    "Nautical",
+    "Pirates",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "Grid Coverage",
+    "Hidden Victory Points",
+    "Income",
+    "Open Drafting"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.81,
+      "scale": 10,
+      "votes": 575,
+      "url": "https://tesera.ru/game/The-Isle-of-Cats/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": 25924,
+      "url": "https://boardgamegeek.com/boardgame/281259"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/The-Isle-of-Cats/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/281259"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171021.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:33:47.162Z",
+  "cover": "the-isle-of-cats/cover.jpg",
+  "gallery": [
+    "the-isle-of-cats/gallery-1.jpg"
+  ]
+}

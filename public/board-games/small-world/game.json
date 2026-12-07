@@ -1,0 +1,82 @@
+{
+  "slug": "small-world",
+  "title": "Маленький мир",
+  "originalTitle": "Small World",
+  "description": "Сказочные народы с уникальными способностями сражаются за территории тесного мира. Игроки завоёвывают регионы, получают за них монеты и вовремя приводят ослабевшие народы в упадок, чтобы выбрать новые.",
+  "authors": [
+    "Philippe Keyaerts",
+    "Cyrille Daujean",
+    "Miguel Coimbra"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 80,
+  "minAge": 8,
+  "year": 2009,
+  "complexity": 2.34,
+  "categories": [
+    "Фэнтези",
+    "Сражения",
+    "Строительство",
+    "Fantasy",
+    "Fighting",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Area Movement",
+    "Dice Rolling",
+    "Hidden Victory Points",
+    "Increase Value of Unchosen Resources"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.19,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/small_world/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.19,
+      "scale": 10,
+      "votes": 75704,
+      "url": "https://boardgamegeek.com/boardgame/40692"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.74,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2386"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/small_world"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/40692"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171008.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:25:50.812Z",
+  "cover": "small-world/cover.jpg",
+  "gallery": [
+    "small-world/gallery-1.jpg",
+    "small-world/gallery-2.jpg",
+    "small-world/gallery-3.jpg",
+    "small-world/gallery-4.jpg",
+    "small-world/gallery-5.jpg",
+    "small-world/gallery-6.jpg",
+    "small-world/gallery-7.jpg",
+    "small-world/gallery-8.jpg"
+  ]
+}

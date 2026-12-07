@@ -1,0 +1,67 @@
+{
+  "slug": "next-station-london",
+  "title": "Следующая станция. Лондон",
+  "originalTitle": "Next Station: London",
+  "description": "Игроки проектируют на карте Лондона сеть из четырёх линий метро. Нужно соединять станции, учитывать туристические объекты и требования городской администрации, чтобы заработать больше очков.",
+  "authors": [
+    "Matthew Dunstan",
+    "Maxime Morin"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 25,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2022,
+  "complexity": 1.49,
+  "categories": [
+    "Строительство",
+    "Поезда",
+    "City Building",
+    "Trains"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Connections",
+    "End Game Bonuses",
+    "Line Drawing",
+    "Network and Route Building",
+    "Paper-and-Pencil"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.16,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/next_station_london/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.4,
+      "scale": 10,
+      "votes": 8057,
+      "url": "https://boardgamegeek.com/boardgame/353545"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/next_station_london"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/353545"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:45:33.914Z",
+  "cover": "next-station-london/cover.jpg",
+  "gallery": [
+    "next-station-london/gallery-1.jpg",
+    "next-station-london/gallery-2.jpg",
+    "next-station-london/gallery-3.jpg",
+    "next-station-london/gallery-4.jpg"
+  ]
+}

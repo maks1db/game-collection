@@ -1,0 +1,79 @@
+{
+  "slug": "paladins-of-the-west-kingdom",
+  "title": "Паладины западного королевства",
+  "originalTitle": "Paladins of the West Kingdom",
+  "description": "Игроки становятся вассалами короля и защищают границы королевства. Они выстраивают последовательности действий, укрепляют земли, привлекают помощников и соревнуются в вкладе в оборону страны.",
+  "authors": [
+    "Shem Phillips",
+    "S J Macdonald",
+    "Mihajlo Dimitrievski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2019,
+  "complexity": 3.7,
+  "categories": [
+    "Средневековые",
+    "Medieval"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Market",
+    "Open Drafting",
+    "Solo / Solitaire Game",
+    "Worker Placement",
+    "Worker Placement, Different Worker Types"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.62,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/paladins_of_the_west_kingdom/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.95,
+      "scale": 10,
+      "votes": 21255,
+      "url": "https://boardgamegeek.com/boardgame/266810"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.93,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1362870"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/paladins_of_the_west_kingdom"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/266810"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171002.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:22:10.642Z",
+  "cover": "paladins-of-the-west-kingdom/cover.jpg",
+  "gallery": [
+    "paladins-of-the-west-kingdom/gallery-1.jpg",
+    "paladins-of-the-west-kingdom/gallery-2.jpg",
+    "paladins-of-the-west-kingdom/gallery-3.jpg",
+    "paladins-of-the-west-kingdom/gallery-4.jpg",
+    "paladins-of-the-west-kingdom/gallery-5.jpg",
+    "paladins-of-the-west-kingdom/gallery-6.jpg",
+    "paladins-of-the-west-kingdom/gallery-7.jpg",
+    "paladins-of-the-west-kingdom/gallery-8.jpg"
+  ]
+}

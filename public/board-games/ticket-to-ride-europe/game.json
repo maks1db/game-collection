@@ -1,0 +1,79 @@
+{
+  "slug": "ticket-to-ride-europe",
+  "title": "Билет на поезд. Европа",
+  "originalTitle": "Ticket to Ride: Europe",
+  "description": "Игроки прокладывают железнодорожные маршруты между городами Европы, соединяют пункты назначения и зарабатывают очки за составы. Эта версия добавляет паромы, тоннели, вокзалы и дальние маршруты.",
+  "authors": [
+    "Alan R. Moon",
+    "Cyrille Daujean",
+    "Julien Delval"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 8,
+  "year": 2005,
+  "complexity": 1.92,
+  "categories": [
+    "Поезда",
+    "Trains"
+  ],
+  "mechanics": [
+    "Connections",
+    "Contracts",
+    "End Game Bonuses",
+    "Hand Management",
+    "Network and Route Building"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.58,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/ticket_to_ride_europe/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.52,
+      "scale": 10,
+      "votes": 87313,
+      "url": "https://boardgamegeek.com/boardgame/14996"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.73,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1700"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/ticket_to_ride_europe"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/14996"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171014.jpg",
+    "raw-images/IMG_20261207_171021.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:31:57.607Z",
+  "cover": "ticket-to-ride-europe/cover.jpg",
+  "gallery": [
+    "ticket-to-ride-europe/gallery-1.jpg",
+    "ticket-to-ride-europe/gallery-2.jpg",
+    "ticket-to-ride-europe/gallery-3.jpg",
+    "ticket-to-ride-europe/gallery-4.jpg",
+    "ticket-to-ride-europe/gallery-5.jpg",
+    "ticket-to-ride-europe/gallery-6.jpg",
+    "ticket-to-ride-europe/gallery-7.jpg",
+    "ticket-to-ride-europe/gallery-8.jpg"
+  ]
+}

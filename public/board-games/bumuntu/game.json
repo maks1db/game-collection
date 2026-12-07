@@ -1,0 +1,73 @@
+{
+  "slug": "bumuntu",
+  "title": "Бумунту",
+  "originalTitle": "Bumúntú",
+  "description": "Лидеры племён путешествуют по джунглям, следуя советам мудрых животных и заслуживая их благосклонность. Особенности перемещения, собираемые жетоны и меняющаяся шкала расположения животных формируют тактические решения.",
+  "authors": [
+    "Tim Blank",
+    "Michael Parla"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 8,
+  "year": 2019,
+  "complexity": 1.82,
+  "categories": [
+    "Абстрактные",
+    "Животные",
+    "Обучающие",
+    "Abstract Strategy",
+    "Animals",
+    "Educational"
+  ],
+  "mechanics": [
+    "Action Queue"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.88,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/bumuntu/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.93,
+      "scale": 10,
+      "votes": 1174,
+      "url": "https://boardgamegeek.com/boardgame/201006"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.21,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1541267"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/bumuntu"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/201006"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_171008.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T14:28:09.650Z",
+  "cover": "bumuntu/cover.jpg",
+  "gallery": [
+    "bumuntu/gallery-1.jpg",
+    "bumuntu/gallery-2.jpg",
+    "bumuntu/gallery-3.jpg",
+    "bumuntu/gallery-4.jpg"
+  ]
+}
