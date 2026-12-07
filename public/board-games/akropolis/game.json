@@ -1,0 +1,63 @@
+{
+  "slug": "akropolis",
+  "title": "Акрополис",
+  "originalTitle": "Akropolis (2022)",
+  "description": "Игра о строительстве города в Древней Греции. Игроки выкладывают тайлы районов, храмов, рынков, садов и казарм, добывают камень в карьерах и возводят верхние уровни, повышающие ценность построек.",
+  "authors": [
+    "Jules Messaud"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2022,
+  "complexity": 1.82,
+  "categories": [
+    "Градостроение",
+    "Abstract Strategy",
+    "Ancient",
+    "City Building",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Auction: Dutch",
+    "End Game Bonuses",
+    "Layering",
+    "Open Drafting",
+    "Pattern Building"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.28,
+      "scale": 10,
+      "votes": 179,
+      "url": "https://tesera.ru/game/akropolis-2022/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.44,
+      "scale": 10,
+      "votes": 11120,
+      "url": "https://boardgamegeek.com/boardgame/357563"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/akropolis-2022/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/357563"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T10:01:33.149Z",
+  "cover": "akropolis/cover.jpg",
+  "gallery": [
+    "akropolis/gallery-1.jpg"
+  ]
+}

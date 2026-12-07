@@ -1,0 +1,60 @@
+{
+  "slug": "ninja-master",
+  "title": "Великий Ниндзя",
+  "originalTitle": "Ninja Master",
+  "description": "Быстрая игра с девятью кубиками, в которой участники обмениваются ниндзя и мечами, балансируя между нападением и защитой.",
+  "authors": [
+    "Reiner Knizia",
+    "Yoshiaki Tomioka"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 8,
+  "year": 2022,
+  "complexity": 1,
+  "categories": [
+    "Action / Dexterity",
+    "Dice",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Pattern Recognition",
+    "Speed Matching"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.56,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/ninja_master/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.47,
+      "scale": 10,
+      "votes": 351,
+      "url": "https://boardgamegeek.com/boardgame/361314"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/ninja_master"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/361314"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091733.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:42:17.446Z",
+  "cover": "ninja-master/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "nine-tiles-panic",
+  "title": "Nine Tiles Panic",
+  "originalTitle": "Nine Tiles Panic",
+  "description": "Соревновательная головоломка в реальном времени: игроки собирают город из девяти двусторонних плиток, стараясь выполнить условия трёх открытых карт. После первого готового города остальным дают ещё 90 секунд.",
+  "authors": [
+    "Jens Merkl",
+    "Jean-Claude Pellin"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 7,
+  "year": 2019,
+  "complexity": 1.33,
+  "categories": [
+    "В реальном времени",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Pattern Building",
+    "Real-Time",
+    "Tile Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.55,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/nine_tiles_panic/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.89,
+      "scale": 10,
+      "votes": 2223,
+      "url": "https://boardgamegeek.com/boardgame/279869"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1521002"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/nine_tiles_panic"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/279869"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:51:55.147Z",
+  "cover": "nine-tiles-panic/cover.jpg",
+  "gallery": []
+}

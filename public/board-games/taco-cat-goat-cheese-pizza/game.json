@@ -1,0 +1,75 @@
+{
+  "slug": "taco-cat-goat-cheese-pizza",
+  "title": "Тако, кот, коза, сыр, пицца",
+  "originalTitle": "Taco! Cat! Goat! Cheese! Pizza!",
+  "description": "Компанейская игра на внимательность и реакцию. Игроки открывают карты, повторяя считалочку «тако, кот, коза, сыр, пицца»; при совпадении слова и картинки все должны как можно быстрее накрыть стопку рукой. Особые карты добавляют отдельные действия.",
+  "authors": [
+    "Dave Campbell (II)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "playTime": 10,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2018,
+  "complexity": 1.03,
+  "categories": [
+    "Карточная",
+    "Детская",
+    "Вечеринка",
+    "В реальном времени",
+    "Action / Dexterity",
+    "Card Game",
+    "Party Game",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Interrupts",
+    "Pattern Recognition",
+    "Race",
+    "Real-Time",
+    "Speed Matching"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.47,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/taco_cat_goat_cheese_pizza/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.44,
+      "scale": 10,
+      "votes": 9539,
+      "url": "https://boardgamegeek.com/boardgame/253664"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.47,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1736328"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/taco_cat_goat_cheese_pizza"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/253664"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:57:20.863Z",
+  "cover": "taco-cat-goat-cheese-pizza/cover.jpg",
+  "gallery": [
+    "taco-cat-goat-cheese-pizza/gallery-1.jpg",
+    "taco-cat-goat-cheese-pizza/gallery-2.jpg",
+    "taco-cat-goat-cheese-pizza/gallery-3.jpg"
+  ]
+}

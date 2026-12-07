@@ -26,7 +26,7 @@ import {
   type GameSortDirection,
   type GameSortMode,
 } from '@/entities/game'
-import { downloadJson } from '@/shared/lib/download'
+import { downloadCollectionPdf } from '@/shared/lib/download'
 import { formatGameCount, formatGameWord } from '@/shared/lib/format'
 import { Button } from '@/shared/ui/Button'
 import { AppHeader } from '@/widgets/app-header/ui/AppHeader'
@@ -87,8 +87,6 @@ export function CollectionPage() {
     changeSort(nextSort)
   }
 
-  const uniqueAuthors = new Set(games.flatMap((game) => game.authors)).size
-
   return (
     <>
       <AppHeader onOpenGuide={() => setIsGuideOpen(true)} />
@@ -101,18 +99,12 @@ export function CollectionPage() {
             <h1>
               Моя коллекция<span>.</span>
             </h1>
-            <p className="hero__description">Всё, во что вы любите играть, — на одной полке.</p>
           </div>
           <div className="hero__side">
             <div className="hero__stats">
               <div>
                 <strong>{games.length}</strong>
                 <span>{formatGameWord(games.length)}</span>
-              </div>
-              <i />
-              <div>
-                <strong>{uniqueAuthors}</strong>
-                <span>авторов</span>
               </div>
             </div>
             <Button icon={<FolderPlus size={18} />} onClick={() => setIsGuideOpen(true)}>
@@ -205,10 +197,10 @@ export function CollectionPage() {
             <button
               type="button"
               className="icon-button"
-              title="Экспортировать в JSON"
-              aria-label="Экспортировать коллекцию в JSON"
+              title={`Скачать PDF: ${view === 'table' ? 'таблица' : view === 'compact' ? 'компактная плитка' : 'обычная плитка'}`}
+              aria-label="Скачать коллекцию в PDF"
               disabled={games.length === 0}
-              onClick={() => downloadJson(games, 'moya-kollektsiya.json')}
+              onClick={() => downloadCollectionPdf(view)}
             >
               <ArrowDownToLine size={18} />
             </button>

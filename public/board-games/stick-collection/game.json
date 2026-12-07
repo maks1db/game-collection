@@ -1,0 +1,63 @@
+{
+  "slug": "stick-collection",
+  "title": "Последняя соломинка",
+  "originalTitle": "Stick Collection",
+  "description": "Необычный аукцион, в котором игроки на глаз оценивают длину палочек и делают ставки. Чем больше собрано палочек с шагом длины пять миллиметров, тем выше результат, но измерять их во время торгов нельзя.",
+  "authors": [
+    "Yoshiaki Tomioka",
+    "Yoshihisa Itsubaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2021,
+  "complexity": 1.25,
+  "categories": [
+    "Абстрактные",
+    "Abstract Strategy"
+  ],
+  "mechanics": [
+    "Auction: Turn Order Until Pass",
+    "Constrained Bidding",
+    "End Game Bonuses",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.56,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/stick_collection/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.33,
+      "scale": 10,
+      "votes": 238,
+      "url": "https://boardgamegeek.com/boardgame/351809"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/stick_collection"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/351809"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091733.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:42:29.149Z",
+  "cover": "stick-collection/cover.jpg",
+  "gallery": [
+    "stick-collection/gallery-1.jpg",
+    "stick-collection/gallery-2.jpg"
+  ]
+}

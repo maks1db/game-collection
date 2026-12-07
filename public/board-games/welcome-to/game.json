@@ -1,0 +1,79 @@
+{
+  "slug": "welcome-to",
+  "title": "Бумажные кварталы",
+  "originalTitle": "Welcome To...",
+  "description": "Игроки одновременно проектируют жилые кварталы, выбирая номера домов и дополнительные эффекты из трёх доступных комбинаций. Нужно соблюдать порядок нумерации зданий, разбивать улицы на жилые группы, добавлять бассейны и скверы и выполнять планы застройки, чтобы набрать больше победных очков.",
+  "authors": [
+    "Benoit Turpin",
+    "Anne Heidsieck"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 100,
+  "playTime": 25,
+  "playTimeMax": 25,
+  "minAge": 10,
+  "year": 2018,
+  "complexity": 1.85,
+  "categories": [
+    "Строительство",
+    "Головоломки",
+    "Градостроение",
+    "City Building"
+  ],
+  "mechanics": [
+    "Bingo",
+    "Contracts",
+    "End Game Bonuses",
+    "Multi-Use Cards",
+    "Paper-and-Pencil"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.54,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/welcome_to/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.49,
+      "scale": 10,
+      "votes": 611,
+      "url": "https://tesera.ru/game/Welcome-To/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.5,
+      "scale": 10,
+      "votes": 35532,
+      "url": "https://boardgamegeek.com/boardgame/233867"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/welcome_to"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/Welcome-To/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/233867"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T06:26:59.007Z",
+  "cover": "welcome-to/cover.jpg",
+  "gallery": [
+    "welcome-to/gallery-1.jpg",
+    "welcome-to/gallery-2.jpg",
+    "welcome-to/gallery-3.jpg",
+    "welcome-to/gallery-4.jpg",
+    "welcome-to/gallery-5.jpg",
+    "welcome-to/gallery-6.jpg"
+  ]
+}

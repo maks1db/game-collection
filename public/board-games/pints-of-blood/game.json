@@ -1,0 +1,57 @@
+{
+  "slug": "pints-of-blood",
+  "title": "Pints of Blood",
+  "originalTitle": "Pints of Blood",
+  "description": "Выжившие в пабе отбиваются от толп зомби и ждут спасательную машину. Игрокам нужно совместно сдерживать нежить, но спасение может не хватить для всех, поэтому в какой-то момент придётся выбирать между поддержкой товарищей и собственным спасением.",
+  "authors": [
+    "Kinjiro",
+    "Mariusz Gandzel"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 14,
+  "year": 2014,
+  "complexity": 1.75,
+  "categories": [
+    "Зомби",
+    "Zombies"
+  ],
+  "mechanics": [
+    "Semi-Cooperative Game"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 5.85,
+      "scale": 10,
+      "votes": 161,
+      "url": "https://boardgamegeek.com/boardgame/157673"
+    },
+    {
+      "source": "Tesera",
+      "value": 4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/863247"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/pints_of_blood"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/157673"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091736.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:45:55.613Z",
+  "cover": "pints-of-blood/cover.jpg",
+  "gallery": []
+}

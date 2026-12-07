@@ -1,0 +1,66 @@
+{
+  "slug": "dropolter",
+  "title": "DroPolter",
+  "originalTitle": "DroPolter",
+  "description": "Игра на скорость и ловкость: по открытой карточке нужно выронить из горсти предметов только нужные, не уронив лишнего. Победитель раунда получает колокольчик, который остаётся в руке и усложняет следующие раунды.",
+  "authors": [
+    "Jun Sasaki",
+    "Paul Schulz",
+    "Rie Komatsuzaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 6,
+  "year": 2023,
+  "complexity": 1.02,
+  "categories": [
+    "Ловкость",
+    "Action / Dexterity"
+  ],
+  "mechanics": [
+    "Pattern Recognition",
+    "Real-Time"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/dropolter/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.06,
+      "scale": 10,
+      "votes": 3516,
+      "url": "https://boardgamegeek.com/boardgame/405537"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.62,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2294873"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/dropolter"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/405537"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:55:22.449Z",
+  "cover": "dropolter/cover.jpg",
+  "gallery": [
+    "dropolter/gallery-1.jpg"
+  ]
+}

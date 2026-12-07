@@ -1,0 +1,192 @@
+@page {
+  size: A4 landscape;
+  margin: 0;
+}
+
+.pdf-page {
+  width: min(100% - 80px, 1400px);
+  margin: 0 auto;
+  padding: 30px 0;
+}
+
+.pdf-page__header {
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  border-bottom: 1px solid #dfe4da;
+}
+
+.pdf-page__eyebrow {
+  margin-bottom: 8px;
+  color: #778078;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1.4px;
+  text-transform: uppercase;
+}
+
+.pdf-page__header h1 {
+  color: #26342d;
+  font-family: 'Prata', Georgia, serif;
+  font-size: 36px;
+  font-weight: 400;
+  letter-spacing: -1.2px;
+}
+
+.pdf-page__header h1 span {
+  color: #78906e;
+}
+
+.pdf-page__meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+  color: #778078;
+  font-size: 10px;
+}
+
+.pdf-page__meta strong {
+  color: #34483a;
+  font-size: 16px;
+}
+
+.pdf-page__state {
+  padding: 40px;
+  color: #778078;
+  text-align: center;
+}
+
+@media print {
+  html,
+  body {
+    min-width: 0;
+    background: #f4f5ef;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .pdf-page {
+    width: 100%;
+    padding: 0;
+  }
+
+  .pdf-sheet {
+    width: 297mm;
+    height: 210mm;
+    padding: 10mm 12mm;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    break-after: page;
+  }
+
+  .pdf-sheet:last-child {
+    break-after: auto;
+  }
+
+  .pdf-page__header {
+    height: 22mm;
+    margin-bottom: 4mm;
+    padding-bottom: 3mm;
+    flex: 0 0 22mm;
+    break-inside: avoid;
+  }
+
+  .pdf-page__header h1 {
+    font-size: 28px;
+  }
+
+  .pdf-page .games-grid {
+    min-height: 0;
+    flex: 1;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-template-rows: repeat(2, minmax(0, 1fr));
+    gap: 4mm;
+  }
+
+  .pdf-page .games-grid--compact {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 3mm;
+  }
+
+  .pdf-page .game-card {
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    break-inside: avoid;
+    box-shadow: none;
+  }
+
+  .pdf-page .game-card__cover {
+    min-height: 0;
+    flex: 1;
+    aspect-ratio: auto;
+  }
+
+  .pdf-page .game-card__body {
+    flex: 0 0 auto;
+  }
+
+  .pdf-page .game-card__cover-open img {
+    filter: none;
+  }
+
+  .pdf-page .game-card:hover {
+    transform: none;
+  }
+
+  .pdf-page .game-table-wrapper {
+    overflow: visible;
+    border-radius: 10px;
+  }
+
+  .pdf-page .game-table {
+    min-width: 0;
+    font-size: 8px;
+  }
+
+  .pdf-page .game-table th,
+  .pdf-page .game-table td {
+    padding: 7px 8px;
+  }
+
+  .pdf-page .game-table th {
+    font-size: 7px;
+  }
+
+  .pdf-page .game-table thead {
+    display: table-header-group;
+  }
+
+  .pdf-page .game-table tr {
+    break-inside: avoid;
+  }
+
+  .pdf-page .game-table__game {
+    min-width: 160px;
+    gap: 8px;
+  }
+
+  .pdf-page .game-table__cover {
+    flex-basis: 36px;
+    width: 36px;
+    height: 36px;
+  }
+
+  .pdf-page .game-table__title {
+    font-size: 8px;
+  }
+
+  .pdf-page .game-table__sort span {
+    display: none;
+  }
+
+  .pdf-page button,
+  .pdf-page a {
+    transition: none;
+  }
+}

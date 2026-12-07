@@ -14,22 +14,46 @@
   "playTimeMax": 180,
   "minAge": 14,
   "year": 2026,
+  "complexity": 3.84,
   "categories": [
     "Экономика",
     "Обучающие",
-    "Политика"
+    "Политика",
+    "Economic",
+    "Educational",
+    "Political"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Automatic Resource Growth",
+    "Campaign / Battle Card Driven",
+    "Deck, Bag, and Pool Building",
+    "End Game Bonuses"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 8.11,
+      "scale": 10,
+      "votes": 2429,
+      "url": "https://boardgamegeek.com/boardgame/403150"
+    }
+  ],
   "sources": [
     {
       "site": "Nastolio",
       "url": "https://nastolio.ru/world_order_deluxe"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/403150"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_141624.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T06:03:46.240Z",
   "cover": "world-order-deluxe/cover.jpg",
   "gallery": [
     "world-order-deluxe/gallery-1.jpg"

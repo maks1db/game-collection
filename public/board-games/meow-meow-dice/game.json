@@ -1,0 +1,63 @@
+{
+  "slug": "meow-meow-dice",
+  "title": "Котокубики",
+  "originalTitle": "Meow meow dice",
+  "description": "Игроки бросают и перебрасывают кубики, собирая комбинации и получая карты угощений для своих котиков. С каждой новой попыткой кубиков становится меньше, а партия завершается, когда каждый участник соберёт шесть карт.",
+  "authors": [
+    "Sunhyuk Chae",
+    "DODAM"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 25,
+  "minAge": 8,
+  "year": 2025,
+  "complexity": 1,
+  "categories": [
+    "Животные",
+    "Кубики",
+    "Вечеринка",
+    "Animals",
+    "Dice"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Push Your Luck",
+    "Re-rolling and Locking",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 4.88,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/meow_meow_dice/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 5.99,
+      "scale": 10,
+      "votes": 180,
+      "url": "https://boardgamegeek.com/boardgame/440029"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/meow_meow_dice"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/440029"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091716.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:38:01.660Z",
+  "cover": "meow-meow-dice/cover.jpg",
+  "gallery": []
+}

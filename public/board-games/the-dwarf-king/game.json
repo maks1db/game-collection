@@ -1,0 +1,78 @@
+{
+  "slug": "the-dwarf-king",
+  "title": "Король под горой",
+  "originalTitle": "The Dwarf King",
+  "description": "Карточная игра на взятки, вдохновлённая «Червами». Семь раздач проходят с разными условиями подсчёта очков, а особые карты гномов, гоблинов, волшебников и других существ меняют привычные правила.",
+  "authors": [
+    "Bruno Faidutti",
+    "Christophe Swal"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2011,
+  "complexity": 1.42,
+  "categories": [
+    "Блеф",
+    "Карточная",
+    "Фэнтези",
+    "Bluffing",
+    "Card Game",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Contracts",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/the_dwarf_king/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.47,
+      "scale": 10,
+      "votes": 2369,
+      "url": "https://boardgamegeek.com/boardgame/85250"
+    },
+    {
+      "source": "Tesera",
+      "value": 4,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/4826"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/the_dwarf_king"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/85250"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091743.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:46:07.685Z",
+  "cover": "the-dwarf-king/cover.jpg",
+  "gallery": [
+    "the-dwarf-king/gallery-1.jpg",
+    "the-dwarf-king/gallery-2.jpg",
+    "the-dwarf-king/gallery-3.jpg",
+    "the-dwarf-king/gallery-4.jpg",
+    "the-dwarf-king/gallery-5.jpg",
+    "the-dwarf-king/gallery-6.jpg",
+    "the-dwarf-king/gallery-7.jpg",
+    "the-dwarf-king/gallery-8.jpg"
+  ]
+}

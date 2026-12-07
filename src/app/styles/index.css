@@ -220,11 +220,6 @@ code {
 .hero h1 > span {
   color: #8ba34e;
 }
-.hero__description {
-  margin-top: 13px;
-  color: #788078;
-  font-size: 14px;
-}
 .hero__side {
   display: flex;
   align-items: center;
@@ -253,12 +248,6 @@ code {
   font-size: 10px;
   white-space: nowrap;
 }
-.hero__stats i {
-  width: 1px;
-  height: 29px;
-  background: #dce1d7;
-}
-
 .button {
   display: inline-flex;
   align-items: center;
@@ -1238,10 +1227,6 @@ code {
   .hero h1 {
     font-size: 39px;
     letter-spacing: -1.6px;
-  }
-  .hero__description {
-    font-size: 12px;
-    line-height: 1.6;
   }
   .catalog-path {
     max-width: 160px;

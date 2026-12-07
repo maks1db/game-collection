@@ -1,0 +1,88 @@
+{
+  "slug": "keyflower",
+  "title": "Keyflower",
+  "originalTitle": "Keyflower",
+  "description": "Стратегическая игра о развитии деревень в течение четырёх времен года. Игроки используют цветных рабочих для торгов за участки и активации построек, производят ресурсы и инструменты, а зимой выбирают участки, приносящие очки за собранные комбинации.",
+  "authors": [
+    "Sebastian Bleasdale",
+    "Richard Breese",
+    "Juliet Breese",
+    "Jo Breese",
+    "Gemma Tegelaers"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2012,
+  "complexity": 3.33,
+  "categories": [
+    "Строительство",
+    "Экономика",
+    "Морские",
+    "Ренессанс",
+    "Перевозки",
+    "City Building",
+    "Economic",
+    "Renaissance",
+    "Territory Building",
+    "Transportation"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Auction: Fixed Placement",
+    "Auction: Multiple Lot",
+    "Constrained Bidding",
+    "End Game Bonuses"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.61,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/keyflower/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.71,
+      "scale": 10,
+      "votes": 24961,
+      "url": "https://boardgamegeek.com/boardgame/122515"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.07,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/186724"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/keyflower"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/122515"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091724.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:41:54.385Z",
+  "cover": "keyflower/cover.jpg",
+  "gallery": [
+    "keyflower/gallery-1.jpg",
+    "keyflower/gallery-2.jpg",
+    "keyflower/gallery-3.jpg",
+    "keyflower/gallery-4.jpg",
+    "keyflower/gallery-5.jpg",
+    "keyflower/gallery-6.jpg",
+    "keyflower/gallery-7.jpg",
+    "keyflower/gallery-8.jpg"
+  ]
+}

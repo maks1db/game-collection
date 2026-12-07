@@ -1,0 +1,66 @@
+{
+  "slug": "dokojong",
+  "title": "Dokojong",
+  "originalTitle": "Dokojong",
+  "description": "Игра на дедукцию и блеф: каждый прячет собаку за одной из пяти крышек и старается не выдать её местоположение, одновременно пытаясь угадать, где спрятались соперники.",
+  "authors": [
+    "Jun Sasaki",
+    "Hayashi Shiina (椎名隼也)",
+    "Shunya Shiina"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 9,
+  "year": 2021,
+  "complexity": 1.5,
+  "categories": [
+    "Дедукция",
+    "Блеф",
+    "Животные",
+    "Animals"
+  ],
+  "mechanics": [
+    "Betting and Bluffing",
+    "Deduction"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.43,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/dokojong/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.38,
+      "scale": 10,
+      "votes": 421,
+      "url": "https://boardgamegeek.com/boardgame/330401"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2302488"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/dokojong"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/330401"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:45:11.057Z",
+  "cover": "dokojong/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,76 @@
+{
+  "slug": "things-in-rings",
+  "title": "Штуки в круге",
+  "originalTitle": "Things In Rings",
+  "description": "Дедуктивная игра с пересекающимися кругами Эйлера: ведущий задаёт каждому кругу скрытое правило, а остальные выкладывают карты предметов и по реакции ведущего пытаются понять логику размещения. Побеждает тот, кто первым избавится от своих карт.",
+  "authors": [
+    "Peter C. Hayward",
+    "Snow Conrad"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 6,
+  "year": 2024,
+  "complexity": 1.34,
+  "categories": [
+    "Дедукция",
+    "Вечеринка",
+    "Разговорные",
+    "Deduction",
+    "Party Game",
+    "Word Game"
+  ],
+  "mechanics": [
+    "Induction"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.91,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/things_in_rings/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.62,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2338723"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.06,
+      "scale": 10,
+      "votes": 4295,
+      "url": "https://boardgamegeek.com/boardgame/408547"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/things_in_rings"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/408547"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091719.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:38:04.876Z",
+  "cover": "things-in-rings/cover.jpg",
+  "gallery": [
+    "things-in-rings/gallery-1.jpg",
+    "things-in-rings/gallery-2.jpg",
+    "things-in-rings/gallery-3.jpg",
+    "things-in-rings/gallery-4.jpg",
+    "things-in-rings/gallery-5.jpg",
+    "things-in-rings/gallery-6.jpg",
+    "things-in-rings/gallery-7.jpg"
+  ]
+}

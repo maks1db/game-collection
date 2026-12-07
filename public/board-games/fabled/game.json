@@ -1,0 +1,85 @@
+{
+  "slug": "fabled",
+  "title": "Земля сказаний",
+  "originalTitle": "Fabled: The Spirit Lands",
+  "description": "Фэнтезийная стратегия об исследовании мира духов. Волхвы посещают места силы, собирают и преобразуют книги мудрости, получают помощь союзников и развивают собственный движок. Побеждает братство, собравшее больше всех книг солнца; предусмотрены соревновательный, кооперативный и одиночный режимы.",
+  "authors": [
+    "Денис Давыдов",
+    "Анатолий Охапкин",
+    "Майя Курхули",
+    "Anatoly Okhapkin"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 40,
+  "playTimeMax": 75,
+  "minAge": 14,
+  "year": 2023,
+  "complexity": 2.44,
+  "categories": [
+    "Карточная",
+    "Фэнтези",
+    "Исследование",
+    "Мифология",
+    "Exploration",
+    "Fantasy",
+    "Mythology",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Movement",
+    "Cooperative Game",
+    "Map Addition",
+    "Moving Multiple Units",
+    "Multiple Maps"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.98,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/fabled/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.14,
+      "scale": 10,
+      "votes": 256,
+      "url": "https://boardgamegeek.com/boardgame/220452"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.43,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2171284"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/fabled"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/220452"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091726.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:42:01.449Z",
+  "cover": "fabled/cover.jpg",
+  "gallery": [
+    "fabled/gallery-1.jpg",
+    "fabled/gallery-2.jpg",
+    "fabled/gallery-3.jpg",
+    "fabled/gallery-4.jpg",
+    "fabled/gallery-5.jpg",
+    "fabled/gallery-6.jpg",
+    "fabled/gallery-7.jpg",
+    "fabled/gallery-8.jpg"
+  ]
+}

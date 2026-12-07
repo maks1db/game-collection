@@ -1,0 +1,62 @@
+{
+  "slug": "town-77",
+  "title": "Town 77",
+  "originalTitle": "Town 77",
+  "description": "Обновлённая версия Town 66: игроки выкладывают здания в общий город, соблюдая ограничения по цветам и формам в строках и столбцах. В новой версии могут участвовать до пяти человек.",
+  "authors": [
+    "Jun Sasaki",
+    "Christoph Cantzler",
+    "Anja Wrede"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 9,
+  "year": 2023,
+  "complexity": 1.77,
+  "categories": [
+    "Пазл",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Pattern Building",
+    "Solo / Solitaire Game",
+    "Square Grid",
+    "Tile Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.44,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/town_77/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.67,
+      "scale": 10,
+      "votes": 645,
+      "url": "https://boardgamegeek.com/boardgame/402310"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/town_77"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/402310"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:42:16.595Z",
+  "cover": "town-77/cover.jpg",
+  "gallery": [
+    "town-77/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "forbidden-desert",
+  "title": "Запретная пустыня",
+  "originalTitle": "Forbidden Desert: Thirst for Survival",
+  "description": "Кооперативное приключение в пустыне: игроки исследуют засыпанный песком древний город, ищут детали летающей машины и борются с жарой и штормом, чтобы вместе выбраться живыми.",
+  "authors": [
+    "Мэтт Ликок",
+    "Matt Leacock"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2013,
+  "complexity": 2.04,
+  "categories": [
+    "Исследования",
+    "Выживание",
+    "Стимпанк",
+    "Adventure",
+    "Fantasy",
+    "Science Fiction"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Bias",
+    "Cooperative Game",
+    "Grid Movement",
+    "Hand Management"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.15,
+      "scale": 10,
+      "votes": 568,
+      "url": "https://tesera.ru/game/Forbidden-Desert-Thirst-for-Survival/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.05,
+      "scale": 10,
+      "votes": 33190,
+      "url": "https://boardgamegeek.com/boardgame/136063"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/Forbidden-Desert-Thirst-for-Survival/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/136063"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T10:00:37.476Z",
+  "cover": "forbidden-desert/cover.jpg",
+  "gallery": [
+    "forbidden-desert/gallery-1.jpg"
+  ]
+}

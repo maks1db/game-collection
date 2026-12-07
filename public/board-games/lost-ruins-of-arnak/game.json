@@ -1,0 +1,86 @@
+{
+  "slug": "lost-ruins-of-arnak",
+  "title": "Руины острова Арнак",
+  "originalTitle": "Lost Ruins of Arnak",
+  "description": "Игроки возглавляют экспедиции на остров с руинами древней цивилизации. Сочетание колодостроения и размещения рабочих используется для исследования локаций, управления ресурсами, поиска артефактов и встреч со стражами руин.",
+  "authors": [
+    "Jakub Politzer",
+    "Milan Vavroň",
+    "František Sedláček",
+    "Elwen",
+    "Mín",
+    "Jiří Klus",
+    "Ondrej Hrdina"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2020,
+  "complexity": 2.94,
+  "categories": [
+    "Приключения",
+    "Древность",
+    "Исследование",
+    "Путешествия",
+    "Adventure",
+    "Card Game",
+    "Exploration",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Area Movement",
+    "Contracts",
+    "Deck, Bag, and Pool Building",
+    "Delayed Purchase",
+    "End Game Bonuses"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.85,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/lost_ruins_of_arnak/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.09,
+      "scale": 10,
+      "votes": 59898,
+      "url": "https://boardgamegeek.com/boardgame/312484"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.07,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1725556"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/lost_ruins_of_arnak"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/312484"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T07:20:06.413Z",
+  "cover": "lost-ruins-of-arnak/cover.jpg",
+  "gallery": [
+    "lost-ruins-of-arnak/gallery-1.jpg",
+    "lost-ruins-of-arnak/gallery-2.jpg",
+    "lost-ruins-of-arnak/gallery-3.jpg",
+    "lost-ruins-of-arnak/gallery-4.jpg",
+    "lost-ruins-of-arnak/gallery-5.jpg",
+    "lost-ruins-of-arnak/gallery-6.jpg",
+    "lost-ruins-of-arnak/gallery-7.jpg",
+    "lost-ruins-of-arnak/gallery-8.jpg"
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "nine-tiles-extreme",
+  "title": "Nine Tiles Extreme",
+  "originalTitle": "Nine Tiles Extreme",
+  "description": "Усложнённая версия Nine Tiles: нужно на скорость перемещать и переворачивать девять плиток, повторяя рисунок карточки. Задания могут требовать совпадения одновременно по цвету и форме.",
+  "authors": [
+    "Jun Sasaki",
+    "Jens Merkl",
+    "Jean-Claude Pellin",
+    "Rie Komatsuzaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 6,
+  "year": 2023,
+  "complexity": 1,
+  "categories": [
+    "Пазл",
+    "В реальном времени",
+    "Action / Dexterity",
+    "Movies / TV / Radio theme"
+  ],
+  "mechanics": [
+    "Speed Matching"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.67,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/nine_tiles_extreme/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.47,
+      "scale": 10,
+      "votes": 260,
+      "url": "https://boardgamegeek.com/boardgame/391084"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/nine_tiles_extreme"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/391084"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:52:45.077Z",
+  "cover": "nine-tiles-extreme/cover.jpg",
+  "gallery": []
+}

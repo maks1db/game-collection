@@ -14,6 +14,7 @@ interface GameTableProps {
   direction: GameSortDirection
   onSort: (sort: GameSortMode) => void
   onSelect: (game: Game) => void
+  eagerImages?: boolean
 }
 
 const columns: Array<{ key: GameSortMode; label: string }> = [
@@ -27,7 +28,14 @@ const columns: Array<{ key: GameSortMode; label: string }> = [
   { key: 'rating', label: 'Рейтинг' },
 ]
 
-export function GameTable({ games, sort, direction, onSort, onSelect }: GameTableProps) {
+export function GameTable({
+  games,
+  sort,
+  direction,
+  onSort,
+  onSelect,
+  eagerImages = false,
+}: GameTableProps) {
   return (
     <div className="game-table-wrapper">
       <table className="game-table">
@@ -74,7 +82,11 @@ export function GameTable({ games, sort, direction, onSort, onSelect }: GameTabl
                   <div className="game-table__game">
                     <span className="game-table__cover">
                       {game.cover ? (
-                        <img src={getGameAssetUrl(game.cover)} alt="" loading="lazy" />
+                        <img
+                          src={getGameAssetUrl(game.cover)}
+                          alt=""
+                          loading={eagerImages ? 'eager' : 'lazy'}
+                        />
                       ) : (
                         <Dices size={22} strokeWidth={1.25} />
                       )}

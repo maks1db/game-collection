@@ -1,9 +1,10 @@
-export function downloadJson(value: unknown, filename: string): void {
-  const blob = new Blob([JSON.stringify(value, null, 2)], { type: 'application/json' })
-  const url = URL.createObjectURL(blob)
+export type CollectionView = 'grid' | 'compact' | 'table'
+
+export function downloadCollectionPdf(view: CollectionView): void {
   const link = document.createElement('a')
-  link.href = url
-  link.download = filename
+  link.href = `/pdf/collection-${view}.pdf`
+  link.download = `moya-kollektsiya-${view}.pdf`
+  document.body.append(link)
   link.click()
-  URL.revokeObjectURL(url)
+  link.remove()
 }

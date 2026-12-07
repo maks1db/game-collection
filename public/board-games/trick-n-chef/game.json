@@ -3,16 +3,23 @@
   "title": "Трик-н-Шеф",
   "originalTitle": "Trick-n-Chef",
   "description": "Карточная игра со специальной колодой на кулинарную тему. Рассчитана на трёх или четырёх участников; партия занимает около 25–45 минут.",
-  "authors": [],
+  "authors": [
+    "Timur Dorokhov"
+  ],
   "minPlayers": 3,
   "maxPlayers": 4,
-  "playTime": 25,
-  "playTimeMax": 45,
+  "playTime": 30,
+  "playTimeMax": 40,
   "minAge": 14,
   "year": 2025,
+  "complexity": 1.83,
   "categories": [
     "Карточная",
-    "Бизнес"
+    "Бизнес",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -21,18 +28,30 @@
       "scale": 10,
       "votes": 25,
       "url": "https://tesera.ru/game/trick-n-sheff/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.61,
+      "scale": 10,
+      "votes": 105,
+      "url": "https://boardgamegeek.com/boardgame/435687"
     }
   ],
   "sources": [
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/trick-n-sheff/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/435687"
     }
   ],
   "confidence": "medium",
   "importedFrom": [
     "raw-images/IMG_20261206_175333.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T06:01:18.153Z",
   "cover": "trick-n-chef/cover.jpg",
   "gallery": []
 }

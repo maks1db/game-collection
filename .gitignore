@@ -11,6 +11,9 @@ node_modules
 dist
 dist-mcp
 dist-ssr
+
+# Generated PDF files
+*.pdf
 *.local
 
 raw-images/*

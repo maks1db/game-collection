@@ -1,0 +1,62 @@
+{
+  "slug": "moving-wild",
+  "title": "Moving Wild",
+  "originalTitle": "Moving Wild",
+  "description": "Игра о создании национального парка: игроки драфтят карты местностей и животных, подбирая им подходящие сочетания и стараясь учесть потребности каждого обитателя.",
+  "authors": [
+    "Chris Priscott"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2024,
+  "complexity": 2.04,
+  "categories": [
+    "Животные",
+    "Пазл",
+    "Animals",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Closed Drafting",
+    "Hand Management",
+    "Melding and Splaying",
+    "Set Collection",
+    "Solo / Solitaire Game"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.97,
+      "scale": 10,
+      "votes": 25,
+      "url": "https://tesera.ru/game/Moving-Wild/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.93,
+      "scale": 10,
+      "votes": 1116,
+      "url": "https://boardgamegeek.com/boardgame/423270"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/Moving-Wild/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/423270"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:41:29.744Z",
+  "cover": "moving-wild/cover.jpg",
+  "gallery": [
+    "moving-wild/gallery-1.jpg"
+  ]
+}

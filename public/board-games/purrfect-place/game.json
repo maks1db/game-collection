@@ -1,0 +1,60 @@
+{
+  "slug": "purrfect-place",
+  "title": "Замурчательное место",
+  "originalTitle": "Purrfect Place",
+  "description": "Карточная игра о котах, которые устраиваются в стеклянной посуде. Игроки открывают, перемещают и объединяют карты на своих полках, стараясь освободить место и набрать как можно меньше очков.",
+  "authors": [
+    "River Kang"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2025,
+  "complexity": 1,
+  "categories": [
+    "Животные",
+    "Animals",
+    "Number"
+  ],
+  "mechanics": [
+    "Matching",
+    "Open Drafting",
+    "Score-and-Reset Game",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2443928"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.26,
+      "scale": 10,
+      "votes": 24,
+      "url": "https://boardgamegeek.com/boardgame/435760"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/purrfect_place"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/435760"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091719.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:38:08.756Z",
+  "cover": "purrfect-place/cover.jpg",
+  "gallery": []
+}

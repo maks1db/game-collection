@@ -8,13 +8,24 @@
   ],
   "minPlayers": 1,
   "maxPlayers": 4,
-  "playTime": null,
-  "playTimeMax": null,
-  "minAge": null,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 10,
   "year": 2025,
+  "complexity": 1.94,
   "categories": [
     "Карточная",
-    "Фэнтези"
+    "Фэнтези",
+    "Adventure",
+    "Card Game",
+    "Fantasy",
+    "Novel-based"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Cooperative Game",
+    "Scenario / Mission / Campaign Game",
+    "Trick-taking"
   ],
   "ratings": [
     {
@@ -23,18 +34,30 @@
       "scale": 10,
       "votes": 67,
       "url": "https://tesera.ru/game/the-fellowship-of-the-ring-trick-taking-game/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.98,
+      "scale": 10,
+      "votes": 12384,
+      "url": "https://boardgamegeek.com/boardgame/429293"
     }
   ],
   "sources": [
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/the-fellowship-of-the-ring-trick-taking-game/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/429293"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_175324.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:58:01.353Z",
   "cover": "the-fellowship-of-the-ring-trick-taking-game/cover.jpg",
   "gallery": []
 }

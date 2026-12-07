@@ -5,7 +5,8 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "npm run build:mcp && tsc -b && vite build",
+    "build": "npm run build:mcp && tsc -b && vite build && npm run build:pdf",
+    "build:pdf": "node scripts/build-pdf.mjs",
     "build:mcp": "tsc -p tsconfig.mcp.json",
     "mcp": "npm run build:mcp && node dist-mcp/server.js",
     "lint": "eslint .",

@@ -1,0 +1,74 @@
+{
+  "slug": "castle-party",
+  "title": "Замок монстров",
+  "originalTitle": "Castle Party",
+  "description": "Игра в жанре «переверни и напиши» о бале у Тыквенного Короля. Игроки открывают карты и рисуют фигуры полимино на личных планшетах, группируя монстров по семьям. Очки подсчитываются трижды за партию в зависимости от размещения гостей.",
+  "authors": [
+    "Josep M. Allué",
+    "Eugeni Castaño"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2021,
+  "complexity": 1.8,
+  "categories": [
+    "Фэнтези",
+    "Ужас",
+    "Мифология",
+    "Fantasy",
+    "Horror",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Events",
+    "Line of Sight",
+    "Once-Per-Game Abilities",
+    "Pattern Building",
+    "Square Grid"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.79,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/castle_party/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.65,
+      "scale": 10,
+      "votes": 777,
+      "url": "https://boardgamegeek.com/boardgame/323614"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/castle_party"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/323614"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091728.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:42:08.076Z",
+  "cover": "castle-party/cover.jpg",
+  "gallery": [
+    "castle-party/gallery-1.jpg",
+    "castle-party/gallery-2.jpg",
+    "castle-party/gallery-3.jpg",
+    "castle-party/gallery-4.jpg",
+    "castle-party/gallery-5.jpg",
+    "castle-party/gallery-6.jpg",
+    "castle-party/gallery-7.jpg",
+    "castle-party/gallery-8.jpg"
+  ]
+}

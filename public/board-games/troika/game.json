@@ -1,0 +1,60 @@
+{
+  "slug": "troika",
+  "title": "Troika",
+  "originalTitle": "Troika",
+  "description": "Игра о сборе загадочных камней на далёкой звезде. Игроки берут открытые и закрытые плитки, собирая три одинаковых числа ради топлива и последовательность из трёх чисел ради драгоценности; без топлива победить нельзя.",
+  "authors": [
+    "Jun Sasaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 7,
+  "year": 2017,
+  "complexity": 1.29,
+  "categories": [
+    "Коллекционирование"
+  ],
+  "mechanics": [
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.63,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/troika/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.15,
+      "scale": 10,
+      "votes": 664,
+      "url": "https://boardgamegeek.com/boardgame/240822"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1218839"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/troika"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/240822"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:53:34.507Z",
+  "cover": "troika/cover.jpg",
+  "gallery": []
+}

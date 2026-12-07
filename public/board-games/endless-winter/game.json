@@ -1,0 +1,79 @@
+{
+  "slug": "endless-winter",
+  "title": "Вечная зима. Палеоиндейцы",
+  "originalTitle": "Endless Winter: Paleoamericans",
+  "description": "Евростратегия о развитии племён в Северной Америке за четыре поколения. Игроки размещают рабочих, строят колоды, осваивают территории, охотятся на животных ледникового периода и возводят мегалиты. Карты используются для действий или сохраняются для фазы затмения, определяющей порядок хода и бонусы.",
+  "authors": [
+    "Stan Kordonskiy",
+    "Mihajlo Dimitrievski"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2022,
+  "complexity": 3.32,
+  "categories": [
+    "Доисторические",
+    "Строительство",
+    "Исследование",
+    "Adventure",
+    "Prehistoric",
+    "Territory Building"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Deck, Bag, and Pool Building",
+    "End Game Bonuses",
+    "Hand Management",
+    "Income"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.39,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/endless_winter/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.61,
+      "scale": 10,
+      "votes": 10289,
+      "url": "https://boardgamegeek.com/boardgame/305096"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.92,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1714454"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/endless_winter"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/305096"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T07:19:56.677Z",
+  "cover": "endless-winter/cover.jpg",
+  "gallery": [
+    "endless-winter/gallery-1.jpg",
+    "endless-winter/gallery-2.jpg",
+    "endless-winter/gallery-3.jpg",
+    "endless-winter/gallery-4.jpg",
+    "endless-winter/gallery-5.jpg",
+    "endless-winter/gallery-6.jpg",
+    "endless-winter/gallery-7.jpg",
+    "endless-winter/gallery-8.jpg"
+  ]
+}

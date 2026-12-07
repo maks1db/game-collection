@@ -1,0 +1,69 @@
+{
+  "slug": "keyflower-the-merchants",
+  "title": "Keyflower. Торговцы",
+  "originalTitle": "Keyflower: The Merchants",
+  "description": "Второе дополнение к Keyflower добавляет контракты, пристройки и хижины. Контракты дают новые способы заработать очки или обмениваются на изображённые ресурсы, пристройки удваивают фиксированные очки построек, а хижины расширяют возможности развития деревни.",
+  "authors": [
+    "Sebastian Bleasdale",
+    "Richard Breese"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 90,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2014,
+  "complexity": 3.18,
+  "categories": [
+    "Строительство",
+    "Экономика",
+    "Expansion for Base-game"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Modular Board",
+    "Network and Route Building",
+    "Pick-up and Deliver",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/keyflower_the_merchants/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.05,
+      "scale": 10,
+      "votes": 1046,
+      "url": "https://boardgamegeek.com/boardgame/163572"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.62,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/432835"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/keyflower_the_merchants"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/163572"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091724.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:36:02.092Z",
+  "cover": "keyflower-the-merchants/cover.jpg",
+  "gallery": []
+}

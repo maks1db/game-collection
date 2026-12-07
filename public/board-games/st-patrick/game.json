@@ -1,0 +1,72 @@
+{
+  "slug": "st-patrick",
+  "title": "Охота на змей",
+  "originalTitle": "St. Patrick",
+  "description": "Карточная игра о соревновании с реликвиями и змеями. Перед розыгрышем участники оценивают свои карты и делают ставку на количество здоровья, которым готовы пожертвовать. Неиспользованные реликвии могут обернуться проклятиями и нанести дополнительный урон.",
+  "authors": [
+    "Haig Tahta",
+    "Sacha Tahta Alexander",
+    "Yan Moussu",
+    "Bastien Jez"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 10,
+  "year": 2021,
+  "complexity": 1.25,
+  "categories": [
+    "Карточная",
+    "Религия",
+    "Card Game",
+    "Religious"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Push Your Luck",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.77,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/st_patrick/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.19,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2265527"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.77,
+      "scale": 10,
+      "votes": 520,
+      "url": "https://boardgamegeek.com/boardgame/347146"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/st_patrick"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/347146"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091736.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:43:02.783Z",
+  "cover": "st-patrick/cover.jpg",
+  "gallery": [
+    "st-patrick/gallery-1.jpg"
+  ]
+}

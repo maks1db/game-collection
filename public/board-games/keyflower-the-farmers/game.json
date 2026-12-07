@@ -1,0 +1,81 @@
+{
+  "slug": "keyflower-the-farmers",
+  "title": "Keyflower. Фермеры",
+  "originalTitle": "Keyflower: The Farmers",
+  "description": "Дополнение к Keyflower развивает сельское хозяйство: новые постройки позволяют выращивать пшеницу и разводить коров, свиней и овец. Пшеница усиливает перевозки и миграцию скота, а пастбища приносят очки в зависимости от их расположения.",
+  "authors": [
+    "Sebastian Bleasdale",
+    "Richard Breese"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 90,
+  "playTimeMax": 120,
+  "minAge": 13,
+  "year": 2013,
+  "complexity": 3.3,
+  "categories": [
+    "Строительство",
+    "Экономика",
+    "City Building",
+    "Economic",
+    "Expansion for Base-game",
+    "Farming",
+    "Renaissance"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Modular Board",
+    "Network and Route Building",
+    "Pick-up and Deliver",
+    "Set Collection",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/keyflower_the_farmers/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.82,
+      "scale": 10,
+      "votes": 1323,
+      "url": "https://boardgamegeek.com/boardgame/144058"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/300638"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/keyflower_the_farmers"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/144058"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091724.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:36:06.278Z",
+  "cover": "keyflower-the-farmers/cover.jpg",
+  "gallery": [
+    "keyflower-the-farmers/gallery-1.jpg",
+    "keyflower-the-farmers/gallery-2.jpg",
+    "keyflower-the-farmers/gallery-3.jpg",
+    "keyflower-the-farmers/gallery-4.jpg",
+    "keyflower-the-farmers/gallery-5.jpg",
+    "keyflower-the-farmers/gallery-6.jpg"
+  ]
+}

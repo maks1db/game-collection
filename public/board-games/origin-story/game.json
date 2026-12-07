@@ -1,0 +1,55 @@
+{
+  "slug": "origin-story",
+  "title": "Origin Story",
+  "originalTitle": "Origin Story",
+  "description": "Your inner superhero is ready to emerge, one chapter at a time. Reveal your backstory, gather gadgets and allies, develop a grudge against your archenemy, and unleash an ultimate ability as you transform. Use a combination of brains, love, speed, and strength to craft your origin story.\n\nOrigin Story is a 1-5 player competitive tableau-building, trick-taking game played over 5 rounds. Each round represents a chapter in your development and grants a new card to add to your player mat. Charge your cards and use their abilities to score more points than your opponents.\n\n—description from the publisher",
+  "authors": [
+    "Jamey Stegmaier",
+    "Clémentine Campardou",
+    "Pete Wissinger"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 5,
+  "playTime": 45,
+  "playTimeMax": 45,
+  "minAge": 14,
+  "year": 2025,
+  "complexity": 2.12,
+  "categories": [
+    "Комиксы",
+    "Comic Book / Strip"
+  ],
+  "mechanics": [
+    "Events",
+    "Trick-taking",
+    "Variable Player Powers",
+    "Variable Set-up"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.16,
+      "scale": 10,
+      "votes": 2549,
+      "url": "https://boardgamegeek.com/boardgame/454909"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/origin_story"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/454909"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091738.jpg",
+    "raw-images/IMG_20261207_091741.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:46:53.290Z",
+  "cover": "origin-story/cover.jpg",
+  "gallery": []
+}

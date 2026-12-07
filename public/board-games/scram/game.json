@@ -4,28 +4,50 @@
   "originalTitle": "Scram! Critters vs. Campers",
   "description": "Командная игра Теда Олспача о противостоянии животных и туристов. Подробное описание на странице источника отсутствует.",
   "authors": [
-    "Тед Олспач"
+    "Тед Олспач",
+    "Ted Alspach"
   ],
   "minPlayers": 3,
   "maxPlayers": 6,
   "playTime": 30,
-  "playTimeMax": 45,
+  "playTimeMax": 30,
   "minAge": 15,
   "year": 2023,
+  "complexity": 1.54,
   "categories": [
-    "Животные"
+    "Животные",
+    "Animals",
+    "Card Game"
   ],
-  "ratings": [],
+  "mechanics": [
+    "Hand Management",
+    "Memory",
+    "Team-Based Game"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.93,
+      "scale": 10,
+      "votes": 559,
+      "url": "https://boardgamegeek.com/boardgame/385799"
+    }
+  ],
   "sources": [
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/Scram/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/385799"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_183918.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T05:57:04.313Z",
   "cover": "scram/cover.jpg",
   "gallery": [
     "scram/gallery-1.jpg"

@@ -1,0 +1,49 @@
+{
+  "slug": "wriggle-roulette",
+  "title": "Wriggle Roulette",
+  "originalTitle": "Wriggle Roulette",
+  "description": "Игроки по очереди достают из мешка деревянных угрей и змей, стараясь набрать больше угрей соперников. Если змей окажется слишком много, произойдёт нашествие, а самый жадный игрок потеряет добычу.",
+  "authors": [
+    "Bruno Faidutti",
+    "Jun Sasaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 7,
+  "year": 2025,
+  "complexity": 1.08,
+  "categories": [
+    "Животные",
+    "Блеф",
+    "Animals"
+  ],
+  "mechanics": [
+    "Push Your Luck"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.33,
+      "scale": 10,
+      "votes": 404,
+      "url": "https://boardgamegeek.com/boardgame/443829"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/wriggle_roulette"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/443829"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:50:59.641Z",
+  "cover": "wriggle-roulette/cover.jpg",
+  "gallery": []
+}

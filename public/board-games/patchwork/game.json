@@ -1,0 +1,80 @@
+{
+  "slug": "patchwork",
+  "title": "Пэчворк",
+  "originalTitle": "Patchwork",
+  "description": "Дуэльная игра о составлении полотна из лоскутов. Игроки покупают фигуры за пуговицы, размещают их на личном поле и продвигаются по шкале времени. Побеждает тот, кто соберёт наиболее цельное и прибыльное полотно.",
+  "authors": [
+    "Uwe Rosenberg",
+    "Klemens Franz"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 2,
+  "playTime": 15,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2014,
+  "complexity": 1.6,
+  "categories": [
+    "Абстрактные",
+    "Пазл",
+    "Abstract Strategy",
+    "Economic",
+    "Puzzle"
+  ],
+  "mechanics": [
+    "Grid Coverage",
+    "Income",
+    "Open Drafting",
+    "Rondel",
+    "Square Grid"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.42,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/patchwork/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.57,
+      "scale": 10,
+      "votes": 75628,
+      "url": "https://boardgamegeek.com/boardgame/163412"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.77,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/464568"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/patchwork"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/163412"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091743.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:46:04.063Z",
+  "cover": "patchwork/cover.jpg",
+  "gallery": [
+    "patchwork/gallery-1.jpg",
+    "patchwork/gallery-2.jpg",
+    "patchwork/gallery-3.jpg",
+    "patchwork/gallery-4.jpg",
+    "patchwork/gallery-5.jpg",
+    "patchwork/gallery-6.jpg",
+    "patchwork/gallery-7.jpg",
+    "patchwork/gallery-8.jpg"
+  ]
+}

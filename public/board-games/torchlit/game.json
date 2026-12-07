@@ -1,0 +1,62 @@
+{
+  "slug": "torchlit",
+  "title": "Torchlit",
+  "originalTitle": "Torchlit",
+  "description": "Every adventurer dreams of delving into a monster-packed dungeon and returning home to bask in fame and fortune. However, choosing the right dungeon can be tricky. Some have barely any monsters, while others are teeming with adventurers eager to split the spoils. And lurking behind it all is the fickle Dungeon Warden, forever tugging at the strings of fate. It’s no wonder adventurers carry a torch to light the way.\n\nIn this trick-taking game, you must decide when to win tricks and when to increase the value of the number of tricks you think you might take. However, points are limited, so if any players end up taking the same amount of tricks, they must divide the points among themselves. After 3 rounds of play, the player with the most points wins!",
+  "authors": [
+    "David Spalinski"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 45,
+  "minAge": 10,
+  "year": 2024,
+  "complexity": 2.2,
+  "categories": [
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Predictive Bid",
+    "Push Your Luck",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.86,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/torchlit/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.26,
+      "scale": 10,
+      "votes": 833,
+      "url": "https://boardgamegeek.com/boardgame/433205"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/torchlit"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/433205"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091743.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:46:56.845Z",
+  "cover": "torchlit/cover.jpg",
+  "gallery": [
+    "torchlit/gallery-1.jpg",
+    "torchlit/gallery-2.jpg",
+    "torchlit/gallery-3.jpg"
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "inside-job",
+  "title": "Inside Job",
+  "originalTitle": "Inside Job",
+  "description": "Почти кооперативная игра на взятки: агенты выполняют общие миссии, а скрытый инсайдер собирает информацию и саботирует их работу. Участникам нужно завершать задания и одновременно вычислить предателя.",
+  "authors": [
+    "Tanner Simmons"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 20,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2022,
+  "complexity": 1.7,
+  "categories": [
+    "Карточная",
+    "Дедукция",
+    "Вечеринка",
+    "Card Game",
+    "Spies / Secret Agents"
+  ],
+  "mechanics": [
+    "Communication Limits",
+    "Deduction",
+    "Hand Management",
+    "Hidden Roles",
+    "Semi-Cooperative Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.29,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/tricky_little_death/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.96,
+      "scale": 10,
+      "votes": 2452,
+      "url": "https://boardgamegeek.com/boardgame/324914"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.35,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2166669"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tricky_little_death"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/324914"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091741.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:45:58.884Z",
+  "cover": "inside-job/cover.jpg",
+  "gallery": []
+}

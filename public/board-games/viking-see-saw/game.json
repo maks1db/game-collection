@@ -1,0 +1,68 @@
+{
+  "slug": "viking-see-saw",
+  "title": "Корабль викингов",
+  "originalTitle": "Viking See-Saw",
+  "description": "Игра на ловкость и оценку веса: участники по очереди размещают на объёмном корабле грузы из разных материалов. За опрокидывание судна выдаются штрафные сундуки, а побеждает тот, кто первым разместит свой багаж.",
+  "authors": [
+    "Reiner Knizia",
+    "Yoshiaki Tomioka"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 10,
+  "playTimeMax": 10,
+  "minAge": 8,
+  "year": 2021,
+  "complexity": 1.07,
+  "categories": [
+    "Ловкость",
+    "Морские",
+    "Action / Dexterity",
+    "Nautical"
+  ],
+  "mechanics": [
+    "Stacking and Balancing"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.85,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/viking_see_saw/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.14,
+      "scale": 10,
+      "votes": 1656,
+      "url": "https://boardgamegeek.com/boardgame/351810"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/viking_see_saw"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/351810"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091733.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:42:22.500Z",
+  "cover": "viking-see-saw/cover.jpg",
+  "gallery": [
+    "viking-see-saw/gallery-1.jpg",
+    "viking-see-saw/gallery-2.jpg",
+    "viking-see-saw/gallery-3.jpg",
+    "viking-see-saw/gallery-4.jpg",
+    "viking-see-saw/gallery-5.jpg",
+    "viking-see-saw/gallery-6.jpg",
+    "viking-see-saw/gallery-7.jpg",
+    "viking-see-saw/gallery-8.jpg"
+  ]
+}

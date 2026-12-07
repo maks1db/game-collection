@@ -1,0 +1,76 @@
+{
+  "slug": "deep-sea-adventure",
+  "title": "Предельное погружение",
+  "originalTitle": "Deep Sea Adventure",
+  "description": "Компанейская игра о водолазах, которые делят один запас кислорода и ныряют за сокровищами. Чем больше добычи игрок несёт, тем быстрее расходуется общий кислород, поэтому важно вовремя вернуться в подлодку.",
+  "authors": [
+    "Jun Sasaki",
+    "Goro Sasaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2014,
+  "complexity": 1.19,
+  "categories": [
+    "Кубики",
+    "Исследование",
+    "Морские",
+    "Вечеринка",
+    "Dice",
+    "Exploration",
+    "Nautical",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Pick-up and Deliver",
+    "Push Your Luck",
+    "Retirement",
+    "Roll / Spin and Move",
+    "Track Movement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.67,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/deep_sea_adventure/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.85,
+      "scale": 10,
+      "votes": 21613,
+      "url": "https://boardgamegeek.com/boardgame/169654"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.02,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/769308"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/deep_sea_adventure"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/169654"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:50:11.208Z",
+  "cover": "deep-sea-adventure/cover.jpg",
+  "gallery": [
+    "deep-sea-adventure/gallery-1.jpg",
+    "deep-sea-adventure/gallery-2.jpg"
+  ]
+}

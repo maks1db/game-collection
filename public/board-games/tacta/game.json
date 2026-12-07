@@ -1,0 +1,63 @@
+{
+  "slug": "tacta",
+  "title": "Tacta",
+  "originalTitle": "Tacta",
+  "description": "Абстрактная карточная игра, в которой игроки поворачивают и переворачивают карты, выкладывая их на общее поле и накрывая фигуры соперников подходящими по форме участками.",
+  "authors": [
+    "Jason Tremblay"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 7,
+  "year": 2025,
+  "complexity": 1.39,
+  "categories": [
+    "Абстрактные",
+    "Карточная",
+    "Пазл",
+    "Abstract Strategy",
+    "Card Game",
+    "Puzzle",
+    "Real-time"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Connections",
+    "Enclosure",
+    "Layering",
+    "Matching"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.1,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/tacta/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.65,
+      "scale": 10,
+      "votes": 2786,
+      "url": "https://boardgamegeek.com/boardgame/401636"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/tacta"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/401636"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:54:23.298Z",
+  "cover": "tacta/cover.jpg",
+  "gallery": []
+}

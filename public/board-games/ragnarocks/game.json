@@ -1,0 +1,68 @@
+{
+  "slug": "ragnarocks",
+  "title": "Камни Рагнарёка",
+  "originalTitle": "Ragnarocks",
+  "description": "Дуэльная абстрактная игра о викингах. Игроки перемещают своих воинов и расставляют рунные камни, ограничивая и заселяя области Мидгарда; побеждает клан, контролирующий большую территорию.",
+  "authors": [
+    "Gord!"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 14,
+  "year": 2021,
+  "complexity": 1.89,
+  "categories": [
+    "Абстрактные",
+    "Древность",
+    "Фэнтези",
+    "Мифология",
+    "Abstract Strategy",
+    "Ancient",
+    "Fantasy",
+    "Mythology"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Hexagon Grid"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.14,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/ragnarocks/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.99,
+      "scale": 10,
+      "votes": 825,
+      "url": "https://boardgamegeek.com/boardgame/328575"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.38,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1810683"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/ragnarocks"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/328575"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T10:02:25.624Z",
+  "cover": "ragnarocks/cover.jpg",
+  "gallery": []
+}

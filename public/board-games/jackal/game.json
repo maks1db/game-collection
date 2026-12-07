@@ -1,0 +1,72 @@
+{
+  "slug": "jackal",
+  "title": "Шакал",
+  "originalTitle": "Jackal",
+  "description": "Пиратская игра об исследовании острова и поиске сокровищ. Каждый игрок управляет тремя пиратами, открывает новые участки, преодолевает ловушки и пытается доставить найденное золото на свой корабль раньше соперников.",
+  "authors": [
+    "Дмитрий Кибкало",
+    "Tatiana Maifat",
+    "Dmitry Kibkalo"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 120,
+  "playTimeMax": 120,
+  "minAge": 8,
+  "year": 2009,
+  "complexity": 1.35,
+  "categories": [
+    "Исследование",
+    "Пираты",
+    "Exploration",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Majority / Influence",
+    "Area Movement",
+    "Hand Management",
+    "Modular Board",
+    "Pick-up and Deliver"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.11,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/jackal/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 5.63,
+      "scale": 10,
+      "votes": 567,
+      "url": "https://boardgamegeek.com/boardgame/42702"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.03,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/30999"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/jackal"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/42702"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T07:20:18.741Z",
+  "cover": "jackal/cover.jpg",
+  "gallery": [
+    "jackal/gallery-1.jpg"
+  ]
+}

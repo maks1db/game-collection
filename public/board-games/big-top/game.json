@@ -1,0 +1,81 @@
+{
+  "slug": "big-top",
+  "title": "Шапито",
+  "originalTitle": "Big Top",
+  "description": "Быстрая игра-аукцион о цирковых представлениях. Ставки позволяют получать новые номера и продвигать уже имеющиеся, а выигранная сумма достаётся сопернику, организовавшему торги. Поэтому иногда выгодно участвовать в аукционе, не побеждая в нём.",
+  "authors": [
+    "Taiki Shinzawa (新澤 大樹)",
+    "Mihajlo Dimitrievski",
+    "新澤 大樹 (Taiki Shinzawa)"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 11,
+  "year": 2023,
+  "complexity": 1.85,
+  "categories": [
+    "Карточная",
+    "Со специальными колодами",
+    "Культура / искусство",
+    "Economic"
+  ],
+  "mechanics": [
+    "Auction / Bidding",
+    "Auction: Turn Order Until Pass"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.47,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/big_top_2/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.28,
+      "scale": 10,
+      "votes": 13,
+      "url": "https://tesera.ru/game/big-top/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.99,
+      "scale": 10,
+      "votes": 930,
+      "url": "https://boardgamegeek.com/boardgame/369899"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/big_top_2"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/big-top/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/369899"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091743.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:46:11.579Z",
+  "cover": "big-top/cover.jpg",
+  "gallery": [
+    "big-top/gallery-1.jpg",
+    "big-top/gallery-2.jpg",
+    "big-top/gallery-3.jpg",
+    "big-top/gallery-4.jpg",
+    "big-top/gallery-5.jpg",
+    "big-top/gallery-6.jpg",
+    "big-top/gallery-7.jpg",
+    "big-top/gallery-8.jpg"
+  ]
+}

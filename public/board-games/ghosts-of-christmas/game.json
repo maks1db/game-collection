@@ -1,0 +1,74 @@
+{
+  "slug": "ghosts-of-christmas",
+  "title": "Ghosts of Christmas",
+  "originalTitle": "Ghosts of Christmas",
+  "description": "As winter blows in and ghosts start to appear, play \"tricks\" to the past, present, and future.\n\nAs turns progress, your foes will play - out of order - to any of these time periods, and you will start to figure out who might \"lead\" each trick. Even though you can play to the tricks in any order, the tricks will resolve based on who was leading. Can you figure out who will be leading or manipulate the leader to set yourself up to win tricks?\n\nPoints are awarded to whomever has correctly bid on the number of tricks they thought they'd win. If you’ve played as many hands as there are players, the game is now over, otherwise keep playing! Whoever has the highest score and collected the most wreaths wins the game!\n\n—description from publisher\n\nTime Palatrix is a trick-taking game played in four rounds of three tricks each. First the cards are dealt out, and players bid on how many tricks they think they will win. Each player has a mat with three numbered spaces for cards, and on their turn plays a card in one of those spaces. If that card is the first to be played in that number space, it sets the suit for that space. Other players must follow suit on that space, or play on a different space. Once all three tricks are complete, the winners are determined, the cards are cleared, and the next round begins. Points are awarded if you correctly bid on the number of tricks you won.\n\n—user summary",
+  "authors": [
+    "Taiki Shinzawa (新澤 大樹)",
+    "Maria Surducan",
+    "新澤 大樹 (Taiki Shinzawa)"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 40,
+  "minAge": 8,
+  "year": 2021,
+  "complexity": 2.32,
+  "categories": [
+    "Карточная",
+    "Card Game",
+    "Novel-based"
+  ],
+  "mechanics": [
+    "Predictive Bid",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/ghosts_of_christmas/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.18,
+      "scale": 10,
+      "votes": null,
+      "url": "https://boardgamegeek.com/boardgame/333987"
+    },
+    {
+      "source": "Tesera",
+      "value": 3.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2057661"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.06,
+      "scale": 10,
+      "votes": 1596,
+      "url": "https://boardgamegeek.com/boardgame/281619"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/ghosts_of_christmas"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/281619"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091736.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:45:52.248Z",
+  "cover": "ghosts-of-christmas/cover.jpg",
+  "gallery": []
+}

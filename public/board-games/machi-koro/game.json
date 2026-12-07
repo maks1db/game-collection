@@ -1,0 +1,62 @@
+{
+  "slug": "machi-koro",
+  "title": "Мачи Коро",
+  "originalTitle": "Machi Koro",
+  "description": "Градостроительная игра с кубиками: результаты бросков активируют здания и приносят монеты, которые игроки тратят на новые постройки и развитие своего городка.",
+  "authors": [
+    "Masao Suganuma"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2012,
+  "complexity": 1.52,
+  "categories": [
+    "Кубики",
+    "Градостроение",
+    "Строительство",
+    "City Building",
+    "Dice"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Ownership",
+    "Race",
+    "Random Production"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.73,
+      "scale": 10,
+      "votes": 1423,
+      "url": "https://tesera.ru/game/machi-koro/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.59,
+      "scale": 10,
+      "votes": 36470,
+      "url": "https://boardgamegeek.com/boardgame/143884"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/machi-koro/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/143884"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:59:46.909Z",
+  "cover": "machi-koro/cover.jpg",
+  "gallery": [
+    "machi-koro/gallery-1.jpg"
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "fafnir",
+  "title": "Fafnir",
+  "originalTitle": "Fafnir",
+  "description": "Игроки сбрасывают драгоценные камни, чтобы получить новые самоцветы курицы Фафнир. В конце раунда ценность цветов зависит от собранных количеств: самые распространённые приносят больше очков, а редкие могут дать штраф.",
+  "authors": [
+    "Jun Sasaki"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 9,
+  "year": 2019,
+  "complexity": 1.64,
+  "categories": [
+    "Карточная"
+  ],
+  "mechanics": [
+    "Auction / Bidding"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/fafnir/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.27,
+      "scale": 10,
+      "votes": 515,
+      "url": "https://boardgamegeek.com/boardgame/294233"
+    },
+    {
+      "source": "Tesera",
+      "value": 4.25,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1882063"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/fafnir"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/294233"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:44:23.218Z",
+  "cover": "fafnir/cover.jpg",
+  "gallery": []
+}

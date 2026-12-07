@@ -1,0 +1,65 @@
+{
+  "slug": "extincion",
+  "title": "Игра на вымирание",
+  "originalTitle": "¡Extinción!",
+  "description": "Карточная игра о спасении динозавров из доисторического оазиса перед извержением вулкана. Игроки собирают ящеров и переселяют их в подходящие биотопы, но освоение новых территорий вызывает катаклизмы, затрагивающие всех участников.",
+  "authors": [
+    "David GJ"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 8,
+  "year": 2020,
+  "complexity": 1.35,
+  "categories": [
+    "Карточная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.61,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/extincion/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.1,
+      "scale": 10,
+      "votes": 640,
+      "url": "https://boardgamegeek.com/boardgame/300993"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/extincion"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/300993"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091730.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:42:14.265Z",
+  "cover": "extincion/cover.jpg",
+  "gallery": [
+    "extincion/gallery-1.jpg",
+    "extincion/gallery-2.jpg",
+    "extincion/gallery-3.jpg",
+    "extincion/gallery-4.jpg",
+    "extincion/gallery-5.jpg",
+    "extincion/gallery-6.jpg",
+    "extincion/gallery-7.jpg",
+    "extincion/gallery-8.jpg"
+  ]
+}

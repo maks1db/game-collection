@@ -1,0 +1,75 @@
+{
+  "slug": "shamans",
+  "title": "Шаман",
+  "originalTitle": "Shamans",
+  "description": "Игра на взятки со скрытым разделением на команды. Шаманы пытаются защитить миры от тьмы, а тени стремятся продвинуть затмение; свойства мастей позволяют получать очки, влиять на затмение и выводить подозреваемых игроков из раунда.",
+  "authors": [
+    "Cédrick Chaboussit",
+    "Maud Chalmel"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 5,
+  "playTime": 30,
+  "playTimeMax": 60,
+  "minAge": 10,
+  "year": 2021,
+  "complexity": 2,
+  "categories": [
+    "Карточная",
+    "Фэнтези",
+    "Дедукция",
+    "Card Game",
+    "Deduction",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Hand Management",
+    "Hidden Roles",
+    "Team-Based Game",
+    "Track Movement",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.21,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/shamans/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.83,
+      "scale": 10,
+      "votes": 2439,
+      "url": "https://boardgamegeek.com/boardgame/313262"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.75,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1920528"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/shamans"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/313262"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T10:04:34.281Z",
+  "cover": "shamans/cover.jpg",
+  "gallery": [
+    "shamans/gallery-1.jpg",
+    "shamans/gallery-2.jpg",
+    "shamans/gallery-3.jpg"
+  ]
+}

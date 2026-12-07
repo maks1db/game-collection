@@ -1,0 +1,70 @@
+{
+  "slug": "wonder-bowling",
+  "title": "Чудо-боулинг",
+  "originalTitle": "Wonder Bowling",
+  "description": "A slightly unusual bowling alley is open! Its name is Wonder Bowling. Don't roll the ball here, bang the lane! and hit. Of course, the pins are knocked over, but the important thing is the remaining pins. Because if you kill all of them, it's a penalty, and if you leave only one, it's a strike! The secret to victory is control of the ball stick, neither too strong nor too weak! No bowling experience required! It's an action game that will make you laugh!\n\nWonder Bowling is a bowling game with a difference. The ball doesn't roll, it hits the lane and knocks down the pins with vibration. The important thing is not \"the number of knocked down pins\" but \"the number of standing pins without falling down\". \"Strike!\" Participants take turns hitting lanes and aim to be the first to clear all their goals.",
+  "authors": [
+    "Susumu Kawasaki",
+    "Yoshiaki Tomioka"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 15,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2023,
+  "complexity": 1.06,
+  "categories": [
+    "Ловкость",
+    "Action / Dexterity"
+  ],
+  "mechanics": [
+    "Flicking",
+    "Physical Removal",
+    "Player Elimination"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.6,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/wonder_bowling_2/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 6.86,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/2227100"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.94,
+      "scale": 10,
+      "votes": 687,
+      "url": "https://boardgamegeek.com/boardgame/392842"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/wonder_bowling_2"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/392842"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091733.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:42:59.913Z",
+  "cover": "wonder-bowling/cover.jpg",
+  "gallery": [
+    "wonder-bowling/gallery-1.jpg",
+    "wonder-bowling/gallery-2.jpg",
+    "wonder-bowling/gallery-3.jpg"
+  ]
+}

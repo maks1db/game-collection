@@ -1,0 +1,69 @@
+{
+  "slug": "vinhos",
+  "title": "Vinhos",
+  "originalTitle": "Vinhos",
+  "description": "Экономическая игра о производстве вина в Португалии. В течение шести лет игроки развивают виноградники и винодельни, нанимают энологов, продают и экспортируют вино, а также представляют лучшие образцы на дегустационной ярмарке ради прибыли и престижа.",
+  "authors": [
+    "Vital Lacerda",
+    "Mariano Iannelli"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 135,
+  "minAge": 12,
+  "year": 2010,
+  "complexity": 4.2,
+  "categories": [
+    "Экономика",
+    "Фермерские",
+    "Индустриальные",
+    "Economic",
+    "Farming",
+    "Industry / Manufacturing"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.88,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/vinhos/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.45,
+      "scale": 10,
+      "votes": 5115,
+      "url": "https://boardgamegeek.com/boardgame/42052"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.58,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/6801"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/vinhos"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/42052"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T07:20:00.044Z",
+  "cover": "vinhos/cover.jpg",
+  "gallery": [
+    "vinhos/gallery-1.jpg"
+  ]
+}

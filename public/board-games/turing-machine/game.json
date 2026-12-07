@@ -1,0 +1,71 @@
+{
+  "slug": "turing-machine",
+  "title": "Машина Тьюринга",
+  "originalTitle": "Turing Machine",
+  "description": "Дедуктивная игра с аналоговым компьютером из перфокарт. Игроки задают машине вопросы и по ответам пытаются первыми определить секретный код. Игра содержит более семи миллионов задач разной сложности и поддерживает соревновательный и кооперативный режимы.",
+  "authors": [
+    "Yoann Levet",
+    "Fabien Gridel",
+    "Sébastien Bizos"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 14,
+  "year": 2022,
+  "complexity": 2.53,
+  "categories": [
+    "Дедукция",
+    "Секретные агенты",
+    "Военные",
+    "Deduction",
+    "Math",
+    "Spies / Secret Agents"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Paper-and-Pencil",
+    "Solo / Solitaire Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.49,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/turing_machine/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.59,
+      "scale": 10,
+      "votes": 11227,
+      "url": "https://boardgamegeek.com/boardgame/356123"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/turing_machine"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/356123"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T07:20:14.507Z",
+  "cover": "turing-machine/cover.jpg",
+  "gallery": [
+    "turing-machine/gallery-1.jpg",
+    "turing-machine/gallery-2.jpg",
+    "turing-machine/gallery-3.jpg",
+    "turing-machine/gallery-4.jpg",
+    "turing-machine/gallery-5.jpg",
+    "turing-machine/gallery-6.jpg",
+    "turing-machine/gallery-7.jpg",
+    "turing-machine/gallery-8.jpg"
+  ]
+}

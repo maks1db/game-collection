@@ -1,0 +1,64 @@
+{
+  "slug": "caylus",
+  "title": "Келюс",
+  "originalTitle": "Caylus",
+  "description": "Once upon a time ...\n1289. To strengthen the borders of the Kingdom of France, King Philip the Fair decided to have a new castle built. For the time being, Caylus is but a humble village, but soon, workers and craftsmen will be flocking by the cartload, attracted by the great prospects. Around the building site, a city is slowly rising up.\n\nThe players embody master builders. By building the King's castle and developing the city around it, they earn prestige points and gain the King's favor. When the castle is finished, the player who has earned the most prestige wins the game.  The expansion Caylus: Jeweler promo tile was included in the 2nd Edition.\n\nEach turn, players pay to place their workers in various buildings in the village. These buildings allow players to gather resources or money, or to build or upgrade buildings with those resources. Players can also use their resources to help build the castle itself, earning points and favors from the king, which provide larger bonuses. Building a building provides some immediate points, and potentially income throughout the game, since players receive bonuses when others use their buildings. The buildings chosen by the players have a heavy impact on the course of the game, since they determine the actions that will be available to all the players.\n\nAs new buildings are built, they stretch along a road stretching away from the castle, and not all buildings can be used every turn. Players have some control over which buildings are active by paying to influence the movement of the Provost marker. The final position of the marker is the newest building that can be used that turn. The Provost marker also helps determine the movement of the Bailiff marker, which determines the end of the game. Generally, if players are building many buildings and the Provost is generous in allowing them to be used, the game ends more quickly.",
+  "authors": [
+    "Уильям Аттиа",
+    "William Attia"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 60,
+  "playTimeMax": 150,
+  "minAge": 12,
+  "year": 2005,
+  "complexity": 3.79,
+  "categories": [
+    "Градостроение",
+    "Историческая",
+    "Строительство",
+    "City Building",
+    "Economic",
+    "Medieval"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Ownership",
+    "Turn Order: Claim Action",
+    "Turn Order: Pass Order",
+    "Variable Set-up",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.67,
+      "scale": 10,
+      "votes": 169,
+      "url": "https://tesera.ru/game/caylus/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.7,
+      "scale": 10,
+      "votes": 30057,
+      "url": "https://boardgamegeek.com/boardgame/18602"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/caylus/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/18602"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T07:20:03.217Z",
+  "cover": "caylus/cover.jpg",
+  "gallery": []
+}

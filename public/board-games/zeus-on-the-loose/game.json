@@ -1,0 +1,79 @@
+{
+  "slug": "zeus-on-the-loose",
+  "title": "Зевс на каникулах",
+  "originalTitle": "Zeus on the Loose",
+  "description": "Карточная игра на устный счёт: игроки складывают числа, поднимаясь по Олимпу, а карты богов позволяют вычитать, округлять и менять значения. Побеждает тот, кто первым достигнет вершины вместе с Зевсом.",
+  "authors": [
+    "Klemens Franz",
+    "Jason Schneider",
+    "Oliver Freudenreich",
+    "Gary Locke",
+    "Tom Breitenfeldt",
+    "Barbara Scholz"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 8,
+  "year": 2006,
+  "complexity": 1.11,
+  "categories": [
+    "Карточная",
+    "Математика",
+    "Мифология",
+    "Card Game",
+    "Math",
+    "Mythology",
+    "Number"
+  ],
+  "mechanics": [
+    "King of the Hill"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.78,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/zeus_on_the_loose/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.07,
+      "scale": 10,
+      "votes": 1306,
+      "url": "https://boardgamegeek.com/boardgame/22864"
+    },
+    {
+      "source": "Tesera",
+      "value": 5.46,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/395262"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/zeus_on_the_loose"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/22864"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091704.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:35:54.246Z",
+  "cover": "zeus-on-the-loose/cover.jpg",
+  "gallery": [
+    "zeus-on-the-loose/gallery-1.jpg",
+    "zeus-on-the-loose/gallery-2.jpg",
+    "zeus-on-the-loose/gallery-3.jpg",
+    "zeus-on-the-loose/gallery-4.jpg",
+    "zeus-on-the-loose/gallery-5.jpg"
+  ]
+}

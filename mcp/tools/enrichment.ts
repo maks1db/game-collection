@@ -104,8 +104,14 @@ export async function enrichBggGame(input: EnrichBggGameArgs) {
     ].map(normalizeTitle)
     const exactTitleMatch = sourceTitles.some((title) => knownTitles.includes(title))
     const sameYear = existing.year !== null && sourceGame.year === existing.year
+    const normalizedSourceTitle = normalizeTitle(sourceGame.title)
     const subtitleMatch =
-      sameYear && knownTitles.some((title) => normalizeTitle(sourceGame.title).startsWith(title))
+      sameYear &&
+      knownTitles.some(
+        (title) =>
+          normalizedSourceTitle.startsWith(title) ||
+          (input.url !== undefined && title.startsWith(normalizedSourceTitle)),
+      )
     const sourceBggId = bggId(url)
     const sameCatalogPage =
       sameYear &&

@@ -5,19 +5,30 @@
   "description": "Стратегия об освоении северных земель: нанимайте работников, добывайте ресурсы, возводите здания и выполняйте задания, пока царь медведь не проснулся весной.",
   "authors": [
     "David Simiand",
-    "Luc Remond"
+    "Luc Remond",
+    "Luc Rémond"
   ],
   "minPlayers": 2,
   "maxPlayers": 4,
   "playTime": 40,
   "playTimeMax": 60,
-  "minAge": 12,
+  "minAge": 10,
   "year": 2024,
+  "complexity": 2.4,
   "categories": [
     "Кубики",
     "Экономика",
     "Строительство",
-    "Исследование"
+    "Исследование",
+    "Animals",
+    "Economic"
+  ],
+  "mechanics": [
+    "Area Movement",
+    "Dice Rolling",
+    "Market",
+    "Worker Placement",
+    "Worker Placement with Dice Workers"
   ],
   "ratings": [
     {
@@ -33,6 +44,13 @@
       "scale": 10,
       "votes": 28,
       "url": "https://tesera.ru/game/tundra/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.65,
+      "scale": 10,
+      "votes": 86,
+      "url": "https://boardgamegeek.com/boardgame/432578"
     }
   ],
   "sources": [
@@ -43,12 +61,17 @@
     {
       "site": "Tesera",
       "url": "https://tesera.ru/game/tundra/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/432578"
     }
   ],
   "confidence": "high",
   "importedFrom": [
     "raw-images/IMG_20261206_172055.jpg"
   ],
+  "bggEnrichedAt": "2026-12-07T06:02:23.670Z",
   "cover": "tundra/cover.jpg",
   "gallery": []
 }

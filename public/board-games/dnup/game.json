@@ -1,0 +1,59 @@
+{
+  "slug": "dnup",
+  "title": "dnup",
+  "originalTitle": "down-up",
+  "description": "Карточная игра, в которой нужно первым избавиться от карт. У каждой карты два числа на противоположных сторонах: карты можно переставлять, переворачивать всю руку, перебивать комбинации соперников и забирать карты со стола.",
+  "authors": [
+    "Kei Kajino",
+    "Kei Kajino (梶野 桂)"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 5,
+  "playTime": 15,
+  "playTimeMax": 20,
+  "minAge": 8,
+  "year": 2026,
+  "complexity": 1.33,
+  "categories": [
+    "Со специальными колодами",
+    "Абстрактная",
+    "Card Game"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Ladder Climbing"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.94,
+      "scale": 10,
+      "votes": 24,
+      "url": "https://tesera.ru/game/dnup/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.24,
+      "scale": 10,
+      "votes": 4041,
+      "url": "https://boardgamegeek.com/boardgame/432456"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/dnup/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/432456"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:46:55.146Z",
+  "cover": "dnup/cover.jpg",
+  "gallery": [
+    "dnup/gallery-1.jpg"
+  ]
+}

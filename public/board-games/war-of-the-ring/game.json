@@ -1,0 +1,82 @@
+{
+  "slug": "war-of-the-ring",
+  "title": "Война Кольца",
+  "originalTitle": "War of the Ring",
+  "description": "Асимметричная стратегия о противостоянии свободных народов и войск Саурона. Армии Тьмы стремятся захватить крепости и найти Кольцо, а силы Света проводят Братство к Роковой горе или пытаются одержать военную победу. Поддерживаются режимы для двух, трёх и четырёх игроков.",
+  "authors": [
+    "Roberto Di Meglio",
+    "Marco Maggi",
+    "Francesco Nepitello",
+    "Bob Naismith",
+    "John Howe",
+    "Fabio Maiorana",
+    "Matteo Macchi",
+    "Mizio Mencarini"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 120,
+  "playTimeMax": 120,
+  "minAge": 12,
+  "year": 2004,
+  "complexity": 3.85,
+  "categories": [
+    "Приключения",
+    "Фэнтези",
+    "Миниатюры",
+    "Поп-культура",
+    "Строительство",
+    "Варгейм",
+    "Adventure",
+    "Fantasy",
+    "Fighting",
+    "Novel-based",
+    "Territory Building",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Action Points",
+    "Area Majority / Influence",
+    "Area Movement",
+    "Campaign / Battle Card Driven",
+    "Dice Rolling"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.71,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/war_of_the_ring/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.78,
+      "scale": 10,
+      "votes": 11025,
+      "url": "https://boardgamegeek.com/boardgame/9609"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.05,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1173"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/war_of_the_ring"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/9609"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T07:20:10.813Z",
+  "cover": "war-of-the-ring/cover.jpg",
+  "gallery": []
+}

@@ -1,0 +1,72 @@
+{
+  "slug": "glory-a-game-of-knights",
+  "title": "История рыцаря",
+  "originalTitle": "Glory: A Game of Knights",
+  "description": "Стратегическая игра о рыцарских турнирах. Игроки готовятся к поединкам: приобретают доспехи и скакунов, молятся, заручаются поддержкой горожан, а затем сражаются с соперниками и зарабатывают славу и титулы.",
+  "authors": [
+    "Dominik \"Lir\" Mucha",
+    "Marcin \"Wis\" Wisthal",
+    "Jarek Nocoń",
+    "Radosław Jaszczuk",
+    "Tymoteusz Chliszcz"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 45,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2020,
+  "complexity": 2.87,
+  "categories": [
+    "Кубики",
+    "Сражения",
+    "Средневековые",
+    "Спорт",
+    "Dice",
+    "Fighting",
+    "Medieval",
+    "Sports"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "End Game Bonuses",
+    "Modular Board",
+    "Re-rolling and Locking",
+    "Set Collection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.92,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/glory_a_game_of_knights/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.46,
+      "scale": 10,
+      "votes": 907,
+      "url": "https://boardgamegeek.com/boardgame/206757"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/glory_a_game_of_knights"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/206757"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T10:03:29.507Z",
+  "cover": "glory-a-game-of-knights/cover.jpg",
+  "gallery": [
+    "glory-a-game-of-knights/gallery-1.jpg",
+    "glory-a-game-of-knights/gallery-2.jpg",
+    "glory-a-game-of-knights/gallery-3.jpg"
+  ]
+}

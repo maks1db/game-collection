@@ -1,0 +1,30 @@
+{
+  "slug": "stuka-drugie-miry",
+  "title": "Штука: Другие миры",
+  "originalTitle": null,
+  "description": "",
+  "authors": [],
+  "minPlayers": 3,
+  "maxPlayers": 7,
+  "playTime": 40,
+  "playTimeMax": 60,
+  "minAge": 12,
+  "year": 2021,
+  "complexity": null,
+  "categories": [],
+  "mechanics": [],
+  "ratings": [],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/stuka_drugie_miry"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091721.jpg"
+  ],
+  "bggEnrichedAt": null,
+  "cover": "stuka-drugie-miry/cover.jpg",
+  "gallery": []
+}

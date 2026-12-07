@@ -1,0 +1,47 @@
+{
+  "slug": "mr-face",
+  "title": "Mr. Face",
+  "originalTitle": "Mr. Face",
+  "description": "Компанейская игра, в которой игрок с помощью тайлов разной формы изображает на лице эмоцию и смысл фразы с карточки, а остальные пытаются её угадать.",
+  "authors": [
+    "Дзюн Сасаки",
+    "Jun Sasaki"
+  ],
+  "minPlayers": 3,
+  "maxPlayers": 6,
+  "playTime": 20,
+  "playTimeMax": 20,
+  "minAge": 9,
+  "year": 2018,
+  "complexity": 1,
+  "categories": [
+    "Юмор",
+    "Абстрактная",
+    "Party Game"
+  ],
+  "mechanics": [],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 6.05,
+      "scale": 10,
+      "votes": 267,
+      "url": "https://boardgamegeek.com/boardgame/267945"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/mr-face/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/267945"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T09:43:35.348Z",
+  "cover": "mr-face/cover.jpg",
+  "gallery": []
+}

@@ -7,9 +7,10 @@ import { getGameAssetUrl, getRatingScore, type Game } from '../model/types'
 interface GameCardProps {
   game: Game
   onSelect: (game: Game) => void
+  eagerImage?: boolean
 }
 
-export function GameCard({ game, onSelect }: GameCardProps) {
+export function GameCard({ game, onSelect, eagerImage = false }: GameCardProps) {
   const rating = getRatingScore(game)
 
   return (
@@ -25,14 +26,17 @@ export function GameCard({ game, onSelect }: GameCardProps) {
             <img
               src={getGameAssetUrl(game.cover)}
               alt={`Обложка игры «${game.title}»`}
-              loading="lazy"
+              loading={eagerImage ? 'eager' : 'lazy'}
             />
           ) : (
             <Dices size={54} strokeWidth={1.25} />
           )}
         </button>
         {rating !== null && (
-          <span className="game-card__rating" title="Рейтинг BoardGameGeek или наивысший из доступных источников">
+          <span
+            className="game-card__rating"
+            title="Рейтинг BoardGameGeek или наивысший из доступных источников"
+          >
             <Star size={14} fill="currentColor" /> {rating.toFixed(1)}
           </span>
         )}

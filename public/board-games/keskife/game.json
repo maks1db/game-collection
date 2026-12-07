@@ -1,0 +1,76 @@
+{
+  "slug": "keskife",
+  "title": "Кескифе?",
+  "originalTitle": "Keskifé?",
+  "description": "Весёлая игра на актёрские способности: кубики выбирают действие, которое почти все участники одновременно изображают. Один или два игрока не знают задания и притворяются обезьянами, повторяя за остальными, а в конце раунда компания голосованием пытается их вычислить.",
+  "authors": [
+    "Julien Sentis",
+    "Tony Rochon",
+    "Faya Khamidulina"
+  ],
+  "minPlayers": 4,
+  "maxPlayers": 12,
+  "playTime": 15,
+  "playTimeMax": 15,
+  "minAge": 8,
+  "year": 2016,
+  "complexity": 1,
+  "categories": [
+    "Вечеринка",
+    "Карточная",
+    "Детская",
+    "Юмор",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Acting",
+    "Hidden Roles",
+    "Team-Based Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 5.9,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/keskife/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.07,
+      "scale": 10,
+      "votes": 237,
+      "url": "https://boardgamegeek.com/boardgame/192345"
+    },
+    {
+      "source": "Tesera",
+      "value": 5.95,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1045041"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/keskife"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/192345"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [
+    "raw-images/IMG_20261207_091743.jpg"
+  ],
+  "bggEnrichedAt": "2026-12-07T06:46:16.689Z",
+  "cover": "keskife/cover.jpg",
+  "gallery": [
+    "keskife/gallery-1.jpg",
+    "keskife/gallery-2.jpg",
+    "keskife/gallery-3.jpg",
+    "keskife/gallery-4.jpg",
+    "keskife/gallery-5.jpg"
+  ]
+}
