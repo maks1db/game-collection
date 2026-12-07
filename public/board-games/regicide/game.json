@@ -1,0 +1,80 @@
+{
+  "slug": "regicide",
+  "title": "Regicide",
+  "originalTitle": "Regicide",
+  "description": "Кооперативная карточная игра на стандартной колоде: игроки сообщают побеждают 12 врагов, атакуют картами и сбрасывают карты для защиты от ответных ударов.",
+  "authors": [
+    "Paul Abrahams",
+    "Luke Badger",
+    "Andy Richdale"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 10,
+  "playTimeMax": 30,
+  "minAge": 10,
+  "year": 2020,
+  "complexity": 1.98,
+  "categories": [
+    "Абстрактные",
+    "Фэнтези",
+    "Карточная",
+    "Card Game",
+    "Fantasy",
+    "Fighting"
+  ],
+  "mechanics": [
+    "Card Play Conflict Resolution",
+    "Communication Limits",
+    "Cooperative Game",
+    "Hand Management",
+    "Solo / Solitaire Game"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 6.69,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/regicide_3/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 8.5,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1848053"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.39,
+      "scale": 10,
+      "votes": 9871,
+      "url": "https://boardgamegeek.com/boardgame/306583"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/regicide_3"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/306583"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-07T14:58:41.002Z",
+  "cover": "regicide/cover.jpg",
+  "gallery": [
+    "regicide/gallery-1.jpg",
+    "regicide/gallery-2.jpg",
+    "regicide/gallery-3.jpg",
+    "regicide/gallery-4.jpg",
+    "regicide/gallery-5.jpg",
+    "regicide/gallery-6.jpg",
+    "regicide/gallery-7.jpg",
+    "regicide/gallery-8.jpg"
+  ]
+}
