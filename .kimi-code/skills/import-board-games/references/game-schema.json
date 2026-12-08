@@ -69,7 +69,8 @@
     },
     "confidence": { "enum": ["high", "medium", "low"] },
     "importedFrom": { "type": "array", "items": { "type": "string" } },
-    "bggEnrichedAt": { "type": ["string", "null"], "format": "date-time" }
+    "bggEnrichedAt": { "type": ["string", "null"], "format": "date-time" },
+    "bgaSearchedAt": { "type": ["string", "null"], "format": "date-time" }
   },
   "examples": [
     {

@@ -9,6 +9,7 @@ import {
   saveGameSchema,
   validateCatalog,
 } from './tools/catalog.js'
+import { recordBgaSearch, recordBgaSearchSchema } from './tools/bga.js'
 import { enrichBggGame, enrichBggGameSchema } from './tools/enrichment.js'
 import {
   listImagesSchema,
@@ -75,6 +76,16 @@ server.registerTool(
     inputSchema: enrichBggGameSchema,
   },
   async (args) => enrichBggGame(args),
+)
+
+server.registerTool(
+  'record_bga_search',
+  {
+    description:
+      'Сохраняет результат поиска одной игры на Board Game Arena: добавляет проверенную ссылку gamepanel в sources или только отметку bgaSearchedAt, если игра не найдена',
+    inputSchema: recordBgaSearchSchema,
+  },
+  async (args) => recordBgaSearch(args),
 )
 
 server.registerTool(

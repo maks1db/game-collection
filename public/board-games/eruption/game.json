@@ -54,6 +54,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/88594"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=akeruption"
     }
   ],
   "confidence": "high",
@@ -61,6 +65,7 @@
     "raw-images/IMG_20261206_183324.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:47:40.008Z",
+  "bgaSearchedAt": "2026-12-08T08:16:44.606Z",
   "cover": "eruption/cover.jpg",
   "gallery": [
     "eruption/gallery-1.jpg"

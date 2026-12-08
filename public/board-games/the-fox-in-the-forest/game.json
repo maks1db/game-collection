@@ -61,6 +61,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/221965"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=thefoxintheforest"
     }
   ],
   "confidence": "high",
@@ -68,6 +72,7 @@
     "raw-images/IMG_20261206_175340.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T05:27:20.597Z",
+  "bgaSearchedAt": "2026-12-08T08:22:47.831Z",
   "cover": "the-fox-in-the-forest/cover.jpg",
   "gallery": []
 }

@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/342942"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=arknova"
     }
   ],
   "confidence": "high",
@@ -66,6 +70,7 @@
     "raw-images/IMG_20261206_172106.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:17:07.157Z",
+  "bgaSearchedAt": "2026-12-08T07:13:09.313Z",
   "cover": "ark-nova/cover.jpg",
   "gallery": []
 }

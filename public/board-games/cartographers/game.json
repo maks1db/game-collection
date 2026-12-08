@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/263918"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=cartographers"
     }
   ],
   "confidence": "high",
@@ -66,6 +70,7 @@
     "raw-images/IMG_20261206_141624.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:21:23.287Z",
+  "bgaSearchedAt": "2026-12-08T07:45:09.217Z",
   "cover": "cartographers/cover.jpg",
   "gallery": [
     "cartographers/gallery-1.jpg",

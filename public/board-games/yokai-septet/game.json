@@ -51,6 +51,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/251433"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=yokaiseptet"
     }
   ],
   "confidence": "high",
@@ -58,6 +62,7 @@
     "raw-images/IMG_20261206_183918.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T05:40:44.991Z",
+  "bgaSearchedAt": "2026-12-08T08:08:03.140Z",
   "cover": "yokai-septet/cover.jpg",
   "gallery": [
     "yokai-septet/gallery-1.jpg",

@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/65244"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=forbiddenisland"
     }
   ],
   "confidence": "high",
@@ -66,6 +70,7 @@
     "raw-images/IMG_20261206_183343.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:50:18.934Z",
+  "bgaSearchedAt": "2026-12-08T07:28:16.875Z",
   "cover": "forbidden-island/cover.jpg",
   "gallery": [
     "forbidden-island/gallery-1.jpg"

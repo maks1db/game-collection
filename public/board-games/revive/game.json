@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/332772"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=revive"
     }
   ],
   "confidence": "high",
@@ -67,6 +71,7 @@
     "raw-images/IMG_20261206_172106.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:32:01.532Z",
+  "bgaSearchedAt": "2026-12-08T07:59:21.124Z",
   "cover": "revive/cover.jpg",
   "gallery": [
     "revive/gallery-1.jpg"

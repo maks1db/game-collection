@@ -60,6 +60,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/300877"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=newyorkzoo"
     }
   ],
   "confidence": "high",
@@ -68,6 +72,7 @@
     "raw-images/IMG_20261206_183950.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:19:28.362Z",
+  "bgaSearchedAt": "2026-12-08T07:35:33.293Z",
   "cover": "new-york-zoo/cover.jpg",
   "gallery": [
     "new-york-zoo/gallery-1.jpg"

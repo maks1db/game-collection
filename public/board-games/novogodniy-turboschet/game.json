@@ -10,12 +10,14 @@
   "playTimeMax": 20,
   "minAge": 6,
   "year": 2020,
+  "complexity": null,
   "categories": [
     "Детская",
     "Обучающие",
     "Математика",
     "В реальном времени"
   ],
+  "mechanics": [],
   "ratings": [],
   "sources": [
     {
@@ -35,6 +37,8 @@
   "importedFrom": [
     "raw-images/IMG_20261206_183315.jpg"
   ],
+  "bggEnrichedAt": null,
+  "bgaSearchedAt": "2026-12-08T07:56:19.462Z",
   "cover": null,
   "gallery": []
 }

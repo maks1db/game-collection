@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/219513"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=barenpark"
     }
   ],
   "confidence": "high",
@@ -67,6 +71,7 @@
     "raw-images/IMG_20261206_183950.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:19:07.667Z",
+  "bgaSearchedAt": "2026-12-08T07:20:28.405Z",
   "cover": "barenpark/cover.jpg",
   "gallery": [
     "barenpark/gallery-1.jpg"

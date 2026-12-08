@@ -60,6 +60,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/164928"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=orleans"
     }
   ],
   "confidence": "high",
@@ -67,6 +71,7 @@
     "raw-images/IMG_20261206_141624.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:23:33.224Z",
+  "bgaSearchedAt": "2026-12-08T07:37:13.179Z",
   "cover": "orleans/cover.jpg",
   "gallery": [
     "orleans/gallery-1.jpg"

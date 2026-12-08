@@ -62,6 +62,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/158899"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=coltexpress"
     }
   ],
   "confidence": "high",
@@ -69,6 +73,7 @@
     "raw-images/IMG_20261207_171014.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T14:29:36.175Z",
+  "bgaSearchedAt": "2026-12-08T07:23:34.680Z",
   "cover": "colt-express/cover.jpg",
   "gallery": [
     "colt-express/gallery-1.jpg",

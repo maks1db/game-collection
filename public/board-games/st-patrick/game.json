@@ -58,6 +58,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/347146"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=stpatrick"
     }
   ],
   "confidence": "high",
@@ -65,6 +69,7 @@
     "raw-images/IMG_20261207_091736.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T06:43:02.783Z",
+  "bgaSearchedAt": "2026-12-08T08:02:11.232Z",
   "cover": "st-patrick/cover.jpg",
   "gallery": [
     "st-patrick/gallery-1.jpg"

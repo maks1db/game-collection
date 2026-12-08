@@ -51,11 +51,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/357563"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=akropolis"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T10:01:33.149Z",
+  "bgaSearchedAt": "2026-12-08T07:43:43.913Z",
   "cover": "akropolis/cover.jpg",
   "gallery": [
     "akropolis/gallery-1.jpg"

@@ -64,6 +64,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/173346"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=sevenwondersduel"
     }
   ],
   "confidence": "high",
@@ -71,6 +75,7 @@
     "raw-images/IMG_20261206_172053.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:14:34.795Z",
+  "bgaSearchedAt": "2026-12-08T07:43:43.909Z",
   "cover": "7-wonders-duel/cover.jpg",
   "gallery": []
 }

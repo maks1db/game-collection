@@ -52,6 +52,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/124361"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=concordia"
     }
   ],
   "confidence": "high",
@@ -59,6 +63,7 @@
     "raw-images/IMG_20261206_183340.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:45:01.778Z",
+  "bgaSearchedAt": "2026-12-08T07:23:34.681Z",
   "cover": "concordia/cover.jpg",
   "gallery": []
 }

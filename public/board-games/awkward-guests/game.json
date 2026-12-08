@@ -62,6 +62,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/188866"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=awkwardgueststhewaltoncase"
     }
   ],
   "confidence": "high",
@@ -69,6 +73,7 @@
     "raw-images/IMG_20261206_183905.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:18:44.370Z",
+  "bgaSearchedAt": "2026-12-08T07:13:09.314Z",
   "cover": "awkward-guests/cover.jpg",
   "gallery": [
     "awkward-guests/gallery-1.jpg",

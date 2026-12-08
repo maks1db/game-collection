@@ -47,11 +47,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/432456"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=dnup"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T09:46:55.146Z",
+  "bgaSearchedAt": "2026-12-08T07:46:22.851Z",
   "cover": "dnup/cover.jpg",
   "gallery": [
     "dnup/gallery-1.jpg"

@@ -66,6 +66,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/126163"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=tzolkin"
     }
   ],
   "confidence": "high",
@@ -74,6 +78,7 @@
     "raw-images/IMG_20261206_172058.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T05:34:08.272Z",
+  "bgaSearchedAt": "2026-12-08T08:06:07.121Z",
   "cover": "tzolkin-the-mayan-calendar/cover.jpg",
   "gallery": []
 }

@@ -35,6 +35,7 @@ export interface Game {
   confidence: RecognitionConfidence
   importedFrom: string[]
   bggEnrichedAt?: string | null
+  bgaSearchedAt?: string | null
 }
 
 export function getGameAssetUrl(path: string): string {

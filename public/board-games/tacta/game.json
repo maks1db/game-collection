@@ -53,11 +53,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/401636"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=tacta"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T09:54:23.298Z",
+  "bgaSearchedAt": "2026-12-08T08:02:11.241Z",
   "cover": "tacta/cover.jpg",
   "gallery": []
 }

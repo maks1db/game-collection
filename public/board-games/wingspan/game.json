@@ -64,6 +64,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/266192"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=wingspan"
     }
   ],
   "confidence": "high",
@@ -72,6 +76,7 @@
     "raw-images/IMG_20261206_172101.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T05:39:34.641Z",
+  "bgaSearchedAt": "2026-12-08T08:07:27.434Z",
   "cover": "wingspan/cover.jpg",
   "gallery": [
     "wingspan/gallery-1.jpg"

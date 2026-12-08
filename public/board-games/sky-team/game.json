@@ -58,6 +58,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/373106"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=skyteam"
     }
   ],
   "confidence": "high",
@@ -65,6 +69,7 @@
     "raw-images/IMG_20261206_141624.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:58:12.150Z",
+  "bgaSearchedAt": "2026-12-08T08:00:36.607Z",
   "cover": "sky-team/cover.jpg",
   "gallery": [
     "sky-team/gallery-1.jpg"

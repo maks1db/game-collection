@@ -61,6 +61,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/148228"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=splendor"
     }
   ],
   "confidence": "high",
@@ -68,6 +72,7 @@
     "raw-images/IMG_20261206_181533.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:58:58.567Z",
+  "bgaSearchedAt": "2026-12-08T08:21:28.371Z",
   "cover": "splendor/cover.jpg",
   "gallery": [
     "splendor/gallery-1.jpg",

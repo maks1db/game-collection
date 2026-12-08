@@ -56,6 +56,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/448428"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=moustache"
     }
   ],
   "confidence": "high",
@@ -63,6 +67,7 @@
     "raw-images/IMG_20261206_183908.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:17:57.821Z",
+  "bgaSearchedAt": "2026-12-08T07:35:33.286Z",
   "cover": "moustache/cover.jpg",
   "gallery": []
 }

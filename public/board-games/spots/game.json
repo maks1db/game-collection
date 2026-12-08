@@ -58,6 +58,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/372559"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=spots"
     }
   ],
   "confidence": "high",
@@ -65,6 +69,7 @@
     "raw-images/IMG_20261206_183402.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:59:21.068Z",
+  "bgaSearchedAt": "2026-12-08T08:02:11.230Z",
   "cover": "spots/cover.jpg",
   "gallery": [
     "spots/gallery-1.jpg"

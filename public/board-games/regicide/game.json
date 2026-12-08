@@ -61,11 +61,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/306583"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=regicide"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T14:58:41.002Z",
+  "bgaSearchedAt": "2026-12-08T07:01:29.476Z",
   "cover": "regicide/cover.jpg",
   "gallery": [
     "regicide/gallery-1.jpg",

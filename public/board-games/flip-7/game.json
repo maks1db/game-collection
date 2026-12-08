@@ -58,6 +58,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/420087"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=flipseven"
     }
   ],
   "confidence": "high",
@@ -65,6 +69,7 @@
     "raw-images/IMG_20261206_183938.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:59:01.093Z",
+  "bgaSearchedAt": "2026-12-08T08:17:37.680Z",
   "cover": "flip-7/cover.jpg",
   "gallery": [
     "flip-7/gallery-1.jpg",

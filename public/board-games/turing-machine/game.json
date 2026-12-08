@@ -52,11 +52,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/356123"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=turingmachine"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T07:20:14.507Z",
+  "bgaSearchedAt": "2026-12-08T08:06:07.118Z",
   "cover": "turing-machine/cover.jpg",
   "gallery": [
     "turing-machine/gallery-1.jpg",

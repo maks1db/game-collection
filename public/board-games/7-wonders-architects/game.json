@@ -50,6 +50,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/346703"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=sevenwondersarchitects"
     }
   ],
   "confidence": "high",
@@ -57,6 +61,7 @@
     "raw-images/IMG_20261206_172053.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:14:12.246Z",
+  "bgaSearchedAt": "2026-12-08T07:43:43.908Z",
   "cover": "7-wonders-architects/cover.jpg",
   "gallery": []
 }

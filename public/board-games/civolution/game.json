@@ -64,11 +64,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/400602"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=civolution"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T14:40:15.756Z",
+  "bgaSearchedAt": "2026-12-08T07:23:34.671Z",
   "cover": "civolution/cover.jpg",
   "gallery": [
     "civolution/gallery-1.jpg",

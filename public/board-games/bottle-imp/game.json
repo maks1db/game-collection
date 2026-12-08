@@ -50,6 +50,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/413364"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=bottleimp"
     }
   ],
   "confidence": "high",
@@ -57,6 +61,7 @@
     "raw-images/IMG_20261206_183922.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:35:28.186Z",
+  "bgaSearchedAt": "2026-12-08T07:20:28.416Z",
   "cover": "bottle-imp/cover.jpg",
   "gallery": [
     "bottle-imp/gallery-1.jpg",

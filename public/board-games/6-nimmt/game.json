@@ -62,6 +62,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/432"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=sechsnimmt"
     }
   ],
   "confidence": "high",
@@ -69,6 +73,7 @@
     "raw-images/IMG_20261206_183357.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:13:49.678Z",
+  "bgaSearchedAt": "2026-12-08T07:43:43.907Z",
   "cover": "6-nimmt/cover.jpg",
   "gallery": [
     "6-nimmt/gallery-1.jpg"

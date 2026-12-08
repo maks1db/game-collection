@@ -65,6 +65,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/167791"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=terraformingmars"
     }
   ],
   "confidence": "high",
@@ -72,6 +76,7 @@
     "raw-images/IMG_20261206_183354.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T21:01:39.782Z",
+  "bgaSearchedAt": "2026-12-08T08:22:16.083Z",
   "cover": "terraforming-mars/cover.jpg",
   "gallery": [
     "terraforming-mars/gallery-1.jpg"

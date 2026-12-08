@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/371942"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=thewhitecastle"
     }
   ],
   "confidence": "high",
@@ -66,6 +70,7 @@
     "raw-images/IMG_20261206_141624.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T05:29:35.218Z",
+  "bgaSearchedAt": "2026-12-08T08:24:15.584Z",
   "cover": "the-white-castle/cover.jpg",
   "gallery": [
     "the-white-castle/gallery-1.jpg",

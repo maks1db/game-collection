@@ -62,6 +62,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/276025"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=maracaibo"
     }
   ],
   "confidence": "high",
@@ -69,6 +73,7 @@
     "raw-images/IMG_20261206_141624.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:12:35.891Z",
+  "bgaSearchedAt": "2026-12-08T08:20:17.296Z",
   "cover": "maracaibo/cover.jpg",
   "gallery": [
     "maracaibo/gallery-1.jpg",

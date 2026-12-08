@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/387780"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=ratsofwistar"
     }
   ],
   "confidence": "high",
@@ -66,6 +70,7 @@
     "raw-images/IMG_20261206_172058.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:30:52.814Z",
+  "bgaSearchedAt": "2026-12-08T07:59:21.119Z",
   "cover": "rats-of-wistar/cover.jpg",
   "gallery": []
 }

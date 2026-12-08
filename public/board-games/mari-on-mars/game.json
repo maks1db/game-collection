@@ -13,7 +13,9 @@
   "playTimeMax": 30,
   "minAge": 10,
   "year": 2023,
+  "complexity": null,
   "categories": [],
+  "mechanics": [],
   "ratings": [
     {
       "source": "Nastolio",
@@ -40,6 +42,8 @@
   "importedFrom": [
     "raw-images/IMG_20261206_183312.jpg"
   ],
+  "bggEnrichedAt": null,
+  "bgaSearchedAt": "2026-12-08T07:54:21.057Z",
   "cover": "mari-on-mars/cover.jpg",
   "gallery": [
     "mari-on-mars/gallery-1.jpg"

@@ -57,6 +57,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/85250"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=thedwarfking"
     }
   ],
   "confidence": "high",
@@ -64,6 +68,7 @@
     "raw-images/IMG_20261207_091743.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T06:46:07.685Z",
+  "bgaSearchedAt": "2026-12-08T08:03:27.091Z",
   "cover": "the-dwarf-king/cover.jpg",
   "gallery": [
     "the-dwarf-king/gallery-1.jpg",

@@ -58,11 +58,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/462941"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=entropy"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-06T19:47:16.988Z",
+  "bgaSearchedAt": "2026-12-08T07:24:56.897Z",
   "cover": "entropy/cover.jpg",
   "gallery": [
     "entropy/gallery-1.jpg"

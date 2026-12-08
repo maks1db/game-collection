@@ -60,6 +60,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/369899"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=bigtop"
     }
   ],
   "confidence": "high",
@@ -67,6 +71,7 @@
     "raw-images/IMG_20261207_091743.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T06:46:11.579Z",
+  "bgaSearchedAt": "2026-12-08T07:20:28.412Z",
   "cover": "big-top/cover.jpg",
   "gallery": [
     "big-top/gallery-1.jpg",

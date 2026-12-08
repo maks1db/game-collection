@@ -59,6 +59,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/322289"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=darwinsjourney"
     }
   ],
   "confidence": "high",
@@ -66,6 +70,7 @@
     "raw-images/IMG_20261206_172058.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:45:24.217Z",
+  "bgaSearchedAt": "2026-12-08T07:23:34.683Z",
   "cover": "darwins-journey/cover.jpg",
   "gallery": []
 }

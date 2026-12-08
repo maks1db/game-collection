@@ -67,11 +67,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/391163"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=forestshuffle"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T14:42:21.350Z",
+  "bgaSearchedAt": "2026-12-08T08:18:06.736Z",
   "cover": "forest-shuffle/cover.jpg",
   "gallery": [
     "forest-shuffle/gallery-1.jpg",

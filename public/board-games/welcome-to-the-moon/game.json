@@ -54,6 +54,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/339789"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=welcometothemoon"
     }
   ],
   "confidence": "high",
@@ -62,6 +66,7 @@
     "raw-images/IMG_20261206_181509.jpg"
   ],
   "bggEnrichedAt": "2026-12-07T05:37:09.446Z",
+  "bgaSearchedAt": "2026-12-08T08:07:27.430Z",
   "cover": "welcome-to-the-moon/cover.jpg",
   "gallery": [
     "welcome-to-the-moon/gallery-1.jpg",

@@ -66,6 +66,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/391137"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=galacticcruise"
     }
   ],
   "confidence": "high",
@@ -73,6 +77,7 @@
     "raw-images/IMG_20261206_135707.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:51:27.314Z",
+  "bgaSearchedAt": "2026-12-08T07:28:16.884Z",
   "cover": "galactic-cruise/cover.jpg",
   "gallery": []
 }

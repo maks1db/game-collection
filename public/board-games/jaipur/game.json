@@ -58,6 +58,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/54043"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=jaipur"
     }
   ],
   "confidence": "high",
@@ -65,6 +69,7 @@
     "raw-images/IMG_20261206_141624.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:04:09.510Z",
+  "bgaSearchedAt": "2026-12-08T07:29:34.307Z",
   "cover": "jaipur/cover.jpg",
   "gallery": [
     "jaipur/gallery-1.jpg"

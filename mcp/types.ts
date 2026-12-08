@@ -41,6 +41,7 @@ export interface CatalogGame extends Omit<SourceGame, 'coverUrl' | 'galleryUrls'
   confidence: 'high' | 'medium' | 'low'
   importedFrom: string[]
   bggEnrichedAt: string | null
+  bgaSearchedAt: string | null
 }
 
 export interface SearchResult {

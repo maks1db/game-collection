@@ -60,6 +60,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/236457"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=architectsofthewestkingdom"
     }
   ],
   "confidence": "high",
@@ -67,6 +71,7 @@
     "raw-images/IMG_20261206_183350.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:16:44.423Z",
+  "bgaSearchedAt": "2026-12-08T07:13:09.312Z",
   "cover": "architects-of-the-west-kingdom/cover.jpg",
   "gallery": [
     "architects-of-the-west-kingdom/gallery-1.jpg"

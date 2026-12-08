@@ -121,7 +121,7 @@ export async function getCatalogGame({ slug }: { slug: string }) {
 
 export async function saveCatalogGame(
   { game: input }: { game: GameInput },
-  enrichment?: { bggEnrichedAt: string },
+  enrichment?: { bggEnrichedAt?: string; bgaSearchedAt?: string },
 ) {
   const warnings: string[] = []
   try {
@@ -194,6 +194,7 @@ export async function saveCatalogGame(
       confidence: input.confidence,
       importedFrom: uniqueStrings(existing?.importedFrom, input.importedFrom),
       bggEnrichedAt: enrichment?.bggEnrichedAt ?? existing?.bggEnrichedAt ?? null,
+      bgaSearchedAt: enrichment?.bgaSearchedAt ?? existing?.bgaSearchedAt ?? null,
       cover,
       gallery,
     }

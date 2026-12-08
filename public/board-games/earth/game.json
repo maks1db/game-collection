@@ -60,6 +60,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/350184"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=earth"
     }
   ],
   "confidence": "high",
@@ -67,6 +71,7 @@
     "raw-images/IMG_20261206_172101.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T19:46:54.444Z",
+  "bgaSearchedAt": "2026-12-08T08:16:09.593Z",
   "cover": "earth/cover.jpg",
   "gallery": []
 }

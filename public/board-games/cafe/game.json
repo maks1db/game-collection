@@ -60,11 +60,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/284936"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=cafe"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-06T19:20:38.199Z",
+  "bgaSearchedAt": "2026-12-08T08:15:44.926Z",
   "cover": "cafe/cover.jpg",
   "gallery": [
     "cafe/gallery-1.jpg",

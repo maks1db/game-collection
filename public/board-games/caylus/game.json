@@ -54,11 +54,16 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/18602"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=caylus"
     }
   ],
   "confidence": "high",
   "importedFrom": [],
   "bggEnrichedAt": "2026-12-07T07:20:03.217Z",
+  "bgaSearchedAt": "2026-12-08T07:21:58.840Z",
   "cover": "caylus/cover.jpg",
   "gallery": []
 }

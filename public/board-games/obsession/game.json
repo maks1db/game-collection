@@ -57,6 +57,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/231733"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=obsession"
     }
   ],
   "confidence": "high",
@@ -67,6 +71,7 @@
     "raw-images/IMG_20261206_172109.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:22:00.963Z",
+  "bgaSearchedAt": "2026-12-08T07:37:13.173Z",
   "cover": "obsession/cover.jpg",
   "gallery": [
     "obsession/gallery-1.jpg"

@@ -75,6 +75,12 @@ for (const entryPath of index.games) {
       `${slug}: некорректное поле bggEnrichedAt`,
     )
   }
+  if (game.bgaSearchedAt !== undefined && game.bgaSearchedAt !== null) {
+    assert(
+      typeof game.bgaSearchedAt === 'string' && Number.isFinite(Date.parse(game.bgaSearchedAt)),
+      `${slug}: некорректное поле bgaSearchedAt`,
+    )
+  }
 
   for (const [field, minimum] of [
     ['minPlayers', 1],

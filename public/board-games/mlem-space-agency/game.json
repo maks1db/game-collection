@@ -55,6 +55,10 @@
     {
       "site": "BoardGameGeek",
       "url": "https://boardgamegeek.com/boardgame/387378"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=mlem"
     }
   ],
   "confidence": "high",
@@ -62,6 +66,7 @@
     "raw-images/IMG_20261206_183359.jpg"
   ],
   "bggEnrichedAt": "2026-12-06T20:15:16.183Z",
+  "bgaSearchedAt": "2026-12-08T07:54:21.070Z",
   "cover": "mlem-space-agency/cover.jpg",
   "gallery": [
     "mlem-space-agency/gallery-1.jpg"
