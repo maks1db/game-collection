@@ -2,6 +2,7 @@ import { useMemo, useState } from 'react'
 import {
   AlertCircle,
   ArrowDownToLine,
+  Gamepad2,
   Grid3X3,
   LayoutGrid,
   LoaderCircle,
@@ -13,6 +14,7 @@ import {
 import {
   GameCard,
   GameTable,
+  getBoardGameArenaUrl,
   getRatingScore,
   useGameCatalog,
   type Game,
@@ -34,11 +36,13 @@ export function CollectionPage() {
   const [sort, setSort] = useState<SortMode>('title')
   const [sortDirection, setSortDirection] = useState<GameSortDirection>('asc')
   const [view, setView] = useState<ViewMode>('grid')
+  const [onlyBga, setOnlyBga] = useState(false)
   const [selectedGame, setSelectedGame] = useState<Game | null>(null)
 
   const visibleGames = useMemo(() => {
     const normalizedQuery = query.trim().toLocaleLowerCase('ru')
     return games
+      .filter((game) => !onlyBga || getBoardGameArenaUrl(game) !== null)
       .filter((game) =>
         [
           game.title,
@@ -63,7 +67,7 @@ export function CollectionPage() {
         if (result === 0) return a.title.localeCompare(b.title, 'ru')
         return sortDirection === 'asc' ? result : -result
       })
-  }, [games, query, sort, sortDirection])
+  }, [games, onlyBga, query, sort, sortDirection])
 
   function changeSort(nextSort: SortMode) {
     setSort(nextSort)
@@ -163,13 +167,13 @@ export function CollectionPage() {
             </div>
             <button
               type="button"
-              className="icon-button"
-              title="Перечитать каталог"
-              aria-label="Перечитать каталог"
-              disabled={status === 'loading'}
-              onClick={reload}
+              className={`icon-button bga-filter-button ${onlyBga ? 'is-active' : ''}`}
+              title={onlyBga ? 'Показать все игры' : 'Показать только игры на BGA'}
+              aria-label={onlyBga ? 'Показать все игры' : 'Показать только игры на BGA'}
+              aria-pressed={onlyBga}
+              onClick={() => setOnlyBga((value) => !value)}
             >
-              <RefreshCw size={18} className={status === 'loading' ? 'spin' : ''} />
+              <Gamepad2 size={17} /> BGA
             </button>
             <button
               type="button"
@@ -214,13 +218,20 @@ export function CollectionPage() {
                 ))}
               </div>
             )
-          ) : query ? (
+          ) : query || onlyBga ? (
             <div className="catalog-state catalog-state--search">
               <Search size={30} />
               <h3>Ничего не нашлось</h3>
-              <p>Попробуйте изменить запрос или очистить поиск.</p>
-              <Button variant="secondary" size="small" onClick={() => setQuery('')}>
-                Сбросить поиск
+              <p>Попробуйте изменить запрос или сбросить фильтры.</p>
+              <Button
+                variant="secondary"
+                size="small"
+                onClick={() => {
+                  setQuery('')
+                  setOnlyBga(false)
+                }}
+              >
+                Сбросить фильтры
               </Button>
             </div>
           ) : (

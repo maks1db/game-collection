@@ -42,6 +42,18 @@ export function getGameAssetUrl(path: string): string {
   return `./board-games/${path}`
 }
 
+export function getBoardGameArenaUrl(game: Game): string | null {
+  const source = game.sources.find((item) => {
+    try {
+      const hostname = new URL(item.url).hostname
+      return hostname === 'boardgamearena.com' || hostname.endsWith('.boardgamearena.com')
+    } catch {
+      return false
+    }
+  })
+  return source?.url ?? null
+}
+
 export function getRatingScore(game: Game): number | null {
   const bggRating = game.ratings.find((rating) => rating.source === 'BoardGameGeek')
   if (bggRating) return (bggRating.value / bggRating.scale) * 10

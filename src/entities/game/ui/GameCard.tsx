@@ -1,8 +1,8 @@
-import { Clock3, Dices, Star, UsersRound } from 'lucide-react'
+import { Clock3, Dices, Gamepad2, Star, UsersRound } from 'lucide-react'
 
 import { formatPlayers, formatPlayTime } from '@/shared/lib/format'
 
-import { getGameAssetUrl, getRatingScore, type Game } from '../model/types'
+import { getBoardGameArenaUrl, getGameAssetUrl, getRatingScore, type Game } from '../model/types'
 
 interface GameCardProps {
   game: Game
@@ -12,6 +12,7 @@ interface GameCardProps {
 
 export function GameCard({ game, onSelect, eagerImage = false }: GameCardProps) {
   const rating = getRatingScore(game)
+  const boardGameArenaUrl = getBoardGameArenaUrl(game)
 
   return (
     <article className="game-card">
@@ -32,6 +33,11 @@ export function GameCard({ game, onSelect, eagerImage = false }: GameCardProps) 
             <Dices size={54} strokeWidth={1.25} />
           )}
         </button>
+        {boardGameArenaUrl && (
+          <span className="game-card__bga" title="Доступна на Board Game Arena">
+            <Gamepad2 size={13} /> BGA
+          </span>
+        )}
         {rating !== null && (
           <span
             className="game-card__rating"

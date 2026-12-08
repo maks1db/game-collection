@@ -4,13 +4,14 @@ import {
   Clock3,
   Dices,
   ExternalLink,
+  Gamepad2,
   Maximize2,
   Star,
   UserRound,
   UsersRound,
 } from 'lucide-react'
 
-import { getGameAssetUrl, type Game } from '@/entities/game'
+import { getBoardGameArenaUrl, getGameAssetUrl, type Game } from '@/entities/game'
 import { formatPlayers, formatPlayTime } from '@/shared/lib/format'
 import { Modal } from '@/shared/ui/Modal'
 
@@ -23,6 +24,7 @@ interface GameDetailsDialogProps {
 
 export function GameDetailsDialog({ game, onClose }: GameDetailsDialogProps) {
   const [galleryIndex, setGalleryIndex] = useState<number | null>(null)
+  const boardGameArenaUrl = getBoardGameArenaUrl(game)
 
   return (
     <>
@@ -76,6 +78,20 @@ export function GameDetailsDialog({ game, onClose }: GameDetailsDialogProps) {
                 </div>
               )}
             </div>
+
+            {boardGameArenaUrl && (
+              <a
+                className="game-details__bga"
+                href={boardGameArenaUrl}
+                target="_blank"
+                rel="noreferrer"
+              >
+                <Gamepad2 size={20} />
+                <span>Доступна на Board Game Arena</span>
+                <strong>Открыть игру</strong>
+                <ExternalLink size={15} />
+              </a>
+            )}
 
             {game.ratings.length > 0 && (
               <section className="game-details__section">
