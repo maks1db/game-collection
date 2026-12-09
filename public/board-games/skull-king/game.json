@@ -1,0 +1,82 @@
+{
+  "slug": "skull-king",
+  "title": "Skull King",
+  "originalTitle": "Skull King",
+  "description": "Карточная игра на взятки, в которой игроки одновременно заявляют, сколько взяток рассчитывают взять в каждом из десяти раундов. За точный прогноз начисляются очки, а ошибка в любую сторону приводит к штрафу. Козыри, пираты, русалки и другие особые карты позволяют менять силу взяток и получать дополнительные бонусы.",
+  "authors": [
+    "Brent Beck",
+    "Apryl Stott",
+    "Eckhard Freytag",
+    "Jeffrey Beck"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 8,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 8,
+  "year": 2013,
+  "complexity": 1.73,
+  "categories": [
+    "Карточная",
+    "Морские",
+    "Пираты",
+    "Card Game",
+    "Nautical",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Predictive Bid",
+    "Rock-Paper-Scissors",
+    "Trick-taking"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.03,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/skull_king/reviews"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.31,
+      "scale": 10,
+      "votes": 66,
+      "url": "https://tesera.ru/game/skull-king/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.53,
+      "scale": 10,
+      "votes": 16843,
+      "url": "https://boardgamegeek.com/boardgame/150145"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/skull_king"
+    },
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/skull-king/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/150145"
+    },
+    {
+      "site": "Board Game Arena",
+      "url": "https://boardgamearena.com/gamepanel?game=skullking"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-09T09:14:52.010Z",
+  "bgaSearchedAt": "2026-12-09T09:17:10.649Z",
+  "cover": "skull-king/cover.jpg",
+  "gallery": [
+    "skull-king/gallery-1.jpg"
+  ]
+}
