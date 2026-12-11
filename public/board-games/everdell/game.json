@@ -1,0 +1,77 @@
+{
+  "slug": "everdell",
+  "title": "Эверделл",
+  "originalTitle": "Everdell",
+  "description": "Стратегическая игра о развитии поселений в сказочной лесной долине. Игроки размещают работников, собирают ресурсы и выкладывают карты построек и существ в собственный город, стремясь принести ему процветание до наступления зимы. Есть одиночный режим.",
+  "authors": [
+    "James A. Wilson",
+    "Cody Jones",
+    "Dann May",
+    "Andrew Bosley"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 80,
+  "minAge": 10,
+  "year": 2018,
+  "complexity": 2.84,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Строительство",
+    "Фэнтези",
+    "Animals",
+    "Card Game",
+    "City Building",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Contracts",
+    "End Game Bonuses",
+    "Hand Management",
+    "Income",
+    "Open Drafting"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.79,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/everdell/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.97,
+      "scale": 10,
+      "votes": 71158,
+      "url": "https://boardgamegeek.com/boardgame/199792"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/everdell"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/199792"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:39:54.726Z",
+  "bgaSearchedAt": null,
+  "cover": "everdell/cover.jpg",
+  "gallery": [
+    "everdell/gallery-1.jpg",
+    "everdell/gallery-2.jpg",
+    "everdell/gallery-3.jpg",
+    "everdell/gallery-4.jpg",
+    "everdell/gallery-5.jpg",
+    "everdell/gallery-6.jpg",
+    "everdell/gallery-7.jpg",
+    "everdell/gallery-8.jpg"
+  ]
+}

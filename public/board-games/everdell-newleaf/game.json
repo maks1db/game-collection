@@ -1,0 +1,60 @@
+{
+  "slug": "everdell-newleaf",
+  "title": "Эверделл. Лесной экспресс",
+  "originalTitle": "Everdell: Newleaf",
+  "description": "Дополнение для «Эверделла» с железнодорожной тематикой приглашает посетить станцию «Новый Лист» и удалённые уголки долины, добавляя новые игровые возможности и компоненты.",
+  "authors": [
+    "James A. Wilson",
+    "Dann May",
+    "Andrew Bosley"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 100,
+  "minAge": 10,
+  "year": 2021,
+  "complexity": 3.07,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Строительство",
+    "Фэнтези",
+    "Expansion for Base-game"
+  ],
+  "mechanics": [],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.52,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/everdell_newleaf/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.49,
+      "scale": 10,
+      "votes": 2634,
+      "url": "https://boardgamegeek.com/boardgame/332390"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/everdell_newleaf"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/332390"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:41:13.655Z",
+  "bgaSearchedAt": null,
+  "cover": "everdell-newleaf/cover.jpg",
+  "gallery": [
+    "everdell-newleaf/gallery-1.jpg"
+  ]
+}

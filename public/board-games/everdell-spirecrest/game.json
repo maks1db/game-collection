@@ -1,0 +1,74 @@
+{
+  "slug": "everdell-spirecrest",
+  "title": "Эверделл. Острые хребты",
+  "originalTitle": "Everdell: Spirecrest",
+  "description": "Дополнение для «Эверделла» отправляет игроков в горную экспедицию. Карты погоды вводят общие ограничения и меняют условия партии, а открытия и мудрые горные животные помогают преодолевать трудности. Добавляются новые карты и игровые возможности.",
+  "authors": [
+    "James A. Wilson"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 100,
+  "minAge": 14,
+  "year": 2021,
+  "complexity": 3.07,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Строительство",
+    "Animals",
+    "Card Game",
+    "City Building",
+    "Expansion for Base-game",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Events",
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.2,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/everdell_spirecrest/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.26,
+      "scale": 10,
+      "votes": 4359,
+      "url": "https://boardgamegeek.com/boardgame/289056"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/everdell_spirecrest"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/289056"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:40:46.018Z",
+  "bgaSearchedAt": null,
+  "cover": "everdell-spirecrest/cover.jpg",
+  "gallery": [
+    "everdell-spirecrest/gallery-1.jpg",
+    "everdell-spirecrest/gallery-2.jpg",
+    "everdell-spirecrest/gallery-3.jpg",
+    "everdell-spirecrest/gallery-4.jpg",
+    "everdell-spirecrest/gallery-5.jpg",
+    "everdell-spirecrest/gallery-6.jpg",
+    "everdell-spirecrest/gallery-7.jpg",
+    "everdell-spirecrest/gallery-8.jpg"
+  ]
+}

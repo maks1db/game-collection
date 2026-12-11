@@ -1,0 +1,71 @@
+{
+  "slug": "everdell-bellfaire",
+  "title": "Эверделл. Фестиваль",
+  "originalTitle": "Everdell: Bellfaire",
+  "description": "Дополнение для «Эверделла» посвящено празднованию столетия королевства. Оно увеличивает максимальное число игроков до шести и добавляет индивидуальные способности, рынок ресурсов, награды за разные достижения и новые компоненты.",
+  "authors": [
+    "James A. Wilson"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 40,
+  "playTimeMax": 120,
+  "minAge": 14,
+  "year": 2019,
+  "complexity": 2.82,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Строительство",
+    "Expansion for Base-game"
+  ],
+  "mechanics": [
+    "End Game Bonuses",
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Variable Player Powers",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.91,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/everdell_bellfaire/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.01,
+      "scale": 10,
+      "votes": 5206,
+      "url": "https://boardgamegeek.com/boardgame/289057"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/everdell_bellfaire"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/289057"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:41:39.946Z",
+  "bgaSearchedAt": null,
+  "cover": "everdell-bellfaire/cover.jpg",
+  "gallery": [
+    "everdell-bellfaire/gallery-1.jpg",
+    "everdell-bellfaire/gallery-2.jpg",
+    "everdell-bellfaire/gallery-3.jpg",
+    "everdell-bellfaire/gallery-4.jpg",
+    "everdell-bellfaire/gallery-5.jpg",
+    "everdell-bellfaire/gallery-6.jpg",
+    "everdell-bellfaire/gallery-7.jpg",
+    "everdell-bellfaire/gallery-8.jpg"
+  ]
+}

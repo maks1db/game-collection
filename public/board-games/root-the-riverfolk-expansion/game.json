@@ -1,0 +1,74 @@
+{
+  "slug": "root-the-riverfolk-expansion",
+  "title": "Корни. Речное братство",
+  "originalTitle": "Root: The Riverfolk Expansion",
+  "description": "Дополнение для «Корней» добавляет две новые фракции, трёх персонажей-Бродяг и правила одиночного и кооперативного режимов.",
+  "authors": [
+    "Cole Wehrle",
+    "Kyle Ferrin"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 6,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 10,
+  "year": 2018,
+  "complexity": 3.86,
+  "categories": [
+    "Животные",
+    "Варгейм",
+    "Фэнтези",
+    "Animals",
+    "Expansion for Base-game",
+    "Fantasy",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Area Majority / Influence",
+    "Area Movement",
+    "Cooperative Game",
+    "Dice Rolling",
+    "Hand Management"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.14,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/root_the_riverfolk_expansion/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.43,
+      "scale": 10,
+      "votes": 9714,
+      "url": "https://boardgamegeek.com/boardgame/241386"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/root_the_riverfolk_expansion"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/241386"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:39:23.382Z",
+  "bgaSearchedAt": null,
+  "cover": "root-the-riverfolk-expansion/cover.jpg",
+  "gallery": [
+    "root-the-riverfolk-expansion/gallery-1.jpg",
+    "root-the-riverfolk-expansion/gallery-2.jpg",
+    "root-the-riverfolk-expansion/gallery-3.jpg",
+    "root-the-riverfolk-expansion/gallery-4.jpg",
+    "root-the-riverfolk-expansion/gallery-5.jpg",
+    "root-the-riverfolk-expansion/gallery-6.jpg",
+    "root-the-riverfolk-expansion/gallery-7.jpg",
+    "root-the-riverfolk-expansion/gallery-8.jpg"
+  ]
+}

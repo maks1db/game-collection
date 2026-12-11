@@ -1,0 +1,68 @@
+{
+  "slug": "root-the-underworld-expansion",
+  "title": "Корни. Подземный мир",
+  "originalTitle": "Root: The Underworld Expansion",
+  "description": "Дополнение для «Корней» с двумя новыми асимметричными фракциями — Подземным герцогством и Вороньим сговором — и двумя новыми игровыми полями. Оно расширяет выбор стратегий и варианты партий базовой игры.",
+  "authors": [
+    "Cole Wehrle",
+    "Patrick Leder",
+    "Kyle Ferrin"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 6,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 10,
+  "year": 2019,
+  "complexity": 3.66,
+  "categories": [
+    "Животные",
+    "Варгейм",
+    "Фэнтези",
+    "Animals",
+    "Expansion for Base-game",
+    "Fantasy",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Action Queue",
+    "Area Majority / Influence",
+    "Betting and Bluffing",
+    "Dice Rolling",
+    "Hand Management"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 8.58,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/root_the_underworld_expansion/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.71,
+      "scale": 10,
+      "votes": 6740,
+      "url": "https://boardgamegeek.com/boardgame/272637"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/root_the_underworld_expansion"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/272637"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:39:00.350Z",
+  "bgaSearchedAt": null,
+  "cover": "root-the-underworld-expansion/cover.jpg",
+  "gallery": [
+    "root-the-underworld-expansion/gallery-1.jpg"
+  ]
+}

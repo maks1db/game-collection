@@ -1,0 +1,75 @@
+{
+  "slug": "root",
+  "title": "Корни",
+  "originalTitle": "Root",
+  "description": "Асимметричная стратегия о борьбе фракций за контроль над лесным королевством. Каждая сторона использует собственные правила и способы набора очков, поэтому игрокам приходится сочетать военные действия, развитие, выполнение заданий и переговоры.",
+  "authors": [
+    "Cole Wehrle",
+    "Kyle Ferrin"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 4,
+  "playTime": 60,
+  "playTimeMax": 90,
+  "minAge": 14,
+  "year": 2018,
+  "complexity": 3.85,
+  "categories": [
+    "Животные",
+    "Фэнтези",
+    "Варгейм",
+    "Animals",
+    "Fantasy",
+    "Negotiation",
+    "Territory Building",
+    "Wargame"
+  ],
+  "mechanics": [
+    "Action / Event",
+    "Action Points",
+    "Action Queue",
+    "Action Retrieval",
+    "Area Majority / Influence"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.87,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/root/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 8.07,
+      "scale": 10,
+      "votes": 67350,
+      "url": "https://boardgamegeek.com/boardgame/237182"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/root"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/237182"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:38:40.176Z",
+  "bgaSearchedAt": null,
+  "cover": "root/cover.jpg",
+  "gallery": [
+    "root/gallery-1.jpg",
+    "root/gallery-2.jpg",
+    "root/gallery-3.jpg",
+    "root/gallery-4.jpg",
+    "root/gallery-5.jpg",
+    "root/gallery-6.jpg",
+    "root/gallery-7.jpg",
+    "root/gallery-8.jpg"
+  ]
+}

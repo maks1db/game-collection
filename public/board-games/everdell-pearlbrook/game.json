@@ -1,0 +1,71 @@
+{
+  "slug": "everdell-pearlbrook",
+  "title": "Эверделл. Жемчужный ручей",
+  "originalTitle": "Everdell: Pearlbrook",
+  "description": "Дополнение для «Эверделла» о подводной цивилизации Жемчужного ручья. Послы-лягушки позволяют получать жемчужины, которые нужны для строительства чудес и украшений. Также появляются новые карты, обитатели и дополнительные игровые возможности.",
+  "authors": [
+    "James A. Wilson"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 4,
+  "playTime": 40,
+  "playTimeMax": 80,
+  "minAge": 13,
+  "year": 2019,
+  "complexity": 2.88,
+  "categories": [
+    "Животные",
+    "Карточная",
+    "Строительство",
+    "Animals",
+    "Card Game",
+    "City Building",
+    "Expansion for Base-game",
+    "Fantasy"
+  ],
+  "mechanics": [
+    "Hand Management",
+    "Open Drafting",
+    "Set Collection",
+    "Worker Placement"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7.31,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/everdell_pearlbrook/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 7.6,
+      "scale": 10,
+      "votes": 4913,
+      "url": "https://boardgamegeek.com/boardgame/259996"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/everdell_pearlbrook"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/259996"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-11T13:40:19.189Z",
+  "bgaSearchedAt": null,
+  "cover": "everdell-pearlbrook/cover.jpg",
+  "gallery": [
+    "everdell-pearlbrook/gallery-1.jpg",
+    "everdell-pearlbrook/gallery-2.jpg",
+    "everdell-pearlbrook/gallery-3.jpg",
+    "everdell-pearlbrook/gallery-4.jpg",
+    "everdell-pearlbrook/gallery-5.jpg",
+    "everdell-pearlbrook/gallery-6.jpg"
+  ]
+}
