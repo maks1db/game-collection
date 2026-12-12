@@ -2079,7 +2079,11 @@ code {
   padding: 20px;
 }
 .game-picker__search {
+  position: sticky;
+  top: 0;
+  z-index: 2;
   display: flex;
+  flex: 0 0 auto;
   height: 45px;
   align-items: center;
   gap: 9px;
@@ -2339,6 +2343,10 @@ code {
   }
   .game-picker {
     padding: 16px;
+  }
+  .game-picker__search {
+    top: 16px;
+    box-shadow: 0 -16px 0 #fff;
   }
   .game-picker__search input {
     font-size: 16px;

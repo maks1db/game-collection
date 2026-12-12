@@ -44,14 +44,9 @@ export function CollectionPage() {
     return games
       .filter((game) => !onlyBga || getBoardGameArenaUrl(game) !== null)
       .filter((game) =>
-        [
-          game.title,
-          game.originalTitle,
-          game.description,
-          ...game.authors,
-          ...game.categories,
-          ...(game.mechanics ?? []),
-        ].some((value) => value?.toLocaleLowerCase('ru').includes(normalizedQuery)),
+        [game.title, game.originalTitle, ...(game.mechanics ?? [])].some((value) =>
+          value?.toLocaleLowerCase('ru').includes(normalizedQuery),
+        ),
       )
       .sort((a, b) => {
         let result = 0
@@ -113,7 +108,7 @@ export function CollectionPage() {
                 name="query"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Название, автор, категория или механика…"
+                placeholder="Название или механика…"
                 aria-label="Поиск по коллекции"
               />
             </label>
