@@ -2,11 +2,15 @@ import { useEffect, useState } from 'react'
 
 import { CollectionPage } from '@/pages/collection/ui/CollectionPage'
 import { GameNightPage } from '@/pages/game-night/ui/GameNightPage'
+import { WeekPlanPage } from '@/pages/week-plan/ui/WeekPlanPage'
 
-type AppPage = 'collection' | 'game-night'
+type AppPage = 'collection' | 'game-night' | 'week-plan'
 
 function getCurrentPage(): AppPage {
-  return window.location.hash === '#game-night' ? 'game-night' : 'collection'
+  const route = window.location.hash.slice(1).split('?')[0]
+  if (route === 'game-night') return 'game-night'
+  if (route === 'week-plan') return 'week-plan'
+  return 'collection'
 }
 
 export default function App() {
@@ -18,5 +22,7 @@ export default function App() {
     return () => window.removeEventListener('hashchange', handleHashChange)
   }, [])
 
-  return page === 'game-night' ? <GameNightPage /> : <CollectionPage />
+  if (page === 'game-night') return <GameNightPage />
+  if (page === 'week-plan') return <WeekPlanPage />
+  return <CollectionPage />
 }

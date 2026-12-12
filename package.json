@@ -19,7 +19,8 @@
     "catalog:validate": "node .kimi-code/skills/import-board-games/scripts/validate-catalog.mjs",
     "image:read": "npm run build:mcp && node dist-mcp/read-image.js",
     "image:import": "npm run build:mcp && node dist-mcp/import-image.js",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "npm run build && node scripts/deploy.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",

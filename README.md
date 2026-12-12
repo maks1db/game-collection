@@ -38,3 +38,11 @@ npm run build:pages
 ```bash
 npm run build:pages:no-pdf
 ```
+
+Для полного деплоя выполните:
+
+```bash
+npm run deploy
+```
+
+Команда соберёт проект, скопирует статику в `../bgcollection`, создаст коммит при наличии изменений и отправит текущую ветку в `origin`. Публичный адрес: `https://maks1db.github.io/bgcollection/`.

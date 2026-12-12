@@ -1,7 +1,7 @@
 import { Layers3 } from 'lucide-react'
 
 interface AppHeaderProps {
-  activePage: 'collection' | 'game-night'
+  activePage: 'collection' | 'game-night' | 'week-plan'
 }
 
 export function AppHeader({ activePage }: AppHeaderProps) {
@@ -30,6 +30,13 @@ export function AppHeader({ activePage }: AppHeaderProps) {
             aria-current={activePage === 'game-night' ? 'page' : undefined}
           >
             Игра на вечер
+          </a>
+          <a
+            className={activePage === 'week-plan' ? 'is-active' : ''}
+            href="#week-plan"
+            aria-current={activePage === 'week-plan' ? 'page' : undefined}
+          >
+            Игры на неделю
           </a>
         </nav>
       </div>
