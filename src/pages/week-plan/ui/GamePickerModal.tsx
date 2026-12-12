@@ -27,7 +27,7 @@ export function GamePickerModal({ dayLabel, games, onClose, onSelect }: GamePick
   )
 
   return (
-    <Modal title="Добавить игру" description={dayLabel} onClose={onClose} wide>
+    <Modal title="Добавить игру" description={dayLabel} onClose={onClose} wide placement="top">
       <div className="modal__body game-picker">
         <label className="game-picker__search">
           <Search size={18} />

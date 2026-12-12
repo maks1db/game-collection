@@ -778,6 +778,9 @@ code {
   backdrop-filter: blur(5px);
   animation: fade-in 150ms ease;
 }
+.modal-backdrop.modal-backdrop--top {
+  align-items: flex-start;
+}
 .modal {
   width: min(100%, 540px);
   max-height: calc(100vh - 60px);

@@ -8,9 +8,17 @@ interface ModalProps {
   children: ReactNode
   onClose: () => void
   wide?: boolean
+  placement?: 'center' | 'top'
 }
 
-export function Modal({ title, description, children, onClose, wide = false }: ModalProps) {
+export function Modal({
+  title,
+  description,
+  children,
+  onClose,
+  wide = false,
+  placement = 'center',
+}: ModalProps) {
   const titleId = useId()
 
   useEffect(() => {
@@ -28,7 +36,7 @@ export function Modal({ title, description, children, onClose, wide = false }: M
 
   return createPortal(
     <div
-      className="modal-backdrop"
+      className={`modal-backdrop ${placement === 'top' ? 'modal-backdrop--top' : ''}`}
       onMouseDown={(event) => event.target === event.currentTarget && onClose()}
     >
       <section
