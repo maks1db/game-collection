@@ -2051,21 +2051,175 @@ code {
   font-size: 9px;
   overflow-wrap: anywhere;
 }
-.week-day__select {
+.week-day__add {
+  display: flex;
   width: 100%;
   height: 38px;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   margin-top: 12px;
-  padding: 0 30px 0 10px;
+  padding: 0 10px;
   color: #657164;
-  border: 1px solid #dfe4da;
+  border: 1px dashed #cfd8c9;
   border-radius: 8px;
   outline: 0;
-  background: #fff;
+  background: #fafbf8;
   font-size: 9px;
+  font-weight: 700;
   cursor: pointer;
 }
-.week-day__select:focus {
+.week-day__add:not(:disabled):hover {
+  color: var(--green);
   border-color: #9aac96;
+  background: #f1f5ed;
+}
+.game-picker {
+  min-width: 0;
+  padding: 20px;
+}
+.game-picker__search {
+  display: flex;
+  height: 45px;
+  align-items: center;
+  gap: 9px;
+  padding: 0 12px;
+  color: #879184;
+  border: 1px solid #dce1d8;
+  border-radius: 10px;
+  background: #fafbf8;
+}
+.game-picker__search:focus-within {
+  border-color: #9aac96;
+}
+.game-picker__search input {
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  color: #39483e;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  font-size: 12px;
+}
+.game-picker__search button {
+  display: grid;
+  flex: 0 0 auto;
+  width: 27px;
+  height: 27px;
+  place-items: center;
+  padding: 0;
+  color: #879184;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  cursor: pointer;
+}
+.game-picker__search button:hover {
+  background: #edf1e8;
+}
+.game-picker__summary {
+  margin: 12px 1px 9px;
+  color: #91998e;
+  font-size: 9px;
+}
+.game-picker__list {
+  display: grid;
+  max-height: 430px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  padding-right: 3px;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+.game-picker__game {
+  display: flex;
+  min-width: 0;
+  align-items: center;
+  gap: 11px;
+  padding: 9px;
+  color: inherit;
+  border: 1px solid #e4e9df;
+  border-radius: 10px;
+  background: #fff;
+  text-align: left;
+  cursor: pointer;
+}
+.game-picker__game:hover {
+  border-color: #b9c6b1;
+  background: #f7f9f4;
+}
+.game-picker__cover {
+  display: grid;
+  flex: 0 0 auto;
+  width: 52px;
+  height: 64px;
+  place-items: center;
+  overflow: hidden;
+  color: #8b9a80;
+  border-radius: 6px;
+  background: #edf1e8;
+}
+.game-picker__cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.game-picker__info {
+  display: flex;
+  min-width: 0;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+}
+.game-picker__info > strong {
+  color: #35483b;
+  font-size: 11px;
+  line-height: 1.35;
+}
+.game-picker__info > small {
+  overflow: hidden;
+  color: #969e93;
+  font-size: 8px;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.game-picker__info > span {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 3px;
+}
+.game-picker__info > span > small {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #7e897b;
+  font-size: 8px;
+}
+.game-picker__add-icon {
+  flex: 0 0 auto;
+  margin-left: auto;
+  color: #6e8a55;
+}
+.game-picker__empty {
+  display: flex;
+  min-height: 210px;
+  grid-column: 1 / -1;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 9px;
+  color: #8b9588;
+  text-align: center;
+}
+.game-picker__empty strong {
+  color: #4a5b4e;
+  font-size: 13px;
+}
+.game-picker__empty p {
+  font-size: 10px;
 }
 .week-plan__share {
   margin-top: 20px;
@@ -2179,9 +2333,28 @@ code {
   .week-day__game-info strong {
     font-size: 11px;
   }
-  .week-day__select {
+  .week-day__add {
     height: 42px;
     font-size: 11px;
+  }
+  .game-picker {
+    padding: 16px;
+  }
+  .game-picker__search input {
+    font-size: 16px;
+  }
+  .game-picker__list {
+    max-height: none;
+    grid-template-columns: minmax(0, 1fr);
+    padding-right: 0;
+    overflow: visible;
+  }
+  .game-picker__info > strong {
+    font-size: 12px;
+  }
+  .game-picker__info > small,
+  .game-picker__info > span > small {
+    font-size: 9px;
   }
   .week-plan__share {
     padding: 15px;

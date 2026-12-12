@@ -8,6 +8,7 @@ import {
   Dices,
   Link2,
   LoaderCircle,
+  Plus,
   RefreshCw,
   Trash2,
   X,
@@ -19,6 +20,8 @@ import { formatGameCount, formatPlayTime } from '@/shared/lib/format'
 import { Button } from '@/shared/ui/Button'
 import { AppHeader } from '@/widgets/app-header/ui/AppHeader'
 import { GameDetailsDialog } from '@/widgets/game-details/ui/GameDetailsDialog'
+
+import { GamePickerModal } from './GamePickerModal'
 
 import {
   buildWeekPlanHash,
@@ -34,6 +37,7 @@ export function WeekPlanPage() {
   const { games, status, error, reload } = useGameCatalog()
   const [plan, setPlan] = useState(loadWeekPlan)
   const [detailsGame, setDetailsGame] = useState<Game | null>(null)
+  const [pickerDayId, setPickerDayId] = useState<WeekDayId | null>(null)
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle')
   const shareInputRef = useRef<HTMLInputElement>(null)
   const copyTimerRef = useRef<number | null>(null)
@@ -45,6 +49,9 @@ export function WeekPlanPage() {
   )
   const plannedGamesCount = WEEK_DAYS.reduce((total, day) => total + plan[day.id].length, 0)
   const shareUrl = useMemo(() => buildWeekPlanShareUrl(plan), [plan])
+  const pickerDay = WEEK_DAYS.find((day) => day.id === pickerDayId) ?? null
+  const pickerGames =
+    pickerDayId === null ? [] : sortedGames.filter((game) => !plan[pickerDayId].includes(game.slug))
 
   useEffect(() => {
     saveWeekPlan(plan)
@@ -184,7 +191,6 @@ export function WeekPlanPage() {
             <div className="week-plan__days">
               {WEEK_DAYS.map((day) => {
                 const dayGames = plan[day.id]
-                const availableGames = sortedGames.filter((game) => !dayGames.includes(game.slug))
 
                 return (
                   <article className="week-day" key={day.id}>
@@ -246,25 +252,14 @@ export function WeekPlanPage() {
                       </ul>
                     )}
 
-                    <select
-                      className="week-day__select"
-                      value=""
-                      disabled={availableGames.length === 0 || dayGames.length >= 20}
-                      onChange={(event) => addGame(day.id, event.target.value)}
-                      aria-label={`Добавить игру: ${day.label}`}
+                    <button
+                      className="week-day__add"
+                      type="button"
+                      disabled={dayGames.length >= 20}
+                      onClick={() => setPickerDayId(day.id)}
                     >
-                      <option value="" disabled>
-                        Добавить игру…
-                      </option>
-                      {availableGames.map((game) => (
-                        <option value={game.slug} key={game.slug}>
-                          {game.title}
-                          {game.originalTitle && game.originalTitle !== game.title
-                            ? ` — ${game.originalTitle}`
-                            : ''}
-                        </option>
-                      ))}
-                    </select>
+                      <Plus size={16} /> Добавить игру
+                    </button>
                   </article>
                 )
               })}
@@ -313,6 +308,18 @@ export function WeekPlanPage() {
       </footer>
 
       {detailsGame && <GameDetailsDialog game={detailsGame} onClose={() => setDetailsGame(null)} />}
+
+      {pickerDay && pickerDayId !== null && (
+        <GamePickerModal
+          dayLabel={pickerDay.label}
+          games={pickerGames}
+          onClose={() => setPickerDayId(null)}
+          onSelect={(game) => {
+            addGame(pickerDayId, game.slug)
+            setPickerDayId(null)
+          }}
+        />
+      )}
     </>
   )
 }
