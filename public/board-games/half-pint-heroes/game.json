@@ -1,0 +1,77 @@
+{
+  "slug": "half-pint-heroes",
+  "title": "Покер мертвецов",
+  "originalTitle": "Half-Pint Heroes",
+  "description": "Карточная игра на взятки с покерными комбинациями, блефом и прогнозами. За десять раундов игроки стараются точно предсказывать число своих взяток и набирать больше очков соперников.",
+  "authors": [
+    "Roland Goslar",
+    "Johannes Goslar",
+    "Søren Schaffstein",
+    "Lars-Arne \"Maura\" Kalusky"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 7,
+  "playTime": 30,
+  "playTimeMax": 30,
+  "minAge": 14,
+  "year": 2017,
+  "complexity": 1.83,
+  "categories": [
+    "Карточная",
+    "Юмор",
+    "Card Game",
+    "Humor"
+  ],
+  "mechanics": [
+    "Predictive Bid",
+    "Set Collection",
+    "Simultaneous Action Selection"
+  ],
+  "ratings": [
+    {
+      "source": "Nastolio",
+      "value": 7,
+      "scale": 10,
+      "votes": null,
+      "url": "https://nastolio.ru/half_pint_heroes/reviews"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.63,
+      "scale": 10,
+      "votes": 840,
+      "url": "https://boardgamegeek.com/boardgame/216578"
+    },
+    {
+      "source": "Tesera",
+      "value": 7.83,
+      "scale": 10,
+      "votes": null,
+      "url": "https://tesera.ru/game/1179954"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Nastolio",
+      "url": "https://nastolio.ru/half_pint_heroes"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/216578"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-12T11:44:24.897Z",
+  "bgaSearchedAt": null,
+  "cover": "half-pint-heroes/cover.jpg",
+  "gallery": [
+    "half-pint-heroes/gallery-1.jpg",
+    "half-pint-heroes/gallery-2.jpg",
+    "half-pint-heroes/gallery-3.jpg",
+    "half-pint-heroes/gallery-4.jpg",
+    "half-pint-heroes/gallery-5.jpg",
+    "half-pint-heroes/gallery-6.jpg",
+    "half-pint-heroes/gallery-7.jpg"
+  ]
+}
