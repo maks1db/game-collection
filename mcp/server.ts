@@ -101,7 +101,7 @@ server.registerTool(
   'save_game',
   {
     description:
-      'Проверяет и сохраняет игру, скачивает изображения, обновляет board-games/index.json. Не принимает cookie и пароли',
+      'Проверяет и сохраняет игру, скачивает изображения или читает их из raw-images, заменяет галерею по запросу и обновляет board-games/index.json. Не принимает cookie и пароли',
     inputSchema: saveGameSchema,
   },
   async (args) => saveCatalogGame(args),

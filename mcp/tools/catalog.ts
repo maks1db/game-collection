@@ -1,11 +1,18 @@
 import { spawnSync } from 'node:child_process'
-import { mkdir, readFile, rename, writeFile } from 'node:fs/promises'
+import { mkdir, readFile, rename, unlink, writeFile } from 'node:fs/promises'
 import { dirname, resolve } from 'node:path'
 
 import sharp from 'sharp'
 import { z } from 'zod'
 
-import { CATALOG_INDEX, CATALOG_ROOT, PROJECT_ROOT, VALIDATOR_PATH } from '../constants.js'
+import {
+  CATALOG_INDEX,
+  CATALOG_ROOT,
+  PROJECT_ROOT,
+  RAW_IMAGES_ROOT,
+  VALIDATOR_PATH,
+} from '../constants.js'
+import { resolveExistingInside } from '../files.js'
 import { errorResult, jsonResult } from '../results.js'
 import { downloadImage } from '../sources/http.js'
 import type { CatalogGame } from '../types.js'
@@ -42,7 +49,10 @@ export const saveGameSchema = {
     confidence: z.enum(['high', 'medium', 'low']),
     importedFrom: z.array(z.string()).default([]),
     coverUrl: z.url().nullable().optional(),
+    coverPath: z.string().min(1).nullable().optional(),
     galleryUrls: z.array(z.url()).max(12).optional(),
+    galleryPaths: z.array(z.string().min(1)).max(12).optional(),
+    replaceGallery: z.boolean().optional(),
   }),
 }
 
@@ -98,8 +108,7 @@ function mergeByUrl<T extends { url: string }>(
   return [...merged.values()]
 }
 
-async function saveImage(url: string, path: string, maxSize: number): Promise<void> {
-  const bytes = await downloadImage(url)
+async function writeImage(bytes: Uint8Array, path: string, maxSize: number): Promise<void> {
   const image = await sharp(bytes)
     .rotate()
     .resize({ width: maxSize, height: maxSize, fit: 'inside', withoutEnlargement: true })
@@ -108,6 +117,17 @@ async function saveImage(url: string, path: string, maxSize: number): Promise<vo
     .toBuffer()
   await mkdir(dirname(path), { recursive: true })
   await writeFile(path, image)
+}
+
+async function saveImage(url: string, path: string, maxSize: number): Promise<void> {
+  await writeImage(await downloadImage(url), path, maxSize)
+}
+
+async function saveRawImage(path: string, destination: string, maxSize: number): Promise<void> {
+  const match = path.match(/^raw-images\/(.+\.(?:jpe?g|png|webp|avif))$/i)
+  if (!match) throw new Error(`Можно читать только JPG, PNG, WebP и AVIF из raw-images: ${path}`)
+  const source = await resolveExistingInside(RAW_IMAGES_ROOT, match[1])
+  await writeImage(await readFile(source), destination, maxSize)
 }
 
 export async function getCatalogGame({ slug }: { slug: string }) {
@@ -136,14 +156,21 @@ export async function saveCatalogGame(
       throw new Error('playTimeMax не может быть меньше playTime')
     }
 
+    if (input.coverUrl && input.coverPath) {
+      throw new Error('Передайте только один источник обложки: coverUrl или coverPath')
+    }
+
     const existing = await readExistingGame(input.slug)
     const gameDirectory = resolve(CATALOG_ROOT, input.slug)
+    const previousGallery = existing?.gallery ?? []
     let cover = existing?.cover ?? null
-    let gallery = existing?.gallery ?? []
+    let gallery = input.replaceGallery ? [] : previousGallery
 
-    if (input.coverUrl) {
+    if (input.coverUrl || input.coverPath) {
       try {
-        await saveImage(input.coverUrl, resolve(gameDirectory, 'cover.jpg'), 1600)
+        const destination = resolve(gameDirectory, 'cover.jpg')
+        if (input.coverPath) await saveRawImage(input.coverPath, destination, 1600)
+        else if (input.coverUrl) await saveImage(input.coverUrl, destination, 1600)
         cover = `${input.slug}/cover.jpg`
       } catch (error) {
         warnings.push(
@@ -152,12 +179,18 @@ export async function saveCatalogGame(
       }
     }
 
-    if (input.galleryUrls?.length) {
+    const galleryImages = [
+      ...(input.galleryUrls ?? []).map((value) => ({ type: 'url' as const, value })),
+      ...(input.galleryPaths ?? []).map((value) => ({ type: 'path' as const, value })),
+    ]
+    if (galleryImages.length > 0 || input.replaceGallery) {
       const nextGallery: string[] = []
-      for (const [index, url] of input.galleryUrls.entries()) {
+      for (const [index, image] of galleryImages.entries()) {
         try {
           const filename = `gallery-${index + 1}.jpg`
-          await saveImage(url, resolve(gameDirectory, filename), 1600)
+          const destination = resolve(gameDirectory, filename)
+          if (image.type === 'path') await saveRawImage(image.value, destination, 1600)
+          else await saveImage(image.value, destination, 1600)
           nextGallery.push(`${input.slug}/${filename}`)
         } catch (error) {
           warnings.push(
@@ -208,6 +241,21 @@ export async function saveCatalogGame(
     }
     index.games = [...new Set([...index.games, `${input.slug}/game.json`])].sort()
     await writeJson(CATALOG_INDEX, index)
+
+    for (const path of previousGallery) {
+      if (gallery.includes(path) || !path.startsWith(`${input.slug}/`)) continue
+      const filename = path.slice(input.slug.length + 1)
+      if (!/^gallery-\d+\.jpg$/.test(filename)) continue
+      try {
+        await unlink(resolve(gameDirectory, filename))
+      } catch (error) {
+        if ((error as NodeJS.ErrnoException).code !== 'ENOENT') {
+          warnings.push(
+            `Старое фото не удалено: ${error instanceof Error ? error.message : 'неизвестная ошибка'}`,
+          )
+        }
+      }
+    }
 
     return jsonResult({
       status: existing ? 'updated' : 'created',

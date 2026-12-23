@@ -1,6 +1,6 @@
 {
   "slug": "half-pint-heroes",
-  "title": "Покер мертвецов",
+  "title": "Half-Pint Heroes",
   "originalTitle": "Half-Pint Heroes",
   "description": "Карточная игра на взятки с покерными комбинациями, блефом и прогнозами. За десять раундов игроки стараются точно предсказывать число своих взяток и набирать больше очков соперников.",
   "authors": [
@@ -61,7 +61,14 @@
     }
   ],
   "confidence": "high",
-  "importedFrom": [],
+  "importedFrom": [
+    "raw-images/cover.webp",
+    "raw-images/pic3335861.webp",
+    "raw-images/pic3335866.webp",
+    "raw-images/pic3357879.webp",
+    "raw-images/pic3360738.webp",
+    "raw-images/pic3624447.webp"
+  ],
   "bggEnrichedAt": "2026-12-12T11:44:24.897Z",
   "bgaSearchedAt": null,
   "cover": "half-pint-heroes/cover.jpg",
@@ -70,8 +77,6 @@
     "half-pint-heroes/gallery-2.jpg",
     "half-pint-heroes/gallery-3.jpg",
     "half-pint-heroes/gallery-4.jpg",
-    "half-pint-heroes/gallery-5.jpg",
-    "half-pint-heroes/gallery-6.jpg",
-    "half-pint-heroes/gallery-7.jpg"
+    "half-pint-heroes/gallery-5.jpg"
   ]
 }

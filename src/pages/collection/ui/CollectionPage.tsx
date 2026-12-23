@@ -43,7 +43,7 @@ export function CollectionPage({ games, status, error, reload }: GameCatalog) {
     return games
       .filter((game) => !onlyBga || getBoardGameArenaUrl(game) !== null)
       .filter((game) =>
-        [game.title, game.originalTitle, ...(game.mechanics ?? [])].some((value) =>
+        [game.title, game.originalTitle].some((value) =>
           value?.toLocaleLowerCase('ru').includes(normalizedQuery),
         ),
       )
@@ -107,7 +107,7 @@ export function CollectionPage({ games, status, error, reload }: GameCatalog) {
                 name="query"
                 value={query}
                 onChange={(event) => setQuery(event.target.value)}
-                placeholder="Название или механика…"
+                placeholder="Название игры…"
                 aria-label="Поиск по коллекции"
               />
             </label>
