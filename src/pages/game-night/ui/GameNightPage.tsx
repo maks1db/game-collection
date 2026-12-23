@@ -10,7 +10,7 @@ import {
   Search,
 } from 'lucide-react'
 
-import { GameCard, useGameCatalog, type Game } from '@/entities/game'
+import { GameCard, type Game, type GameCatalog } from '@/entities/game'
 import { formatGameCount } from '@/shared/lib/format'
 import { Button } from '@/shared/ui/Button'
 import { AppHeader } from '@/widgets/app-header/ui/AppHeader'
@@ -187,8 +187,7 @@ function RangeFilter({
   )
 }
 
-export function GameNightPage() {
-  const { games, status, error, reload } = useGameCatalog()
+export function GameNightPage({ games, status, error, reload }: GameCatalog) {
   const [filters, setFilters] = useState<GameNightFilters>(loadGameNightFilters)
   const [pickedGame, setPickedGame] = useState<Game | null>(null)
   const [previewGame, setPreviewGame] = useState<Game | null>(null)

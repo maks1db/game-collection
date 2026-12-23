@@ -16,8 +16,8 @@ import {
   GameTable,
   getBoardGameArenaUrl,
   getRatingScore,
-  useGameCatalog,
   type Game,
+  type GameCatalog,
   type GameSortDirection,
   type GameSortMode,
 } from '@/entities/game'
@@ -30,8 +30,7 @@ import { GameDetailsDialog } from '@/widgets/game-details/ui/GameDetailsDialog'
 type SortMode = GameSortMode
 type ViewMode = 'grid' | 'compact' | 'table'
 
-export function CollectionPage() {
-  const { games, status, error, reload } = useGameCatalog()
+export function CollectionPage({ games, status, error, reload }: GameCatalog) {
   const [query, setQuery] = useState('')
   const [sort, setSort] = useState<SortMode>('title')
   const [sortDirection, setSortDirection] = useState<GameSortDirection>('asc')

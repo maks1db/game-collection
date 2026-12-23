@@ -14,7 +14,7 @@ import {
   X,
 } from 'lucide-react'
 
-import { useGameCatalog, type Game } from '@/entities/game'
+import { type Game, type GameCatalog } from '@/entities/game'
 import { getGameAssetUrl } from '@/entities/game/model/types'
 import { formatGameCount, formatPlayTime } from '@/shared/lib/format'
 import { Button } from '@/shared/ui/Button'
@@ -33,8 +33,7 @@ import {
   type WeekDayId,
 } from '../model/weekPlan'
 
-export function WeekPlanPage() {
-  const { games, status, error, reload } = useGameCatalog()
+export function WeekPlanPage({ games, status, error, reload }: GameCatalog) {
   const [plan, setPlan] = useState(loadWeekPlan)
   const [detailsGame, setDetailsGame] = useState<Game | null>(null)
   const [pickerDayId, setPickerDayId] = useState<WeekDayId | null>(null)

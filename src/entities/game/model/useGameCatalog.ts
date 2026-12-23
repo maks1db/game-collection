@@ -34,3 +34,5 @@ export function useGameCatalog() {
 
   return { ...state, reload }
 }
+
+export type GameCatalog = ReturnType<typeof useGameCatalog>
