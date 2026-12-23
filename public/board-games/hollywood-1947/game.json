@@ -1,0 +1,58 @@
+{
+  "slug": "hollywood-1947",
+  "title": "Hollywood 1947",
+  "originalTitle": "Hollywood 1947",
+  "description": "Игра с социальной дедукцией о киностудии послевоенного Голливуда. Патриоты, коммунисты и восходящая звезда выполняют разные профессии, тайно влияют на съёмки фильмов и пытаются привести свою сторону к победе.",
+  "authors": [
+    "Travis Hancock",
+    "Sarah Keele"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 9,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 14,
+  "year": 2023,
+  "complexity": 2,
+  "categories": [
+    "со специальными колодами",
+    "политика",
+    "Bluffing",
+    "Card Game",
+    "Deduction",
+    "Dice",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Dice Rolling",
+    "Hand Management",
+    "Hidden Roles",
+    "Team-Based Game"
+  ],
+  "ratings": [
+    {
+      "source": "BoardGameGeek",
+      "value": 7.12,
+      "scale": 10,
+      "votes": 1170,
+      "url": "https://boardgamegeek.com/boardgame/370621"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/hollywood-1947/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/370621"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-23T06:37:51.655Z",
+  "bgaSearchedAt": null,
+  "cover": "hollywood-1947/cover.jpg",
+  "gallery": []
+}

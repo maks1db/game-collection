@@ -1,0 +1,65 @@
+{
+  "slug": "deadwood-1876",
+  "title": "Deadwood 1876",
+  "originalTitle": "Deadwood 1876",
+  "description": "Полукооперативная игра об ограблениях на Диком Западе. Команды добывают золото из сейфов, но в финале союзники сражаются друг с другом, поэтому приходится выбирать между общей добычей и запасом оружия для последней перестрелки.",
+  "authors": [
+    "Travis Hancock",
+    "Holly Hancock",
+    "Sarah Keele"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 9,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 13,
+  "year": 2018,
+  "complexity": 1.86,
+  "categories": [
+    "American West",
+    "Bluffing",
+    "Deduction",
+    "Dice",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Dice Rolling",
+    "Hand Management",
+    "Open Drafting",
+    "Team-Based Game"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.87,
+      "scale": 10,
+      "votes": 10,
+      "url": "https://tesera.ru/game/deadwood1876/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.57,
+      "scale": 10,
+      "votes": 1965,
+      "url": "https://boardgamegeek.com/boardgame/245197"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/deadwood1876/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/245197"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-23T06:38:47.081Z",
+  "bgaSearchedAt": null,
+  "cover": "deadwood-1876/cover.jpg",
+  "gallery": [
+    "deadwood-1876/gallery-1.jpg"
+  ]
+}

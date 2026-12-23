@@ -1,0 +1,62 @@
+{
+  "slug": "bristol-1350",
+  "title": "Bristol 1350",
+  "originalTitle": "Bristol 1350",
+  "description": "Полукооперативная гонка во время эпидемии чумы. Игроки выбираются из Бристоля на телегах, меняют их состав и пытаются распознать заражённых: побеждают пассажиры первой покинувшей город телеги, если среди них нет больных.",
+  "authors": [
+    "Travis Hancock",
+    "Sarah Keele"
+  ],
+  "minPlayers": 1,
+  "maxPlayers": 9,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 13,
+  "year": 2021,
+  "complexity": 1.64,
+  "categories": [
+    "Deduction",
+    "Dice",
+    "Medieval",
+    "Party Game"
+  ],
+  "mechanics": [
+    "Deduction",
+    "Dice Rolling",
+    "Different Dice Movement",
+    "Hidden Roles",
+    "Player Elimination"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 7.23,
+      "scale": 10,
+      "votes": 20,
+      "url": "https://tesera.ru/game/bristol-1350/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.88,
+      "scale": 10,
+      "votes": 2805,
+      "url": "https://boardgamegeek.com/boardgame/308989"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/bristol-1350/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/308989"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-23T06:35:59.033Z",
+  "bgaSearchedAt": null,
+  "cover": "bristol-1350/cover.jpg",
+  "gallery": []
+}

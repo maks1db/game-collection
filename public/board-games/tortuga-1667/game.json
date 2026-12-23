@@ -1,0 +1,62 @@
+{
+  "slug": "tortuga-1667",
+  "title": "Tortuga 1667",
+  "originalTitle": "Tortuga 1667",
+  "description": "Пиратская игра со скрытыми командами. Игроки вскрывают события, собирают и передают друг другу сокровища, голосуют за атаки и стараются понять, кому можно доверять до появления Испанской армады.",
+  "authors": [
+    "Travis Hancock",
+    "Sarah Keele"
+  ],
+  "minPlayers": 2,
+  "maxPlayers": 9,
+  "playTime": 20,
+  "playTimeMax": 40,
+  "minAge": 12,
+  "year": 2017,
+  "complexity": 2.03,
+  "categories": [
+    "пираты",
+    "Card Game",
+    "Party Game",
+    "Pirates"
+  ],
+  "mechanics": [
+    "Area Movement",
+    "Hand Management",
+    "Hidden Roles",
+    "Team-Based Game",
+    "Voting"
+  ],
+  "ratings": [
+    {
+      "source": "Tesera",
+      "value": 6.62,
+      "scale": 10,
+      "votes": 30,
+      "url": "https://tesera.ru/game/tortuga-1667/"
+    },
+    {
+      "source": "BoardGameGeek",
+      "value": 6.87,
+      "scale": 10,
+      "votes": 4298,
+      "url": "https://boardgamegeek.com/boardgame/218530"
+    }
+  ],
+  "sources": [
+    {
+      "site": "Tesera",
+      "url": "https://tesera.ru/game/tortuga-1667/"
+    },
+    {
+      "site": "BoardGameGeek",
+      "url": "https://boardgamegeek.com/boardgame/218530"
+    }
+  ],
+  "confidence": "high",
+  "importedFrom": [],
+  "bggEnrichedAt": "2026-12-23T06:36:56.744Z",
+  "bgaSearchedAt": null,
+  "cover": "tortuga-1667/cover.jpg",
+  "gallery": []
+}
