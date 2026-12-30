@@ -2228,6 +2228,122 @@ code {
 .game-picker__empty p {
   font-size: 10px;
 }
+.week-plan-print-dialog__days {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.week-plan-print-dialog__days legend {
+  margin-bottom: 12px;
+  color: #69766b;
+  font-size: 10px;
+  font-weight: 700;
+}
+.week-plan-print-dialog__days label {
+  display: flex;
+  min-height: 42px;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 12px;
+  color: #69766b;
+  border: 1px solid #dfe4da;
+  border-radius: 8px;
+  background: #fafbf8;
+  font-size: 11px;
+  cursor: pointer;
+}
+.week-plan-print-dialog__days label:has(input:checked) {
+  color: #40563f;
+  border-color: #b7c5ae;
+  background: #f0f4eb;
+}
+.week-plan-print-dialog__days label > span {
+  flex: 1;
+}
+.week-plan-print-dialog__days small {
+  color: #899188;
+  font-size: 9px;
+}
+.week-plan-print-dialog__days input {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: var(--green);
+}
+.week-plan-print-page {
+  width: min(100%, 800px);
+  margin: 0 auto;
+  padding: 32px 20px;
+}
+.week-plan-print-page__toolbar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 20px;
+}
+.week-plan-print-page__state {
+  display: flex;
+  min-height: 300px;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 12px;
+  color: #69766b;
+  text-align: center;
+}
+.week-plan-print {
+  color: #000;
+  font-family: Arial, sans-serif;
+}
+.week-plan-print > h1 {
+  margin: 0 0 32px;
+  font-size: 30px;
+}
+.week-plan-print__day {
+  margin-bottom: 26px;
+  break-inside: avoid;
+}
+.week-plan-print__day > h2 {
+  margin: 0;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #000;
+  font-size: 19px;
+}
+.week-plan-print__day ul {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.week-plan-print__day li {
+  display: grid;
+  min-height: 46px;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) auto 22px;
+  gap: 24px;
+  padding: 10px 0;
+  border-bottom: 1px solid #bbb;
+  break-inside: avoid;
+}
+.week-plan-print__game {
+  font-size: 15px;
+}
+.week-plan-print__time {
+  color: #333;
+  font-size: 13px;
+  text-align: right;
+  white-space: nowrap;
+}
+.week-plan-print__checkbox {
+  flex: 0 0 auto;
+  width: 22px;
+  height: 22px;
+  border: 2px solid #000;
+}
+.week-plan-print__empty {
+  margin: 12px 0 0;
+  font-size: 13px;
+}
 .week-plan__share {
   margin-top: 20px;
   padding: 18px;
@@ -2367,11 +2483,73 @@ code {
   .game-picker__info > span > small {
     font-size: 9px;
   }
+  .week-plan-print-dialog__days label {
+    font-size: 12px;
+  }
+  .week-plan-print-page {
+    padding: 20px 16px;
+  }
   .week-plan__share {
     padding: 15px;
   }
   .week-plan__share-heading span {
     line-height: 1.5;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+  body {
+    background: #fff;
+  }
+  .week-plan-print-page {
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 14mm;
+  }
+  .week-plan-print-page__toolbar {
+    display: none;
+  }
+  .week-plan-print > h1 {
+    margin: 0 0 10mm;
+    font-size: 22pt;
+  }
+  .week-plan-print__day {
+    margin-bottom: 7mm;
+  }
+  .week-plan-print__day > h2 {
+    padding-bottom: 2mm;
+    border-bottom: 1pt solid #000;
+    font-size: 14pt;
+  }
+  .week-plan-print__day ul {
+    margin: 3mm 0 0;
+  }
+  .week-plan-print__day li {
+    min-height: 12mm;
+    grid-template-columns: minmax(0, 1fr) auto 6mm;
+    gap: 8mm;
+    padding: 2.5mm 0;
+    border-bottom: 0.5pt solid #bbb;
+  }
+  .week-plan-print__game {
+    font-size: 11pt;
+  }
+  .week-plan-print__time,
+  .week-plan-print__empty {
+    font-size: 10pt;
+  }
+  .week-plan-print__checkbox {
+    width: 6mm;
+    height: 6mm;
+    border: 1.5pt solid #000;
+  }
+  .week-plan-print__empty {
+    margin: 3mm 0 0;
   }
 }
 

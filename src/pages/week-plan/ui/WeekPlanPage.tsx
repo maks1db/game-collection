@@ -9,6 +9,7 @@ import {
   Link2,
   LoaderCircle,
   Plus,
+  Printer,
   RefreshCw,
   Trash2,
   X,
@@ -22,6 +23,7 @@ import { AppHeader } from '@/widgets/app-header/ui/AppHeader'
 import { GameDetailsDialog } from '@/widgets/game-details/ui/GameDetailsDialog'
 
 import { GamePickerModal } from './GamePickerModal'
+import { WeekPlanPrintModal } from './WeekPlanPrintModal'
 
 import {
   buildWeekPlanHash,
@@ -37,6 +39,7 @@ export function WeekPlanPage({ games, status, error, reload }: GameCatalog) {
   const [plan, setPlan] = useState(loadWeekPlan)
   const [detailsGame, setDetailsGame] = useState<Game | null>(null)
   const [pickerDayId, setPickerDayId] = useState<WeekDayId | null>(null)
+  const [isPrintModalOpen, setIsPrintModalOpen] = useState(false)
   const [copyState, setCopyState] = useState<'idle' | 'copied' | 'error'>('idle')
   const shareInputRef = useRef<HTMLInputElement>(null)
   const copyTimerRef = useRef<number | null>(null)
@@ -156,6 +159,14 @@ export function WeekPlanPage({ games, status, error, reload }: GameCatalog) {
                 onClick={clearPlan}
               >
                 Очистить
+              </Button>
+              <Button
+                variant="secondary"
+                size="small"
+                icon={<Printer size={15} />}
+                onClick={() => setIsPrintModalOpen(true)}
+              >
+                Печать
               </Button>
               <Button
                 size="small"
@@ -318,6 +329,10 @@ export function WeekPlanPage({ games, status, error, reload }: GameCatalog) {
             setPickerDayId(null)
           }}
         />
+      )}
+
+      {isPrintModalOpen && (
+        <WeekPlanPrintModal plan={plan} onClose={() => setIsPrintModalOpen(false)} />
       )}
     </>
   )

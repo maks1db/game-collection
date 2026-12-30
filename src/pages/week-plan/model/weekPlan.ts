@@ -42,9 +42,12 @@ function normalizeWeekPlan(value: unknown): WeekPlan {
   return plan
 }
 
-export function readWeekPlanFromHash(hash: string): WeekPlan | null {
+export function readWeekPlanFromHash(
+  hash: string,
+  expectedRoute: 'week-plan' | 'week-plan-print' = 'week-plan',
+): WeekPlan | null {
   const [route, query = ''] = hash.replace(/^#/, '').split('?')
-  if (route !== 'week-plan') return null
+  if (route !== expectedRoute) return null
 
   const params = new URLSearchParams(query)
   if (!WEEK_DAYS.some((day) => params.has(day.id))) return null
@@ -94,5 +97,25 @@ export function buildWeekPlanHash(plan: WeekPlan): string {
 export function buildWeekPlanShareUrl(plan: WeekPlan, href = window.location.href): string {
   const url = new URL(href)
   url.hash = buildWeekPlanHash(plan)
+  return url.toString()
+}
+
+export function readWeekPlanPrintDays(hash: string): WeekDayId[] {
+  const query = hash.replace(/^#/, '').split('?')[1] ?? ''
+  const requested = new URLSearchParams(query).get('days')?.split(',') ?? []
+  const days = WEEK_DAYS.filter((day) => requested.includes(day.id)).map((day) => day.id)
+  return days.length > 0 ? days : WEEK_DAYS.map((day) => day.id)
+}
+
+export function buildWeekPlanPrintUrl(
+  plan: WeekPlan,
+  selectedDays: WeekDayId[],
+  href = window.location.href,
+): string {
+  const url = new URL(href)
+  const params = new URLSearchParams(buildWeekPlanHash(plan).split('?')[1])
+  const days = WEEK_DAYS.filter((day) => selectedDays.includes(day.id)).map((day) => day.id)
+  params.set('days', days.join(','))
+  url.hash = `week-plan-print?${params.toString()}`
   return url.toString()
 }
